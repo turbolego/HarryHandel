@@ -1143,7 +1143,13 @@ function updateChart() {
                 title: { display: true, text: "Price (SEK)" },
                 font: { size: 14 },
             },
-        },
+        
+    // Jarlsberg 500g — Swedish Willys and Norwegian Meny direct product pages.
+    // Verify the URLs below point at the 500g variant; update if needed.
+    "jarlsberg 500g": [
+        { store: "Willys", url: "https://www.willys.se/artikel/101836744_ST" },
+        { store: "Meny", url: "https://www.meny.no/varer/ost/gulost/jarlsberg-27-7038010021145" }
+    ],},
     };
 
     try {
