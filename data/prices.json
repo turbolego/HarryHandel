@@ -115,7 +115,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013646",
       "last_seen": "2026-10-31T20:59:01.744350",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Berlinerbolle m/bringebær",
@@ -135,7 +136,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013815",
       "last_seen": "2026-10-31T20:59:01.744407",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Berlinerbolle m/vanilje",
@@ -155,7 +157,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013682",
       "last_seen": "2026-10-31T20:59:01.744366",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Brun Saus Original Toro",
@@ -175,7 +178,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013567",
       "last_seen": "2026-10-31T20:59:01.744175",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "CORNY 0% PEANUT",
@@ -215,7 +219,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669508",
       "last_seen": "2026-11-04T03:14:37.112992",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Donut Bringebærsmak 78g",
@@ -238,7 +243,8 @@
       "quantity": 1,
       "unit_size": 78.0,
       "size_unit": "g",
-      "price_per_kg": 128.21
+      "price_per_kg": 128.21,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Donut Sjokolade/kokos 72g",
@@ -261,7 +267,8 @@
       "quantity": 1,
       "unit_size": 72.0,
       "size_unit": "g",
-      "price_per_kg": 138.89
+      "price_per_kg": 138.89,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Gulrot 400g Gartner",
@@ -284,7 +291,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 25.0
+      "price_per_kg": 25.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Ostebaguette 130g Bakehuset",
@@ -307,7 +315,8 @@
       "quantity": 1,
       "unit_size": 130.0,
       "size_unit": "g",
-      "price_per_kg": 76.92
+      "price_per_kg": 76.92,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Rundstykke Fint 3stk 180g Bakehuset",
@@ -331,7 +340,8 @@
       "unit_size": 180.0,
       "size_unit": "g",
       "price_per_kg": 18.52,
-      "price_per_piece": 3.33
+      "price_per_piece": 3.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Rundstykke Kneipp 3stk 180g Bakehuset",
@@ -355,7 +365,8 @@
       "unit_size": 180.0,
       "size_unit": "g",
       "price_per_kg": 18.52,
-      "price_per_piece": 3.33
+      "price_per_piece": 3.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Stratos Bar 42g",
@@ -378,7 +389,8 @@
       "quantity": 1,
       "unit_size": 42.0,
       "size_unit": "g",
-      "price_per_kg": 238.1
+      "price_per_kg": 238.1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Kiwi Gul stykk",
@@ -398,7 +410,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013610",
       "last_seen": "2026-10-31T20:59:01.744443",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Kiwi stykk",
@@ -418,7 +431,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013762",
       "last_seen": "2026-10-31T20:59:01.744355",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Powerking Zero Energidrikk 250ml boks",
@@ -441,7 +455,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.76
+      "price_per_100ml": 4.76,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Powerking Zero Energidrikk 250ml boks",
@@ -464,7 +479,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.0
+      "price_per_100ml": 5.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BUBBLEGUM",
@@ -504,7 +520,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669555",
       "last_seen": "2026-11-04T03:14:37.113247",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "CHEEKY TOUNGES",
@@ -544,7 +561,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669537",
       "last_seen": "2026-11-04T03:14:37.113149",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "COLA BOTTLES",
@@ -584,7 +602,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669520",
       "last_seen": "2026-11-04T03:14:37.113051",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FIZZY STRAWBERRY",
@@ -624,7 +643,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669409",
       "last_seen": "2026-11-04T03:14:37.112476",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "HAPPY FARM",
@@ -664,7 +684,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669298",
       "last_seen": "2026-11-04T03:14:37.112037",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "KLESRULLE",
@@ -704,7 +725,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669224",
       "last_seen": "2026-11-04T03:14:37.111620",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PEACH PARTY",
@@ -744,7 +766,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668961",
       "last_seen": "2026-11-04T03:14:37.110430",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Powerking Energidrikk 250ml boks",
@@ -767,7 +790,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.16
+      "price_per_100ml": 5.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Powerking Energidrikk 250ml boks",
@@ -790,7 +814,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.16
+      "price_per_100ml": 5.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Powerking Energidrikk 250ml boks",
@@ -813,7 +838,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.16
+      "price_per_100ml": 5.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Powerking Zero Energidrikk 250ml boks",
@@ -836,7 +862,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.16
+      "price_per_100ml": 5.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SALTY SMILES",
@@ -876,7 +903,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668819",
       "last_seen": "2026-11-04T03:14:37.109617",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SOUR COLA SKULLS",
@@ -916,7 +944,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668673",
       "last_seen": "2026-11-04T03:14:37.108853",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SWEET LOVE",
@@ -956,7 +985,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668576",
       "last_seen": "2026-11-04T03:14:37.108307",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 250ml boks",
@@ -979,7 +1009,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.5
+      "price_per_100ml": 5.5,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Maiskorn 380g Eldorado",
@@ -1002,7 +1033,8 @@
       "quantity": 1,
       "unit_size": 380.0,
       "size_unit": "g",
-      "price_per_kg": 36.58
+      "price_per_kg": 36.58,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "GRØT SØTPOT/BLÅBÆR",
@@ -1042,7 +1074,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669657",
       "last_seen": "2026-11-04T03:14:37.113863",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SELSKAPSERTER",
@@ -1082,7 +1115,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669013",
       "last_seen": "2026-11-04T03:14:37.110731",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Red Bull Energidrikk 250ml boks",
@@ -1105,7 +1139,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.98
+      "price_per_100ml": 5.98,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -1128,7 +1163,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.98
+      "price_per_100ml": 5.98,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Hverdagsgrovt 750g Bakehuset",
@@ -1151,7 +1187,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 20.0
+      "price_per_kg": 20.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Peanøtter 275g Eldorado",
@@ -1174,7 +1211,8 @@
       "quantity": 1,
       "unit_size": 275.0,
       "size_unit": "g",
-      "price_per_kg": 54.55
+      "price_per_kg": 54.55,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Powerade Sport Mountain Blast 0,5l flaske",
@@ -1197,7 +1235,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.0
+      "price_per_100ml": 3.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Sjokolademelk 0,5l Q",
@@ -1220,7 +1259,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.0
+      "price_per_100ml": 3.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Smoothie Mango&pasjon 250ml Bendit",
@@ -1243,7 +1283,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.0
+      "price_per_100ml": 6.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Wiener Hvit Sjokolade & Bringebær 100g",
@@ -1306,7 +1347,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 106.0
+      "price_per_kg": 106.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice Original 250ml Sunniva",
@@ -1329,7 +1371,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "POPCORN S&O",
@@ -1369,7 +1412,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668926",
       "last_seen": "2026-11-04T03:14:37.110243",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "COLG HARRY POTTER",
@@ -1409,7 +1453,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669514",
       "last_seen": "2026-11-04T03:14:37.113027",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Iskaffe Cappuccino 330ml Tine",
@@ -1432,7 +1477,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.28
+      "price_per_100ml": 5.28,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Mocca 330ml Tine",
@@ -1455,7 +1501,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.28
+      "price_per_100ml": 5.28,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BRØDPOSE 6L",
@@ -1738,7 +1785,8 @@
       "quantity": 1,
       "unit_size": 110.0,
       "size_unit": "g",
-      "price_per_kg": 162.73
+      "price_per_kg": 162.73,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Råkost Mix 250g Grønn&frisk",
@@ -1765,7 +1813,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 72.52
+      "price_per_kg": 72.52,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "AVFALLSPOSE 15L",
@@ -1808,7 +1857,8 @@
       "quantity": 1,
       "unit_size": 15000.0,
       "size_unit": "ml",
-      "price_per_100ml": 0.13
+      "price_per_100ml": 0.13,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Burn Original 0,5l boks",
@@ -1888,7 +1938,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669264",
       "last_seen": "2026-11-04T03:14:37.111881",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Monster Aussie Lemonade 0,5l boks",
@@ -2120,7 +2171,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668772",
       "last_seen": "2026-11-04T03:14:37.109363",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 0,5% 1l Q",
@@ -2143,7 +2195,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.93
+      "price_per_100ml": 1.93,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Tine",
@@ -2166,7 +2219,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.94
+      "price_per_100ml": 1.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -2189,7 +2243,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.94
+      "price_per_100ml": 1.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "APPELSIN&INGEFÆR",
@@ -2229,7 +2284,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669480",
       "last_seen": "2026-11-04T03:14:37.112828",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "BUBBLE BUBBLIZZ",
@@ -2269,7 +2325,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669115",
       "last_seen": "2026-11-04T03:14:37.111308",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Brokkoli 1 stk à 400g",
@@ -2349,7 +2406,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669310",
       "last_seen": "2026-11-04T03:14:37.112100",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "GRØT PASTI/FERSKEN",
@@ -2389,7 +2447,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669304",
       "last_seen": "2026-11-04T03:14:37.112068",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "HÅNDSÅPE SENSITIV",
@@ -2429,7 +2488,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669281",
       "last_seen": "2026-11-04T03:14:37.111942",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Iskaffe Cappuccino uten 330ml Tine",
@@ -2452,7 +2512,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.03
+      "price_per_100ml": 6.03,
+      "url": "https://www.example.com/"
     },
     {
       "name": "JORDBÆRFISK",
@@ -2492,7 +2553,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669573",
       "last_seen": "2026-11-04T03:14:37.113351",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PROTEINBAR NOUGAT",
@@ -2532,7 +2594,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668893",
       "last_seen": "2026-11-04T03:14:37.110053",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PROTEINBAR PEANØTT",
@@ -2572,7 +2635,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668887",
       "last_seen": "2026-11-04T03:14:37.110021",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "R TUNFISK",
@@ -2612,7 +2676,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668546",
       "last_seen": "2026-11-04T03:14:37.108149",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "R VAFFELKJEKS",
@@ -2652,7 +2717,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668865",
       "last_seen": "2026-11-04T03:14:37.109881",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SJOKO POPP",
@@ -2692,7 +2758,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668785",
       "last_seen": "2026-11-04T03:14:37.109427",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SOUR CHEWY CANDY",
@@ -2732,7 +2799,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669601",
       "last_seen": "2026-11-04T03:14:37.113512",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPAGETTISAUS",
@@ -2772,7 +2840,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668651",
       "last_seen": "2026-11-04T03:14:37.108727",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPARKLING MANDARIN",
@@ -2812,7 +2881,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668645",
       "last_seen": "2026-11-04T03:14:37.108691",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SURE PÆRER",
@@ -2852,7 +2922,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669567",
       "last_seen": "2026-11-04T03:14:37.113318",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Ananas 200g Cevita",
@@ -2875,7 +2946,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 100.0
+      "price_per_kg": 100.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Crispi Salat 150g",
@@ -2898,7 +2970,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 133.33
+      "price_per_kg": 133.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Fiberstykker Funkygine 3stk 225g Bakehuset",
@@ -2922,7 +2995,8 @@
       "unit_size": 225.0,
       "size_unit": "g",
       "price_per_kg": 29.63,
-      "price_per_piece": 6.67
+      "price_per_piece": 6.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Grana Padano Revet 80g Eldorado",
@@ -2945,7 +3019,8 @@
       "quantity": 1,
       "unit_size": 80.0,
       "size_unit": "g",
-      "price_per_kg": 250.0
+      "price_per_kg": 250.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Hjertesalat 2pk Gartner",
@@ -2965,7 +3040,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013880",
       "last_seen": "2026-10-31T20:59:01.744468",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Jarlsberg 27% skivet 120g Tine",
@@ -2988,7 +3064,8 @@
       "quantity": 1,
       "unit_size": 120.0,
       "size_unit": "g",
-      "price_per_kg": 166.67
+      "price_per_kg": 166.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Norvegia 26% skivet 150g Tine",
@@ -3011,7 +3088,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 133.33
+      "price_per_kg": 133.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Potetskruer Salt 85g Maarud",
@@ -3034,7 +3112,8 @@
       "quantity": 1,
       "unit_size": 85.0,
       "size_unit": "g",
-      "price_per_kg": 235.29
+      "price_per_kg": 235.29,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Red Bull Energidrikk 473ml boks",
@@ -3057,7 +3136,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.23
+      "price_per_100ml": 4.23,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Tomat Søt 175g Gartner",
@@ -3080,7 +3160,8 @@
       "quantity": 1,
       "unit_size": 175.0,
       "size_unit": "g",
-      "price_per_kg": 114.29
+      "price_per_kg": 114.29,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Østavind skivet 150g Tine",
@@ -3103,7 +3184,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 133.33
+      "price_per_kg": 133.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Iskaffe Cappuccino 330ml Tine",
@@ -3126,7 +3208,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.12
+      "price_per_100ml": 6.12,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Caramel Salty uten 330ml Tine",
@@ -3149,7 +3232,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.12
+      "price_per_100ml": 6.12,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Latte uten 330ml Tine",
@@ -3172,7 +3256,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.12
+      "price_per_100ml": 6.12,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Mocca 330ml Tine",
@@ -3195,7 +3280,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.12
+      "price_per_100ml": 6.12,
+      "url": "https://www.example.com/"
     },
     {
       "name": "GROVREV MAKR CHILI",
@@ -3235,7 +3321,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669098",
       "last_seen": "2026-11-04T03:14:37.111212",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1% 1l Q",
@@ -3258,7 +3345,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.14
+      "price_per_100ml": 2.14,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Q",
@@ -3281,7 +3369,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.16
+      "price_per_100ml": 2.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Tine",
@@ -3304,7 +3393,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.17
+      "price_per_100ml": 2.17,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Coca-cola Zero 0,33l boks",
@@ -3327,7 +3417,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Iskaffe Cappuccino 330ml Tine",
@@ -3350,7 +3441,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Cappuccino uten 330ml Tine",
@@ -3373,7 +3465,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Caramel Salty uten 330ml Tine",
@@ -3396,7 +3489,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Latte uten 330ml Tine",
@@ -3419,7 +3513,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Mocca 330ml Tine",
@@ -3442,7 +3537,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.64
+      "price_per_100ml": 6.64,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iste Fersken 0,5l flaske Sunniva",
@@ -3465,7 +3561,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.38
+      "price_per_100ml": 4.38,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Lettmelk 0,5% 1l Tine",
@@ -3488,7 +3585,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.19
+      "price_per_100ml": 2.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Tine",
@@ -3511,7 +3609,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.19
+      "price_per_100ml": 2.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -3534,7 +3633,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.19
+      "price_per_100ml": 2.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PROTEINBAR DADDEL",
@@ -3574,7 +3674,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668898",
       "last_seen": "2026-11-04T03:14:37.110085",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "RED BULL CHERRY",
@@ -3614,7 +3715,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668859",
       "last_seen": "2026-11-04T03:14:37.109849",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Tørst Energidrikk 0,5l boks",
@@ -3637,7 +3739,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.38
+      "price_per_100ml": 4.38,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Nice Flerkornchips Jalapeño 80 g",
@@ -3660,7 +3763,8 @@
       "quantity": 1,
       "unit_size": 80.0,
       "size_unit": "g",
-      "price_per_kg": 280.0
+      "price_per_kg": 280.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Q",
@@ -3683,7 +3787,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.25
+      "price_per_100ml": 2.25,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 2l First Price",
@@ -3706,7 +3811,8 @@
       "quantity": 1,
       "unit_size": 2000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.15
+      "price_per_100ml": 1.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 2l First Price",
@@ -3729,7 +3835,8 @@
       "quantity": 1,
       "unit_size": 2000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.15
+      "price_per_100ml": 1.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Burn Original 0,25l boks",
@@ -3752,7 +3859,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.16
+      "price_per_100ml": 9.16,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Iskaffe Cappuccino 330ml Tine",
@@ -3775,7 +3883,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.94
+      "price_per_100ml": 6.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Cappuccino uten 330ml Tine",
@@ -3798,7 +3907,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.94
+      "price_per_100ml": 6.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Caramel Salty uten 330ml Tine",
@@ -3821,7 +3931,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.94
+      "price_per_100ml": 6.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Latte uten 330ml Tine",
@@ -3844,7 +3955,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.94
+      "price_per_100ml": 6.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Mocca 330ml Tine",
@@ -3867,7 +3979,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.94
+      "price_per_100ml": 6.94,
+      "url": "https://www.example.com/"
     },
     {
       "name": "KARDEMOMMESKILLING",
@@ -3907,7 +4020,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669248",
       "last_seen": "2026-11-04T03:14:37.111756",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 0,5% 1l Q",
@@ -3930,7 +4044,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.29
+      "price_per_100ml": 2.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% 1l Tine",
@@ -3953,7 +4068,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.29
+      "price_per_100ml": 2.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk 250ml boks",
@@ -3976,7 +4092,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.16
+      "price_per_100ml": 9.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 250ml boks",
@@ -3999,7 +4116,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.16
+      "price_per_100ml": 9.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -4022,7 +4140,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.16
+      "price_per_100ml": 9.16,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SKYR BLÅBÆR & ACAI",
@@ -4062,7 +4181,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668766",
       "last_seen": "2026-11-04T03:14:37.109330",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SKYR MANGO&VAN",
@@ -4102,7 +4222,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668753",
       "last_seen": "2026-11-04T03:14:37.109264",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "YT SHAKE JORDB/BA",
@@ -4142,7 +4263,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668366",
       "last_seen": "2026-11-04T03:14:37.107370",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1% 1l Q",
@@ -4165,7 +4287,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.35
+      "price_per_100ml": 2.35,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -4188,7 +4311,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.35
+      "price_per_100ml": 2.35,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 2l First Price",
@@ -4211,7 +4335,8 @@
       "quantity": 1,
       "unit_size": 2000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.19
+      "price_per_100ml": 1.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "ITALIENSK SALAT",
@@ -4251,7 +4376,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669275",
       "last_seen": "2026-11-04T03:14:37.111910",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1% 1l Q",
@@ -4274,7 +4400,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.39
+      "price_per_100ml": 2.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1% 1l Q",
@@ -4297,7 +4424,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.39
+      "price_per_100ml": 2.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -4320,7 +4448,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.39
+      "price_per_100ml": 2.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -4343,7 +4472,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.39
+      "price_per_100ml": 2.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 250ml boks",
@@ -4366,7 +4496,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.56
+      "price_per_100ml": 9.56,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -4389,7 +4520,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.56
+      "price_per_100ml": 9.56,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk 473ml boks",
@@ -4412,7 +4544,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.06
+      "price_per_100ml": 5.06,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 473ml boks",
@@ -4435,7 +4568,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.06
+      "price_per_100ml": 5.06,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grønnkål 150g Grønn&frisk",
@@ -4515,7 +4649,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668759",
       "last_seen": "2026-11-04T03:14:37.109297",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Avocado stykk",
@@ -4592,7 +4727,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668517",
       "last_seen": "2026-11-04T03:14:37.108369",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Coconut Cream 250ml St.maria",
@@ -4668,7 +4804,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669497",
       "last_seen": "2026-11-04T03:14:37.112922",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "DLN SJOKOPEANØTT",
@@ -4708,7 +4845,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669474",
       "last_seen": "2026-11-04T03:14:37.112796",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FRESH BOWLS AND",
@@ -4748,7 +4886,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669550",
       "last_seen": "2026-11-04T03:14:37.113214",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "GOURMET REVEL",
@@ -4788,7 +4927,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669327",
       "last_seen": "2026-11-04T03:14:37.112195",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "GRØNNSAKSBASE",
@@ -4828,7 +4968,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669018",
       "last_seen": "2026-11-04T03:14:37.110764",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "KJØKKEN HÅNDSÅPE",
@@ -4868,7 +5009,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669230",
       "last_seen": "2026-11-04T03:14:37.111651",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "KRYSSORDPENN",
@@ -4908,7 +5050,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669160",
       "last_seen": "2026-11-04T03:14:37.111559",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Knatter Frukt 100g Brynild",
@@ -4931,7 +5074,8 @@
       "quantity": 1,
       "unit_size": 100.0,
       "size_unit": "g",
-      "price_per_kg": 249.0
+      "price_per_kg": 249.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Laban Seigmenn 260g Nidar",
@@ -4958,7 +5102,8 @@
       "quantity": 1,
       "unit_size": 260.0,
       "size_unit": "g",
-      "price_per_kg": 95.77
+      "price_per_kg": 95.77,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Lettmelk 0,5% 1l Q",
@@ -4981,7 +5126,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.49
+      "price_per_100ml": 2.49,
+      "url": "https://www.example.com/"
     },
     {
       "name": "MAKRELL GROVHAKKET",
@@ -5021,7 +5167,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668534",
       "last_seen": "2026-11-04T03:14:37.108086",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "NIVEA CREME",
@@ -5061,7 +5208,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669029",
       "last_seen": "2026-11-04T03:14:37.110832",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -5084,7 +5232,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 9.96
+      "price_per_100ml": 9.96,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Curry Paste 110g St.maria",
@@ -5147,7 +5296,8 @@
       "quantity": 1,
       "unit_size": 65.0,
       "size_unit": "g",
-      "price_per_kg": 383.08
+      "price_per_kg": 383.08,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "SOYASAUS SALTREDUS",
@@ -5187,7 +5337,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668656",
       "last_seen": "2026-11-04T03:14:37.108758",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Kyllinglår Grillet Kald pr stykk",
@@ -5207,7 +5358,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013695",
       "last_seen": "2026-10-31T20:59:01.744296",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "RITZ KJEKS",
@@ -5247,7 +5399,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668842",
       "last_seen": "2026-11-04T03:14:37.109753",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grønnkål Mix 300g Grønn&frisk",
@@ -5274,7 +5427,8 @@
       "quantity": 1,
       "unit_size": 300.0,
       "size_unit": "g",
-      "price_per_kg": 86.1
+      "price_per_kg": 86.1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Spinat 200g Grønn&frisk",
@@ -5354,7 +5508,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669606",
       "last_seen": "2026-11-04T03:14:37.113545",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettrømme 17% 300g Q",
@@ -5381,7 +5536,8 @@
       "quantity": 1,
       "unit_size": 300.0,
       "size_unit": "g",
-      "price_per_kg": 86.33
+      "price_per_kg": 86.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "MONSTER VICE GUAVA",
@@ -5421,7 +5577,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669041",
       "last_seen": "2026-11-04T03:14:37.110896",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Red Bull Energidrikk 250ml boks",
@@ -5444,7 +5601,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk 250ml boks",
@@ -5467,7 +5625,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 250ml boks",
@@ -5490,7 +5649,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 250ml boks",
@@ -5513,7 +5673,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -5536,7 +5697,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Smoothie Blåbær&eple 250ml Bendit",
@@ -5559,7 +5721,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Smoothie Bringebær&jordbær 250ml Bendit",
@@ -5582,7 +5745,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.36
+      "price_per_100ml": 10.36,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice Original 250ml Sunniva",
@@ -5605,7 +5769,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.6
+      "price_per_100ml": 10.6,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Cappuccino 330ml Tine",
@@ -5628,7 +5793,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.15
+      "price_per_100ml": 8.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Cappuccino uten 330ml Tine",
@@ -5651,7 +5817,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.15
+      "price_per_100ml": 8.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Caramel Salty uten 330ml Tine",
@@ -5674,7 +5841,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.15
+      "price_per_100ml": 8.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Latte uten 330ml Tine",
@@ -5697,7 +5865,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.15
+      "price_per_100ml": 8.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Iskaffe Mocca 330ml Tine",
@@ -5720,7 +5889,8 @@
       "quantity": 1,
       "unit_size": 330.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.15
+      "price_per_100ml": 8.15,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk 250ml boks",
@@ -5743,7 +5913,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.76
+      "price_per_100ml": 10.76,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Yellow Edition 250ml boks",
@@ -5766,7 +5937,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "ml",
-      "price_per_100ml": 10.76
+      "price_per_100ml": 10.76,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SURE SKALLER",
@@ -5806,7 +5978,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668582",
       "last_seen": "2026-11-04T03:14:37.108338",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Sandefjordsmør Original 29g Toro",
@@ -5829,7 +6002,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 927.59
+      "price_per_kg": 927.59,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Toro Sandefjordsmør Original 29g",
@@ -5852,7 +6026,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 927.59
+      "price_per_kg": 927.59,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Toro Sandefjordsmør Original 29g",
@@ -5875,7 +6050,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 927.59
+      "price_per_kg": 927.59,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Toro Sandefjordsmør Original 29g",
@@ -5898,7 +6074,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 927.59
+      "price_per_kg": 927.59,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% Laktosefri 1l Tine",
@@ -5921,7 +6098,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.74
+      "price_per_100ml": 2.74,
+      "url": "https://www.example.com/"
     },
     {
       "name": "OVNSBAKT SØTPOTET",
@@ -5961,7 +6139,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668979",
       "last_seen": "2026-11-04T03:14:37.110528",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Toro Sandefjordsmør Original 29g",
@@ -5984,7 +6163,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 962.07
+      "price_per_kg": 962.07,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Wok Mix 300g Grønn&frisk",
@@ -6047,7 +6227,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 142.5
+      "price_per_kg": 142.5,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Castello Whipped Cream Cheese Garlic 125g",
@@ -6070,7 +6251,8 @@
       "quantity": 1,
       "unit_size": 125.0,
       "size_unit": "g",
-      "price_per_kg": 231.2
+      "price_per_kg": 231.2,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Propud Chocolate 200g",
@@ -6093,7 +6275,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 144.5
+      "price_per_kg": 144.5,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SNACK MARGHERITA",
@@ -6133,7 +6316,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668684",
       "last_seen": "2026-11-04T03:14:37.108915",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SNACK MEATFEAST",
@@ -6173,7 +6357,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668679",
       "last_seen": "2026-11-04T03:14:37.108884",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1,0% 1l Tine",
@@ -6196,7 +6381,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.99
+      "price_per_100ml": 2.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 2l First Price",
@@ -6219,7 +6405,8 @@
       "quantity": 1,
       "unit_size": 2000.0,
       "size_unit": "ml",
-      "price_per_100ml": 1.49
+      "price_per_100ml": 1.49,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BALSAM SENSITIV",
@@ -6259,7 +6446,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669634",
       "last_seen": "2026-11-04T03:14:37.113725",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "CHAMPAGNEGLASS",
@@ -6299,7 +6487,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669544",
       "last_seen": "2026-11-04T03:14:37.113181",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Cashewnøtter Saltet 150g Eldorado",
@@ -6322,7 +6511,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 199.33
+      "price_per_kg": 199.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "DUSJSÅPE SENSITIVE",
@@ -6362,7 +6552,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669439",
       "last_seen": "2026-11-04T03:14:37.112602",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "EUCAMENTHOL",
@@ -6402,7 +6593,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669432",
       "last_seen": "2026-11-04T03:14:37.112571",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FLASKEPOSE",
@@ -6442,7 +6634,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669366",
       "last_seen": "2026-11-04T03:14:37.112413",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FRUKT TYGGIS",
@@ -6482,7 +6675,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669339",
       "last_seen": "2026-11-04T03:14:37.112258",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "GAVEPOSE 3PK",
@@ -6522,7 +6716,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669333",
       "last_seen": "2026-11-04T03:14:37.112226",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Gifflar Kanel 300g Pågen",
@@ -6581,7 +6776,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 2.99
+      "price_per_100ml": 2.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "MAXIM GEL DRINK",
@@ -6621,7 +6817,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669069",
       "last_seen": "2026-11-04T03:14:37.111055",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Mors Grovbrød 750g Bakehuset",
@@ -6644,7 +6841,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 39.87
+      "price_per_kg": 39.87,
+      "url": "https://www.example.com/"
     },
     {
       "name": "POTETCHIPS M/SALT",
@@ -6684,7 +6882,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668920",
       "last_seen": "2026-11-04T03:14:37.110211",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "RAB/HYLLEBLOMST",
@@ -6724,7 +6923,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669349",
       "last_seen": "2026-11-04T03:14:37.112320",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "REKESALAT",
@@ -6764,7 +6964,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668848",
       "last_seen": "2026-11-04T03:14:37.109784",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Rømme 35% 300g Q",
@@ -6787,7 +6988,8 @@
       "quantity": 1,
       "unit_size": 300.0,
       "size_unit": "g",
-      "price_per_kg": 99.67
+      "price_per_kg": 99.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "SJAMPO SENSITIVE",
@@ -6827,7 +7029,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668791",
       "last_seen": "2026-11-04T03:14:37.109458",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SJOKOBÆR BJØRNEBÆR",
@@ -6867,7 +7070,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668779",
       "last_seen": "2026-11-04T03:14:37.109395",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPEARMINT",
@@ -6907,7 +7111,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668640",
       "last_seen": "2026-11-04T03:14:37.108653",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPRINKLED FOAMIES",
@@ -6947,7 +7152,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669086",
       "last_seen": "2026-11-04T03:14:37.111182",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Supermix Original 220g Brynild",
@@ -6998,7 +7204,8 @@
       "quantity": 1,
       "unit_size": 29.0,
       "size_unit": "g",
-      "price_per_kg": 1031.03
+      "price_per_kg": 1031.03,
+      "url": "https://www.example.com/"
     },
     {
       "name": "VINGLASS",
@@ -7038,7 +7245,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668488",
       "last_seen": "2026-11-04T03:14:37.107833",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Kjøttpølse Skinnfri 450g Gilde",
@@ -7061,7 +7269,8 @@
       "quantity": 1,
       "unit_size": 450.0,
       "size_unit": "g",
-      "price_per_kg": 66.67
+      "price_per_kg": 66.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Kokt Skinke Ekte 110g Gilde",
@@ -7084,7 +7293,8 @@
       "quantity": 1,
       "unit_size": 110.0,
       "size_unit": "g",
-      "price_per_kg": 272.73
+      "price_per_kg": 272.73,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Leverpostei Ovnsbakt Bacon 180g Gilde",
@@ -7107,7 +7317,8 @@
       "quantity": 1,
       "unit_size": 180.0,
       "size_unit": "g",
-      "price_per_kg": 168.89
+      "price_per_kg": 168.89,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Rotgrønnsaker 600g Grønn&frisk",
@@ -7187,7 +7398,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668618",
       "last_seen": "2026-11-04T03:14:37.108528",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FRUS MANDARIN MANG",
@@ -7227,7 +7439,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669426",
       "last_seen": "2026-11-04T03:14:37.112539",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "KVARG",
@@ -7267,7 +7480,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668396",
       "last_seen": "2026-11-04T03:14:37.107417",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 90ml Hennig-olsen",
@@ -7290,7 +7504,8 @@
       "quantity": 1,
       "unit_size": 90.0,
       "size_unit": "ml",
-      "price_per_100ml": 36.11
+      "price_per_100ml": 36.11,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Dadler Økologisk 150g Helios",
@@ -7386,7 +7601,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668690",
       "last_seen": "2026-11-04T03:14:37.108947",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 0,5% Laktosefri 1l Tine",
@@ -7409,7 +7625,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.29
+      "price_per_100ml": 3.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% Laktosefri 1l Tine",
@@ -7432,7 +7649,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.29
+      "price_per_100ml": 3.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Lettmelk 0,5% Laktosefri 1l Tine",
@@ -7455,7 +7673,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.29
+      "price_per_100ml": 3.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Nøtter Søt&salt 160g Eldorado",
@@ -7478,7 +7697,8 @@
       "quantity": 1,
       "unit_size": 160.0,
       "size_unit": "g",
-      "price_per_kg": 205.62
+      "price_per_kg": 205.62,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "YOGHURT NATURELL",
@@ -7518,7 +7738,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668417",
       "last_seen": "2026-11-04T03:14:37.107488",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PENNE GLUTENFRI",
@@ -7558,7 +7779,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668955",
       "last_seen": "2026-11-04T03:14:37.110399",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Creme Fraiche 35% 300g Q",
@@ -7581,7 +7803,8 @@
       "quantity": 1,
       "unit_size": 300.0,
       "size_unit": "g",
-      "price_per_kg": 113.0
+      "price_per_kg": 113.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "FRANSKE CREPES",
@@ -7621,7 +7844,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669355",
       "last_seen": "2026-11-04T03:14:37.112351",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Leverpostei Ovnsbakt Bacon 180g Gilde",
@@ -7644,7 +7868,8 @@
       "quantity": 1,
       "unit_size": 180.0,
       "size_unit": "g",
-      "price_per_kg": 188.33
+      "price_per_kg": 188.33,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Mozzarella Norsk 225g Tine",
@@ -7671,7 +7896,8 @@
       "quantity": 1,
       "unit_size": 225.0,
       "size_unit": "g",
-      "price_per_kg": 150.67
+      "price_per_kg": 150.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "R PROTEINRINGER",
@@ -7711,7 +7937,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668876",
       "last_seen": "2026-11-04T03:14:37.109951",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SULKE HAZY IPA",
@@ -7751,7 +7978,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668593",
       "last_seen": "2026-11-04T03:14:37.108400",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1% Laktosefri 1l Tine",
@@ -7774,7 +8002,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.45
+      "price_per_100ml": 3.45,
+      "url": "https://www.example.com/"
     },
     {
       "name": "CHOCOLATE CAKE",
@@ -7814,7 +8043,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669629",
       "last_seen": "2026-11-04T03:14:37.113676",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "CINNAMON BUN",
@@ -7854,7 +8084,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669623",
       "last_seen": "2026-11-04T03:14:37.113644",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "GRANA PADANO FLAK",
@@ -7894,7 +8125,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669322",
       "last_seen": "2026-11-04T03:14:37.112163",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "LEPPEPOMADE ROSY",
@@ -7934,7 +8166,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668476",
       "last_seen": "2026-11-04T03:14:37.107768",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lettmelk 1% Laktosefri 1l Tine",
@@ -7957,7 +8190,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.49
+      "price_per_100ml": 3.49,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Mango/eple Juice Premium 1l Sunniva",
@@ -7984,7 +8218,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.49
+      "price_per_100ml": 3.49,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "SALTY CARAMEL",
@@ -8024,7 +8259,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669617",
       "last_seen": "2026-11-04T03:14:37.113611",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SALTY PEANUT",
@@ -8064,7 +8300,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669612",
       "last_seen": "2026-11-04T03:14:37.113579",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Soft Shake Sjokolade 210ml Hennig-olsen",
@@ -8087,7 +8324,8 @@
       "quantity": 1,
       "unit_size": 210.0,
       "size_unit": "ml",
-      "price_per_100ml": 16.62
+      "price_per_100ml": 16.62,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "TABS COLLAGEN V.C",
@@ -8127,7 +8365,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669035",
       "last_seen": "2026-11-04T03:14:37.110864",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "UTS JORDBÆR",
@@ -8167,7 +8406,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668599",
       "last_seen": "2026-11-04T03:14:37.108432",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Yoghurt Kokos 4x150g Tine",
@@ -8190,7 +8430,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 232.67
+      "price_per_kg": 232.67,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "FLØTESAUS",
@@ -8230,7 +8471,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669361",
       "last_seen": "2026-11-04T03:14:37.112382",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 90ml Hennig-olsen",
@@ -8253,7 +8495,8 @@
       "quantity": 1,
       "unit_size": 90.0,
       "size_unit": "ml",
-      "price_per_100ml": 38.89
+      "price_per_100ml": 38.89,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 90ml Hennig-olsen",
@@ -8276,7 +8519,8 @@
       "quantity": 1,
       "unit_size": 90.0,
       "size_unit": "ml",
-      "price_per_100ml": 38.89
+      "price_per_100ml": 38.89,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovt Bondebrød 660g",
@@ -8299,7 +8543,8 @@
       "quantity": 1,
       "unit_size": 660.0,
       "size_unit": "g",
-      "price_per_kg": 53.03
+      "price_per_kg": 53.03,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Grovt Solsikkebrød Fransk 700g",
@@ -8379,7 +8624,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669081",
       "last_seen": "2026-11-04T03:14:37.111118",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "ALOE VERA DEO",
@@ -8419,7 +8665,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669457",
       "last_seen": "2026-11-04T03:14:37.112707",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "DR. GREVE ANTIPERS",
@@ -8459,7 +8706,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669451",
       "last_seen": "2026-11-04T03:14:37.112666",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Kefir Økologisk 1000g Tine",
@@ -8486,7 +8734,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 35.9
+      "price_per_kg": 35.9,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Lettmelk 1% Laktosefri 1l Tine",
@@ -8509,7 +8758,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.59
+      "price_per_100ml": 3.59,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 90ml Hennig-olsen",
@@ -8532,7 +8782,8 @@
       "quantity": 1,
       "unit_size": 90.0,
       "size_unit": "ml",
-      "price_per_100ml": 40.0
+      "price_per_100ml": 40.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Leverpostei Ovnsbakt Bacon 180g Gilde",
@@ -8555,7 +8806,8 @@
       "quantity": 1,
       "unit_size": 180.0,
       "size_unit": "g",
-      "price_per_kg": 202.78
+      "price_per_kg": 202.78,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice Premium 1l Sunniva",
@@ -8618,7 +8870,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.69
+      "price_per_100ml": 3.69,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/Fruktkjøtt 1l Sunniva",
@@ -8641,7 +8894,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.69
+      "price_per_100ml": 3.69,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/Fruktkjøtt 1l Sunniva",
@@ -8664,7 +8918,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.69
+      "price_per_100ml": 3.69,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Eple&appelsin m/kanel&kardem Presset 1l Sunniva",
@@ -8815,7 +9070,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.69
+      "price_per_100ml": 3.69,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Leverpostei Ovnsbakt Bacon 180g Gilde",
@@ -8838,7 +9094,8 @@
       "quantity": 1,
       "unit_size": 180.0,
       "size_unit": "g",
-      "price_per_kg": 205.0
+      "price_per_kg": 205.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Leverpostei Ovnsbakt Bacon 180g Gilde",
@@ -8861,7 +9118,8 @@
       "quantity": 1,
       "unit_size": 180.0,
       "size_unit": "g",
-      "price_per_kg": 205.0
+      "price_per_kg": 205.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "MINIPIZZABUNN 4PK",
@@ -8901,7 +9159,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669047",
       "last_seen": "2026-11-04T03:14:37.110928",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PISTASJKJERNER",
@@ -8941,7 +9200,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668950",
       "last_seen": "2026-11-04T03:14:37.110368",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Tomat Søt 175g Shaker Season",
@@ -8968,7 +9228,8 @@
       "quantity": 1,
       "unit_size": 175.0,
       "size_unit": "g",
-      "price_per_kg": 210.86
+      "price_per_kg": 210.86,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "WIPE EDDIK",
@@ -9008,7 +9269,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669259",
       "last_seen": "2026-11-04T03:14:37.111819",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "RED BULL WINTER 26",
@@ -9048,7 +9310,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668854",
       "last_seen": "2026-11-04T03:14:37.109815",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -9071,7 +9334,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.75
+      "price_per_100ml": 3.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "CHOKO KARMEL",
@@ -9111,7 +9375,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668996",
       "last_seen": "2026-11-04T03:14:37.110622",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "LATZ SOUP FARM SEL",
@@ -9151,7 +9416,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669149",
       "last_seen": "2026-11-04T03:14:37.111496",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MINI PERLER",
@@ -9191,7 +9457,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668990",
       "last_seen": "2026-11-04T03:14:37.110591",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "POTETGULL INTENSE",
@@ -9231,7 +9498,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668915",
       "last_seen": "2026-11-04T03:14:37.110180",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "YOGHURT VANILJE",
@@ -9271,7 +9539,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668410",
       "last_seen": "2026-11-04T03:14:37.107454",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "TORTIGLIONI GFR",
@@ -9311,7 +9580,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668506",
       "last_seen": "2026-11-04T03:14:37.107929",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PRESTOST",
@@ -9351,7 +9621,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669651",
       "last_seen": "2026-11-04T03:14:37.113830",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "R SPECULOOS",
@@ -9391,7 +9662,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668635",
       "last_seen": "2026-11-04T03:14:37.108622",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PASTASLEIV 31CM R",
@@ -9431,7 +9703,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668967",
       "last_seen": "2026-11-04T03:14:37.110462",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Appelsinjuice m/Fruktkjøtt 1l Sunniva",
@@ -9454,7 +9727,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.99
+      "price_per_100ml": 3.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/Fruktkjøtt 1l Sunniva",
@@ -9477,7 +9751,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 3.99
+      "price_per_100ml": 3.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BARISTA KOKOS",
@@ -9517,7 +9792,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668667",
       "last_seen": "2026-11-04T03:14:37.108821",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Bakepotet 4stk",
@@ -9619,7 +9895,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669491",
       "last_seen": "2026-11-04T03:14:37.112892",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "DLN SWEET & SPICY",
@@ -9659,7 +9936,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668570",
       "last_seen": "2026-11-04T03:14:37.108275",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "EKTE REVET",
@@ -9699,7 +9977,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668564",
       "last_seen": "2026-11-04T03:14:37.108243",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Fitness Frokost 375g Nestle",
@@ -9779,7 +10058,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669316",
       "last_seen": "2026-11-04T03:14:37.112132",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grovbrød Mix m/Havre Gl.Fri 424g Møllerens",
@@ -9802,7 +10082,8 @@
       "quantity": 1,
       "unit_size": 424.0,
       "size_unit": "g",
-      "price_per_kg": 94.1
+      "price_per_kg": 94.1,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovbrød Mix m/Havre Gl.Fri 424g Møllerens",
@@ -9825,7 +10106,8 @@
       "quantity": 1,
       "unit_size": 424.0,
       "size_unit": "g",
-      "price_per_kg": 94.1
+      "price_per_kg": 94.1,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kims Potetgull Mexican Fiesta 200g",
@@ -9848,7 +10130,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 199.5
+      "price_per_kg": 199.5,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "LYS SJOKOLADESAUS",
@@ -9888,7 +10171,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669109",
       "last_seen": "2026-11-04T03:14:37.111276",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MAGNESIUMSITRAT",
@@ -9928,7 +10212,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669063",
       "last_seen": "2026-11-04T03:14:37.111024",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MAIS EXTRA CRISPY",
@@ -9968,7 +10253,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669104",
       "last_seen": "2026-11-04T03:14:37.111244",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MATCHA STRAWBERRY",
@@ -10008,7 +10294,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669293",
       "last_seen": "2026-11-04T03:14:37.112006",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "NUDLER BIFFSMAK",
@@ -10048,7 +10335,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668357",
       "last_seen": "2026-11-04T03:14:37.107270",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Nidar Favoritter Troika 200g",
@@ -10075,7 +10363,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 199.5
+      "price_per_kg": 199.5,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Red Bull Energidrikk 473ml boks",
@@ -10098,7 +10387,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.44
+      "price_per_100ml": 8.44,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 473ml boks",
@@ -10125,7 +10415,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.44
+      "price_per_100ml": 8.44,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 473ml boks",
@@ -10148,7 +10439,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.44
+      "price_per_100ml": 8.44,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 473ml boks",
@@ -10171,7 +10463,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.44
+      "price_per_100ml": 8.44,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk Sukkerfri 473ml boks",
@@ -10194,7 +10487,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.44
+      "price_per_100ml": 8.44,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SOYADRIKK",
@@ -10234,7 +10528,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668661",
       "last_seen": "2026-11-04T03:14:37.108790",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPORTSVASK",
@@ -10274,7 +10569,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668629",
       "last_seen": "2026-11-04T03:14:37.108591",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SRIRACHA OST",
@@ -10314,7 +10610,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669236",
       "last_seen": "2026-11-04T03:14:37.111726",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Sjokolade Mørk 150g Minde",
@@ -10390,7 +10687,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668500",
       "last_seen": "2026-11-04T03:14:37.107897",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grana Padano 200g Eldorado",
@@ -10413,7 +10711,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 200.0
+      "price_per_kg": 200.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Smøremyk 390g Tine",
@@ -10436,7 +10735,8 @@
       "quantity": 1,
       "unit_size": 390.0,
       "size_unit": "g",
-      "price_per_kg": 102.56
+      "price_per_kg": 102.56,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "BRINGEBÆRSY. FL",
@@ -10476,7 +10776,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668623",
       "last_seen": "2026-11-04T03:14:37.108560",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Red Bull Energidrikk 473ml boks",
@@ -10499,7 +10800,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.65
+      "price_per_100ml": 8.65,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kims Potetgull Salt Crunch 200g",
@@ -10526,7 +10828,8 @@
       "quantity": 1,
       "unit_size": 200.0,
       "size_unit": "g",
-      "price_per_kg": 207.5
+      "price_per_kg": 207.5,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -10549,7 +10852,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.19
+      "price_per_100ml": 4.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Red Bull Energidrikk 473ml boks",
@@ -10572,7 +10876,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 8.86
+      "price_per_100ml": 8.86,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -10595,7 +10900,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.29
+      "price_per_100ml": 4.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -10618,7 +10924,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.29
+      "price_per_100ml": 4.29,
+      "url": "https://www.example.com/"
     },
     {
       "name": "EXT.PROT SUPERPLUS",
@@ -10658,7 +10965,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669002",
       "last_seen": "2026-11-04T03:14:37.110653",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "EXTRAPROTECT SUPER",
@@ -10698,7 +11006,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669007",
       "last_seen": "2026-11-04T03:14:37.110692",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Eclairs m/ Sjokolade 2pk",
@@ -10783,7 +11092,8 @@
       "quantity": 1,
       "unit_size": 140.0,
       "size_unit": "g",
-      "price_per_kg": 306.43
+      "price_per_kg": 306.43,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Mozzarella 220g Granarolo",
@@ -10810,7 +11120,8 @@
       "quantity": 1,
       "unit_size": 220.0,
       "size_unit": "g",
-      "price_per_kg": 197.73
+      "price_per_kg": 197.73,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice Premium 1l Sunniva",
@@ -10833,7 +11144,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.39
+      "price_per_100ml": 4.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PRO KNÄCKE",
@@ -10873,7 +11185,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668808",
       "last_seen": "2026-11-04T03:14:37.109553",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "R PROTEIN GRANOLA",
@@ -10913,7 +11226,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668881",
       "last_seen": "2026-11-04T03:14:37.109983",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grovbrød 750g Våre Groveste",
@@ -10936,7 +11250,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 59.87
+      "price_per_kg": 59.87,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PIZZABUNN FERSK",
@@ -10976,7 +11291,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668943",
       "last_seen": "2026-11-04T03:14:37.110337",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SPEKESKINKEFLAK",
@@ -11016,7 +11332,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668522",
       "last_seen": "2026-11-04T03:14:37.108023",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "UTS BRINGEBÆR",
@@ -11056,7 +11373,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668605",
       "last_seen": "2026-11-04T03:14:37.108464",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Brie De Paris .",
@@ -11076,7 +11394,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013714",
       "last_seen": "2026-10-31T20:59:01.744314",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Gorgonzola Dolce .",
@@ -11096,7 +11415,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013706",
       "last_seen": "2026-10-31T20:59:01.744308",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "VANILLA ICE CREAM",
@@ -11136,7 +11456,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668910",
       "last_seen": "2026-11-04T03:14:37.110148",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -11159,7 +11480,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.69
+      "price_per_100ml": 4.69,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovbrød 750g Våre Groveste",
@@ -11182,7 +11504,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 62.53
+      "price_per_kg": 62.53,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Laksefilet m/skinn Naturell 125g Oppdr pr stykk",
@@ -11262,7 +11585,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669143",
       "last_seen": "2026-11-04T03:14:37.111464",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "KORMA",
@@ -11302,7 +11626,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669218",
       "last_seen": "2026-11-04T03:14:37.111590",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Sitronterte med Marengs 97g Fryst",
@@ -11325,7 +11650,8 @@
       "quantity": 1,
       "unit_size": 97.0,
       "size_unit": "g",
-      "price_per_kg": 510.31
+      "price_per_kg": 510.31,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice Premium 1l Sunniva",
@@ -11348,7 +11674,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.99
+      "price_per_100ml": 4.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice Premium 1l Sunniva",
@@ -11371,7 +11698,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 4.99
+      "price_per_100ml": 4.99,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BITES ORIGINAL",
@@ -11411,7 +11739,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668456",
       "last_seen": "2026-11-04T03:14:37.107651",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Baconpølse 275g Rekedal",
@@ -11434,7 +11763,8 @@
       "quantity": 1,
       "unit_size": 275.0,
       "size_unit": "g",
-      "price_per_kg": 181.45
+      "price_per_kg": 181.45,
+      "url": "https://www.example.com/"
     },
     {
       "name": "CHOCOLATE NO SUGAR",
@@ -11474,7 +11804,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669287",
       "last_seen": "2026-11-04T03:14:37.111974",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "CLINICAL WHITE",
@@ -11514,7 +11845,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669525",
       "last_seen": "2026-11-04T03:14:37.113084",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "CREATINE TABS",
@@ -11554,7 +11886,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669126",
       "last_seen": "2026-11-04T03:14:37.111370",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FALAFEL ORIGINAL",
@@ -11594,7 +11927,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668450",
       "last_seen": "2026-11-04T03:14:37.107618",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FLEKKFJERNER SPRAY",
@@ -11634,7 +11968,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668932",
       "last_seen": "2026-11-04T03:14:37.110275",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "FRISKIES ADULT",
@@ -11674,7 +12009,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669344",
       "last_seen": "2026-11-04T03:14:37.112289",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grovbrød 750g Våre Groveste",
@@ -11697,7 +12033,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 66.53
+      "price_per_kg": 66.53,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PIRUETT RASPBERRY",
@@ -11737,7 +12074,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668813",
       "last_seen": "2026-11-04T03:14:37.109585",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PIZZA VENTRICINA",
@@ -11777,7 +12115,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668937",
       "last_seen": "2026-11-04T03:14:37.110306",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Sørlandsis Ekte Vanilje 1l Hennig-olsen Is",
@@ -11853,7 +12192,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668611",
       "last_seen": "2026-11-04T03:14:37.108496",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Blåbær 400g Beger",
@@ -11876,7 +12216,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 125.0
+      "price_per_kg": 125.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Fiskekaker 80% 500g Fiskemannen",
@@ -11899,7 +12240,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "g",
-      "price_per_kg": 100.0
+      "price_per_kg": 100.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Rødbetejuice Økologisk 0,75l Helios",
@@ -11958,7 +12300,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.19
+      "price_per_100ml": 5.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/fruktkjøtt 1l Cevita",
@@ -11981,7 +12324,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.19
+      "price_per_100ml": 5.19,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SMOOTHIE M/ACAI",
@@ -12021,7 +12365,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668741",
       "last_seen": "2026-11-04T03:14:37.109203",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Appelsinjuice m/fruktkjøtt 1l Cevita",
@@ -12044,7 +12389,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.39
+      "price_per_100ml": 5.39,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/fruktkjøtt 1l Cevita",
@@ -12067,7 +12413,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.49
+      "price_per_100ml": 5.49,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Appelsinjuice m/fruktkjøtt 1l Cevita",
@@ -12090,7 +12437,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 5.49
+      "price_per_100ml": 5.49,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Mors Grovbrød 750g Bakehuset",
@@ -12113,7 +12461,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 73.2
+      "price_per_kg": 73.2,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Plommer Røde Cevita 750g",
@@ -12140,7 +12489,8 @@
       "quantity": 1,
       "unit_size": 750.0,
       "size_unit": "g",
-      "price_per_kg": 73.2
+      "price_per_kg": 73.2,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "TYTTEBÆR-EPLE 80%",
@@ -12180,7 +12530,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668482",
       "last_seen": "2026-11-04T03:14:37.107801",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "VÅTFÔR KYLLING 8PK",
@@ -12220,7 +12571,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668470",
       "last_seen": "2026-11-04T03:14:37.107734",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grandiosa Pizza Pepperoni 500g",
@@ -12340,7 +12692,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669531",
       "last_seen": "2026-11-04T03:14:37.113116",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Pistasj Nøtter Salte m/skall 150g Eldorado",
@@ -12367,7 +12720,8 @@
       "quantity": 1,
       "unit_size": 150.0,
       "size_unit": "g",
-      "price_per_kg": 379.33
+      "price_per_kg": 379.33,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Peanøttsmør Creamy 340g Skippy",
@@ -12390,7 +12744,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 173.24
+      "price_per_kg": 173.24,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Peanøttsmør Creamy 340g Skippy",
@@ -12413,7 +12768,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 173.24
+      "price_per_kg": 173.24,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Peanøttsmør Creamy 340g Skippy",
@@ -12436,7 +12792,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 174.71
+      "price_per_kg": 174.71,
+      "url": "https://www.example.com/"
     },
     {
       "name": "CRUESLI PROTEIN",
@@ -12476,7 +12833,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668870",
       "last_seen": "2026-11-04T03:14:37.109918",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MELATONIN",
@@ -12516,7 +12874,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669584",
       "last_seen": "2026-11-04T03:14:37.113416",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MICELLAR WATER",
@@ -12556,7 +12915,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669024",
       "last_seen": "2026-11-04T03:14:37.110796",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Parmaskinke 70g Tanzi",
@@ -12583,7 +12943,8 @@
       "quantity": 1,
       "unit_size": 70.0,
       "size_unit": "g",
-      "price_per_kg": 855.71
+      "price_per_kg": 855.71,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Cambozola Classic",
@@ -12603,7 +12964,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013721",
       "last_seen": "2026-10-31T20:59:01.744319",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Appelsinjuice 1l Sunniva",
@@ -12626,7 +12988,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "ml",
-      "price_per_100ml": 6.11
+      "price_per_100ml": 6.11,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Bacon m/svor skivet 400g First Price",
@@ -12649,7 +13012,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 154.75
+      "price_per_kg": 154.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Bacon m/svor skivet 400g First Price",
@@ -12672,7 +13036,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 154.75
+      "price_per_kg": 154.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Bacon m/svor skivet 400g First Price",
@@ -12695,7 +13060,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 157.25
+      "price_per_kg": 157.25,
+      "url": "https://www.example.com/"
     },
     {
       "name": "DREAM SJOKO UTS",
@@ -12735,7 +13101,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669445",
       "last_seen": "2026-11-04T03:14:37.112634",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Gulrotkake 2pk 220g Bakehuset",
@@ -12758,7 +13125,8 @@
       "quantity": 1,
       "unit_size": 220.0,
       "size_unit": "g",
-      "price_per_kg": 295.0
+      "price_per_kg": 295.0,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "JORDBÆR",
@@ -12798,7 +13166,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669253",
       "last_seen": "2026-11-04T03:14:37.111788",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Napoleonskake 2pk 350g Bakehuset",
@@ -12878,7 +13247,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668539",
       "last_seen": "2026-11-04T03:14:37.108118",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Peanøttsmør Crunchy 340g Green Choice",
@@ -12901,7 +13271,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 196.18
+      "price_per_kg": 196.18,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Burrata 125g Granarolo",
@@ -12928,7 +13299,8 @@
       "quantity": 1,
       "unit_size": 125.0,
       "size_unit": "g",
-      "price_per_kg": 551.2
+      "price_per_kg": 551.2,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "NO.1 FALKETIND S6",
@@ -12968,7 +13340,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668715",
       "last_seen": "2026-11-04T03:14:37.109078",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Lakseskiver Oppdrett",
@@ -13041,7 +13414,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669468",
       "last_seen": "2026-11-04T03:14:37.112764",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Bacon m/svor skivet 400g First Price",
@@ -13064,7 +13438,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 174.75
+      "price_per_kg": 174.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "CROISSANT GLUT.FRI",
@@ -13104,7 +13479,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669502",
       "last_seen": "2026-11-04T03:14:37.112959",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "DRY SHAMPOO FRESH",
@@ -13144,7 +13520,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669486",
       "last_seen": "2026-11-04T03:14:37.112860",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Green World Kaffe Økologisk Filtermalt 250g",
@@ -13167,7 +13544,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 279.6
+      "price_per_kg": 279.6,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PROTEIN PANNEKAKER",
@@ -13207,7 +13585,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668559",
       "last_seen": "2026-11-04T03:14:37.108210",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PROTEINBOWL THAI",
@@ -13247,7 +13626,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669395",
       "last_seen": "2026-11-04T03:14:37.112444",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SALT KARAMELL",
@@ -13287,7 +13667,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668825",
       "last_seen": "2026-11-04T03:14:37.109648",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SEIFILET MSC",
@@ -13327,7 +13708,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668796",
       "last_seen": "2026-11-04T03:14:37.109489",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "SHAMPOO DENSITY",
@@ -13367,7 +13749,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669463",
       "last_seen": "2026-11-04T03:14:37.112733",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Peanøttsmør Crunchy 340g Green Choice",
@@ -13390,7 +13773,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 211.47
+      "price_per_kg": 211.47,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Green World Kaffe Økologisk Filtermalt 250g",
@@ -13413,7 +13797,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 291.6
+      "price_per_kg": 291.6,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Peanøttsmør Crunchy 340g Green Choice",
@@ -13436,7 +13821,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 214.41
+      "price_per_kg": 214.41,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Peanøttsmør Crunchy 340g Green Choice",
@@ -13459,7 +13845,8 @@
       "quantity": 1,
       "unit_size": 340.0,
       "size_unit": "g",
-      "price_per_kg": 214.41
+      "price_per_kg": 214.41,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovbrød Skåret glutenfri 500g Fria",
@@ -13482,7 +13869,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "g",
-      "price_per_kg": 147.8
+      "price_per_kg": 147.8,
+      "url": "https://www.example.com/"
     },
     {
       "name": "BURGER CH. CHEESE",
@@ -13522,7 +13910,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669420",
       "last_seen": "2026-11-04T03:14:37.112508",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Green World Kaffe Økologisk Filtermalt 250g",
@@ -13545,7 +13934,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 299.6
+      "price_per_kg": 299.6,
+      "url": "https://www.example.com/"
     },
     {
       "name": "ROYAL BITER HASSEL",
@@ -13585,7 +13975,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668837",
       "last_seen": "2026-11-04T03:14:37.109722",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "ROYAL BITER KARAM.",
@@ -13625,7 +14016,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668831",
       "last_seen": "2026-11-04T03:14:37.109679",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Maasdam 3 Mnd Landana",
@@ -13645,7 +14037,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013700",
       "last_seen": "2026-10-31T20:59:01.744302",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Honning Ekte Smørmyk 400g",
@@ -13668,7 +14061,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 192.25
+      "price_per_kg": 192.25,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Honning Ekte Smørmyk 400g",
@@ -13691,7 +14085,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 194.75
+      "price_per_kg": 194.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Honning Ekte Smørmyk 400g",
@@ -13714,7 +14109,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 194.75
+      "price_per_kg": 194.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Ben&jerry's Chocolate Fudge Brownie 465ml",
@@ -13737,7 +14133,8 @@
       "quantity": 1,
       "unit_size": 465.0,
       "size_unit": "ml",
-      "price_per_100ml": 17.18
+      "price_per_100ml": 17.18,
+      "url": "https://www.example.com/"
     },
     {
       "name": "ELEKTROLYTTER",
@@ -13777,7 +14174,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669595",
       "last_seen": "2026-11-04T03:14:37.113480",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "HOKI LOINS",
@@ -13817,7 +14215,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668802",
       "last_seen": "2026-11-04T03:14:37.109521",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Honning Ekte Smørmyk 400g",
@@ -13840,7 +14239,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 199.75
+      "price_per_kg": 199.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "KREATIN",
@@ -13880,7 +14280,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669590",
       "last_seen": "2026-11-04T03:14:37.113448",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "LINUSPRO CREATINE",
@@ -13920,7 +14321,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669137",
       "last_seen": "2026-11-04T03:14:37.111433",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MAXIM SPORTS TABS",
@@ -13960,7 +14362,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669052",
       "last_seen": "2026-11-04T03:14:37.110961",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Kulinaris Iskrem Kaffe Mocca 0,5l",
@@ -13983,7 +14386,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 16.5
+      "price_per_100ml": 16.5,
+      "url": "https://www.example.com/"
     },
     {
       "name": "LERØY BURGER ØRRET",
@@ -14023,7 +14427,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668709",
       "last_seen": "2026-11-04T03:14:37.109045",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Baconpølse 275g Rekedal",
@@ -14046,7 +14451,8 @@
       "quantity": 1,
       "unit_size": 275.0,
       "size_unit": "g",
-      "price_per_kg": 309.09
+      "price_per_kg": 309.09,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovbrød Skåret glutenfri 500g Fria",
@@ -14069,7 +14475,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "g",
-      "price_per_kg": 170.0
+      "price_per_kg": 170.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grovbrød Skåret glutenfri 500g Fria",
@@ -14092,7 +14499,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "g",
-      "price_per_kg": 171.8
+      "price_per_kg": 171.8,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kjøttdeig u/salt&vann 400g Gilde",
@@ -14115,7 +14523,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 215.0
+      "price_per_kg": 215.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 6stk Hennig-olsen",
@@ -14136,7 +14545,8 @@
       "first_seen": "2026-11-02T03:04:27.562873",
       "last_seen": "2026-11-02T03:07:21.735311",
       "quantity": 6,
-      "price_per_piece": 14.65
+      "price_per_piece": 14.65,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kjøttdeig Storfe 14% u/salt&vann 400g Folkets",
@@ -14159,7 +14569,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 219.75
+      "price_per_kg": 219.75,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 6stk Hennig-olsen",
@@ -14180,7 +14591,8 @@
       "first_seen": "2026-11-02T03:04:27.562860",
       "last_seen": "2026-11-02T03:07:21.735299",
       "quantity": 6,
-      "price_per_piece": 14.67
+      "price_per_piece": 14.67,
+      "url": "https://www.example.com/"
     },
     {
       "name": "PANERT RØDSPETTE",
@@ -14220,7 +14632,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668973",
       "last_seen": "2026-11-04T03:14:37.110496",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Ørret Porsjon m/skinn 4x100g Lerøy",
@@ -14300,7 +14713,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669640",
       "last_seen": "2026-11-04T03:14:37.113759",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "PROSCIUTTO CRUDO",
@@ -14340,7 +14754,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668904",
       "last_seen": "2026-11-04T03:14:37.110117",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "TYGGEBEIN OKSEHUD",
@@ -14380,7 +14795,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668494",
       "last_seen": "2026-11-04T03:14:37.107865",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "ØRRETFILET I LENKE",
@@ -14420,7 +14836,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668697",
       "last_seen": "2026-11-04T03:14:37.108980",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 6stk Hennig-olsen",
@@ -14441,7 +14858,8 @@
       "first_seen": "2026-11-02T03:04:27.562854",
       "last_seen": "2026-11-02T03:07:21.735293",
       "quantity": 6,
-      "price_per_piece": 15.32
+      "price_per_piece": 15.32,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kjøttdeig u/salt&vann 400g Gilde",
@@ -14464,7 +14882,8 @@
       "quantity": 1,
       "unit_size": 400.0,
       "size_unit": "g",
-      "price_per_kg": 232.25
+      "price_per_kg": 232.25,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Freia Melkesjokolade Sjokoladeis 6stk Hennig-olsen",
@@ -14485,7 +14904,8 @@
       "first_seen": "2026-11-02T03:04:27.562867",
       "last_seen": "2026-11-02T03:07:21.735305",
       "quantity": 6,
-      "price_per_piece": 15.65
+      "price_per_piece": 15.65,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kulinaris Iskrem Kaffe Mocca 0,5l",
@@ -14508,7 +14928,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 18.98
+      "price_per_100ml": 18.98,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Bacon Spekepølse hel 220g Grilstad",
@@ -14531,7 +14952,8 @@
       "quantity": 1,
       "unit_size": 220.0,
       "size_unit": "g",
-      "price_per_kg": 450.0
+      "price_per_kg": 450.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grandiosa Pizza Hj.laget m/kjøttdeig 1kg",
@@ -14554,7 +14976,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 99.0
+      "price_per_kg": 99.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Kulinaris Iskrem Kaffe Mocca 0,5l",
@@ -14577,7 +15000,8 @@
       "quantity": 1,
       "unit_size": 500.0,
       "size_unit": "ml",
-      "price_per_100ml": 19.8
+      "price_per_100ml": 19.8,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Ben&jerry's Chocolate Fudge Brownie 465ml",
@@ -14600,7 +15024,8 @@
       "quantity": 1,
       "unit_size": 465.0,
       "size_unit": "ml",
-      "price_per_100ml": 21.48
+      "price_per_100ml": 21.48,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Ben&jerry's Chocolate Fudge Brownie 465ml",
@@ -14623,7 +15048,8 @@
       "quantity": 1,
       "unit_size": 465.0,
       "size_unit": "ml",
-      "price_per_100ml": 21.48
+      "price_per_100ml": 21.48,
+      "url": "https://www.example.com/"
     },
     {
       "name": "LAKS SUPREME PORSJ",
@@ -14663,7 +15089,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669154",
       "last_seen": "2026-11-04T03:14:37.111528",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "MATCHA VNL POSER",
@@ -14703,7 +15130,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669075",
       "last_seen": "2026-11-04T03:14:37.111087",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "TRIPPEL OMEGA-3",
@@ -14743,7 +15171,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669579",
       "last_seen": "2026-11-04T03:14:37.113383",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Ben&jerry's Chocolate Fudge Brownie 465ml",
@@ -14766,7 +15195,8 @@
       "quantity": 1,
       "unit_size": 465.0,
       "size_unit": "ml",
-      "price_per_100ml": 23.44
+      "price_per_100ml": 23.44,
+      "url": "https://www.example.com/"
     },
     {
       "name": "SMOOTHIE",
@@ -14830,7 +15260,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668722",
       "last_seen": "2026-11-04T03:14:37.109234",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "ONE SMALL DOG SENI",
@@ -14870,7 +15301,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668985",
       "last_seen": "2026-11-04T03:14:37.110560",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grandiosa Pizza Hj.laget m/kjøttdeig 1kg",
@@ -14893,7 +15325,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 118.3
+      "price_per_kg": 118.3,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Pepsi Max 1,5lx8 flaske",
@@ -14953,7 +15386,8 @@
       "quantity": 1,
       "unit_size": 830.0,
       "size_unit": "g",
-      "price_per_kg": 155.42
+      "price_per_kg": 155.42,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "CREATINE GUMMIES",
@@ -14993,7 +15427,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669131",
       "last_seen": "2026-11-04T03:14:37.111402",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Helios Lyst Mandelsmør Økologisk 250g",
@@ -15016,7 +15451,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 540.4
+      "price_per_kg": 540.4,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Norvegia 26% Skorpefri Ca1,25kg Tine",
@@ -15096,7 +15532,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669058",
       "last_seen": "2026-11-04T03:14:37.110993",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grandiosa Pizza Hj.laget m/kjøttdeig 1kg",
@@ -15119,7 +15556,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 150.4
+      "price_per_kg": 150.4,
+      "url": "https://www.example.com/"
     },
     {
       "name": "VITAMINBJØRNER",
@@ -15159,7 +15597,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668463",
       "last_seen": "2026-11-04T03:14:37.107698",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Grandiosa Pizza Hj.laget m/kjøttdeig 1kg",
@@ -15182,7 +15621,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 169.0
+      "price_per_kg": 169.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Grandiosa Pizza Hj.laget m/kjøttdeig 1kg",
@@ -15205,7 +15645,8 @@
       "quantity": 1,
       "unit_size": 1000.0,
       "size_unit": "g",
-      "price_per_kg": 169.9
+      "price_per_kg": 169.9,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Syndin m/brennesle 350g Valdres Ost",
@@ -15322,7 +15763,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.669120",
       "last_seen": "2026-11-04T03:14:37.111339",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Bufar 320g Valdres Ost",
@@ -15385,7 +15827,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 756.0
+      "price_per_kg": 756.0,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Helios Lyst Mandelsmør Økologisk 250g",
@@ -15408,7 +15851,8 @@
       "quantity": 1,
       "unit_size": 250.0,
       "size_unit": "g",
-      "price_per_kg": 771.6
+      "price_per_kg": 771.6,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Marsipankake Farsdag 8bit 900g Bakehuset",
@@ -15460,7 +15904,8 @@
       ],
       "first_seen": "2026-10-31T20:51:55.013727",
       "last_seen": "2026-11-01T08:38:55.085480",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Mont D'or Aop Petit Modele 420g",
@@ -15576,7 +16021,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668423",
       "last_seen": "2026-11-04T03:14:37.107587",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "STORFE FLATBIFF",
@@ -15616,7 +16062,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668528",
       "last_seen": "2026-11-04T03:14:37.108055",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "TORSKEFILET",
@@ -15656,7 +16103,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668511",
       "last_seen": "2026-11-04T03:14:37.108180",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Regnbueørret filet oppdrett m/skinn u/ben. Pr kg",
@@ -15733,7 +16181,8 @@
       ],
       "first_seen": "2026-10-30T06:19:31.668703",
       "last_seen": "2026-11-04T03:14:37.109013",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.rema.no/"
     },
     {
       "name": "Tunfisk Filet pr Kg",
@@ -15793,7 +16242,8 @@
       "quantity": 1,
       "unit_size": 473.0,
       "size_unit": "ml",
-      "price_per_100ml": 195.78
+      "price_per_100ml": 195.78,
+      "url": "https://www.example.com/"
     },
     {
       "name": "Jarlsberg 250g",
@@ -15817,7 +16267,8 @@
           "store": "Meny"
         }
       ],
-      "market": "norway"
+      "market": "norway",
+      "url": "https://www.meny.no/"
     },
     {
       "name": "Jarlsberg 500g",
@@ -15866,7 +16317,8 @@
           "store": "Meny"
         }
       ],
-      "market": "norway"
+      "market": "norway",
+      "url": "https://www.meny.no/"
     }
   ],
   "sweden": [
@@ -15888,7 +16340,8 @@
       ],
       "first_seen": "2026-11-01T08:38:55.086099",
       "last_seen": "2026-11-01T20:15:42.863285",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Ägg 12p Frigående Inomhus Medium/large",
@@ -17010,7 +17463,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990465",
       "last_seen": "2026-11-01T20:15:42.863348",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Gulrøtter",
@@ -17036,7 +17490,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264426",
       "last_seen": "2026-11-04T03:14:37.119695",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Bacon Rokt och Skivat ",
@@ -18159,7 +18614,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990531",
       "last_seen": "2026-11-01T20:15:42.863413",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Persika Passionsfruk Klämmis Från 6 MånaderMinstingen",
@@ -18700,7 +19156,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264223",
       "last_seen": "2026-11-04T03:14:37.119531",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Raspberry Tutti Frutti ",
@@ -19937,7 +20394,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990380",
       "last_seen": "2026-11-01T20:15:42.863254",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Gurka Import Klass 1 270g",
@@ -20077,7 +20535,8 @@
       ],
       "first_seen": "2026-11-01T08:38:55.086111",
       "last_seen": "2026-11-01T20:15:42.863297",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Päron Conference Klass 2",
@@ -20223,7 +20682,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990471",
       "last_seen": "2026-11-01T20:15:42.863355",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Vitlökspulver Påse 100g",
@@ -23944,7 +24404,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990445",
       "last_seen": "2026-11-01T20:15:42.863325",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Blåbär Fruktdryck",
@@ -23968,7 +24429,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990537",
       "last_seen": "2026-11-01T20:15:42.863419",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Morötter Eko Klass 1",
@@ -24045,7 +24507,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990374",
       "last_seen": "2026-10-31T23:52:44.007960",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Päron Conference Klass 2 1kg",
@@ -24093,7 +24556,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990314",
       "last_seen": "2026-11-01T20:15:42.863319",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Smörstav Normalsaltat 82% 100g",
@@ -24193,7 +24657,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264165",
       "last_seen": "2026-11-04T03:14:37.119487",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Avfallspåse Vit 30l med KnythandtagFixa",
@@ -24628,7 +25093,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990301",
       "last_seen": "2026-11-01T20:15:42.863367",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Smör-&rapsolja Flytande Original 80% 5dl",
@@ -25211,7 +25677,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264070",
       "last_seen": "2026-11-04T03:14:37.119409",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Sesam Bagel ",
@@ -25379,7 +25846,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990426",
       "last_seen": "2026-11-01T20:15:42.863307",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Rödvinssås Varm 250ml",
@@ -25573,7 +26041,8 @@
       ],
       "first_seen": "2026-11-01T08:38:55.086105",
       "last_seen": "2026-11-01T20:15:42.863291",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Grillkorv Hog Kotthalt ",
@@ -25920,7 +26389,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990511",
       "last_seen": "2026-11-01T20:15:42.863393",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Margarin Mat & Bak 1kg",
@@ -25988,7 +26458,8 @@
       ],
       "first_seen": "2026-11-01T08:38:55.086117",
       "last_seen": "2026-11-01T20:15:42.863302",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Sallad Isberg Klass 1",
@@ -26143,7 +26614,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264368",
       "last_seen": "2026-11-04T03:14:37.119641",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Honung Flytande ",
@@ -26244,7 +26716,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264339",
       "last_seen": "2026-11-04T03:14:37.119619",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Kulor Parfymfri Tvattmedel Pulver ",
@@ -26437,7 +26910,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990477",
       "last_seen": "2026-11-01T20:15:42.863361",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Gulaschsoppa ",
@@ -26855,7 +27329,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990326",
       "last_seen": "2026-11-01T20:15:42.863202",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Klassisk Kebab ",
@@ -26937,7 +27412,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990451",
       "last_seen": "2026-11-01T20:15:42.863331",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Fläskfärs 20% Sverige 500g",
@@ -26981,7 +27457,8 @@
       ],
       "first_seen": "2026-11-01T08:38:55.086092",
       "last_seen": "2026-11-01T20:15:42.863280",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Limonata Citron Persika Läsk Burk 4p 33cl",
@@ -27153,7 +27630,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990293",
       "last_seen": "2026-11-01T20:15:42.863165",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Original Sås Till Bolognese",
@@ -27549,7 +28027,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990332",
       "last_seen": "2026-11-01T20:15:42.863209",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Normalsaltat Smör & Rapsolja 75% 500g",
@@ -27703,7 +28182,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990544",
       "last_seen": "2026-11-01T20:15:42.863426",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Ultra Zero Sugar Energidryck Burk 4p 50cl",
@@ -27954,7 +28434,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264195",
       "last_seen": "2026-11-04T03:14:37.119509",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Kyllingklubber",
@@ -27980,7 +28461,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264252",
       "last_seen": "2026-11-04T03:14:37.119554",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Rödbetor Skivade",
@@ -28299,7 +28781,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264310",
       "last_seen": "2026-11-04T03:14:37.119598",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Bryggkaffe Mellanrost 450g",
@@ -28343,7 +28826,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990391",
       "last_seen": "2026-10-31T23:52:44.007808",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Citron Eko Klass 1",
@@ -28400,7 +28884,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990363",
       "last_seen": "2026-11-01T20:15:42.863241",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Mild Kebabsås",
@@ -28424,7 +28909,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990356",
       "last_seen": "2026-11-01T20:15:42.863234",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Avokado Klass 1",
@@ -28526,7 +29012,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990344",
       "last_seen": "2026-11-01T20:15:42.863221",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Choklad Guldask 200g",
@@ -28620,7 +29107,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990308",
       "last_seen": "2026-11-01T20:15:42.863181",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Raspberry Salty Licorice Skalle",
@@ -28644,7 +29132,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990414",
       "last_seen": "2026-11-01T20:15:42.863267",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Ostbricka 4-sorter 210g",
@@ -28688,7 +29177,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990385",
       "last_seen": "2026-10-31T23:52:44.007803",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Bryggkaffe Mellanrost",
@@ -28812,7 +29302,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990350",
       "last_seen": "2026-11-01T20:15:42.863227",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Coca-cola Läsk Burk 15p 33cl",
@@ -29010,7 +29501,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990319",
       "last_seen": "2026-11-01T20:15:42.863194",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Kycklingkebab Asien",
@@ -29034,7 +29526,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990368",
       "last_seen": "2026-11-01T20:15:42.863247",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Sweet&sour Halloween Mixx",
@@ -29054,7 +29547,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990397",
       "last_seen": "2026-10-31T23:52:44.007813",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Pepsi Max Läsk Burk 20p 33cl",
@@ -29127,7 +29621,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990432",
       "last_seen": "2026-11-01T20:15:42.863313",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Party Mix",
@@ -29151,7 +29646,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990420",
       "last_seen": "2026-11-01T20:15:42.863273",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Kyckling Larfile Farsk Sverige ",
@@ -29225,7 +29721,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990490",
       "last_seen": "2026-11-01T20:15:42.863374",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Grevé 12 Månader 28%",
@@ -29249,7 +29746,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990498",
       "last_seen": "2026-11-01T20:15:42.863381",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Biffsnadder",
@@ -29275,7 +29773,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264101",
       "last_seen": "2026-11-04T03:14:37.119441",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Andebryst",
@@ -29301,7 +29800,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264130",
       "last_seen": "2026-11-04T03:14:37.119464",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Strimlet kylling",
@@ -29327,7 +29827,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264282",
       "last_seen": "2026-11-04T03:14:37.119576",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Eco Mellanmörk Bryggkaffe",
@@ -29351,7 +29852,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990524",
       "last_seen": "2026-11-01T20:15:42.863406",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Medium Roast Hela Bönor",
@@ -29375,7 +29877,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990518",
       "last_seen": "2026-11-01T20:15:42.863400",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Entrecôte Bit Brasilien",
@@ -29424,7 +29927,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990408",
       "last_seen": "2026-11-01T20:15:42.863260",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Kakao",
@@ -29469,7 +29973,8 @@
       ],
       "first_seen": "2026-10-31T20:36:31.990402",
       "last_seen": "2026-10-31T23:52:44.007819",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Garlic & Herbs Färskost 40%",
@@ -29520,7 +30025,8 @@
       ],
       "first_seen": "2026-11-03T09:53:11.264397",
       "last_seen": "2026-11-04T03:14:37.119663",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.nordbysupermarket.se/"
     },
     {
       "name": "Entrecôte Bit Brasilien 1kg",
@@ -29589,7 +30095,8 @@
       ],
       "first_seen": "2026-11-02T02:49:49.844639",
       "last_seen": "2026-11-02T03:07:21.736853",
-      "quantity": 1
+      "quantity": 1,
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Tapas De Espana Tapas Favoriter",
@@ -29787,7 +30294,8 @@
           "store": "Willys"
         }
       ],
-      "market": "sweden"
+      "market": "sweden",
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Jarlsberg 500g",
@@ -29836,7 +30344,8 @@
           "store": "Willys"
         }
       ],
-      "market": "sweden"
+      "market": "sweden",
+      "url": "https://www.willys.se/"
     },
     {
       "name": "Jarlsberg 500g",
