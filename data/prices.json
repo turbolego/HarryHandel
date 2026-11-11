@@ -15841,7 +15841,8 @@
           "store": "Meny"
         }
       ],
-      "market": "norway"
+      "market": "norway",
+      "url": "https://www.meny.no/varer/ost/gulost/jarlsberg-27-7331494124617"
     },
     {
       "name": "Jarlsberg 1kg",
@@ -29810,7 +29811,8 @@
           "store": "Willys"
         }
       ],
-      "market": "sweden"
+      "market": "sweden",
+      "url": "https://www.willys.se/artikel/101836744_ST"
     },
     {
       "name": "Jarlsberg 1kg",
