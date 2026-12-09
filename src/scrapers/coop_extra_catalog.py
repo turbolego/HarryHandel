@@ -55,6 +55,9 @@ class CoopExtraCatalogScraper(PriceScraper):
                         seen.add(src)
                         img_urls.append(src)
 
+        # Clean image URLs (remove query parameters)
+        img_urls = [url.split('?')[0] for url in img_urls]
+        
         print(f"  Found {len(img_urls)} kundeavis page images for id={catalog_id}")
 
         products: List[Dict[str, Any]] = []
