@@ -1498,6 +1498,12 @@ def main():
     all_products['norway'].extend(rema_products)
     print(f"  Found {len(rema_products)} products from rema.no")
 
+    # REMA 1000 kampanje sub-page (structured HTML catalog)
+    print("Scraping Rema 1000 kampanje catalog...")
+    rema_catalog = RemaCatalogScraper().scrape()
+    all_products["norway"].extend(rema_catalog)
+    print(f"  Found {len(rema_catalog)} products from REMA 1000 kampanja")
+
     print("Scraping meny.no (Norwegian grocery promotions)...")
     meny_products = MenyScraper().scrape_category("https://www.meny.no/kampanjer/")
     all_products['norway'].extend(meny_products)

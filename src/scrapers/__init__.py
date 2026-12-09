@@ -10,4 +10,5 @@ from .main import (
     WillyScraper,
     MenyScraper,
     IcaScraper,
+    RemaCatalogScraper,
 )
