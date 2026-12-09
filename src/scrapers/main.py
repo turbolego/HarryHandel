@@ -1515,6 +1515,13 @@ def main():
     # is found; curated Swedish entries in data/prices.json are preserved.
     # Kassal API chain prices: one shared catalog across Norwegian chains
     # (set KASSALAPP_TOKEN in repo secrets to enable).
+    # Coop Extra kundeavis (image-based catalog - OCR required)
+    print("Scraping Coop Extra kundeavis (OCR)...")
+    coop_extra_scraper = CoopExtraCatalogScraper(headless=False)
+    coop_extra_products = coop_extra_scraper.scrape(catalog_id="2165")
+    all_products["norway"].extend(coop_extra_products)
+    print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
+
     print("Scraping Kassal API (chain prices)...")
     kassal_products = KassalApiScraper().scrape()
     all_products['norway'].extend(kassal_products)
