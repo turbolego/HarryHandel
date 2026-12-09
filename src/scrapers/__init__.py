@@ -11,6 +11,5 @@ from .main import (
     MenyScraper,
     IcaScraper,
     RemaCatalogScraper,
+    CoopExtraCatalogScraper,
 )
-
-from .coop_extra_catalog import CoopExtraCatalogScraper
