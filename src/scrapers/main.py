@@ -1485,29 +1485,23 @@ class RemaCatalogScraper(PriceScraper):
             return []
 
         products: List[Dict[str, Any]] = []
-        articles = soup.select('article.flex.flex-col.gap-(--section-gap-xxxs)')
+        # NOTE: REMA uses Tailwind arbitrary-value classes like `gap-(--section-gap-xxs)`
+        # whose class attribute contains literal '(' / ')'. Those are INVALID as CSS
+        # selectors (soupsieve raises SelectorSyntaxError), so we select plain
+        # <article> elements and filter by structure instead of the fragile class string.
+        articles = [a for a in soup.select('article') if a.select_one('h3')]
         print(f"  Found {len(articles)} artikler på {self.CAMPAIGN_URL}")
 
         for article in articles:
             try:
-                # Name from <h3> heading
-                name_el = article.select_one(
-                    'h3.text-heading-sm.text-text-primary.line-clamp-2.'
-                    'leading-(--typography-heading-sm-line-height).font-bold'
-                )
+                # Name from <h3> heading (simple, robust selector)
+                name_el = article.select_one('h3')
                 name = self.clean_text(name_el.get_text(strip=True)) if name_el else ""
                 if not name or not _name_is_plausible(name):
                     continue
 
-                # Price info from the price wrapper div
-                price_el = article.select_one(
-                    'div.bg-bg-secondary.relative.flex.aspect-square.w-full.'
-                    'items-center.justify-center.overflow-clip.rounded-md.'
-                    'p-(--section-gap-lg)'
-                )
-                if not price_el:
-                    # Fallback: any div with font-price inside
-                    price_el = article.select_one('[class*="font-price"]')
+                # Price info from the font-price element (class* avoids special chars)
+                price_el = article.select_one('[class*="font-price"]')
 
                 if not price_el:
                     continue
