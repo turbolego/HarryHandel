@@ -1506,17 +1506,22 @@ class RemaCatalogScraper(PriceScraper):
                 if not price_el:
                     continue
 
-                # Extract price text
-                price_text = price_el.get_text(strip=True)
+                # Extract price text. REMA's price badge may concatenate the
+                # strikethrough old price with the current price (e.g.
+                # "149,0089,00 kr"), so we take the value immediately before
+                # the " kr" marker rather than the whole run.
+                price_text = price_el.get_text(strip=True).replace("\n", " ").replace("  ", " ")
 
-                # Try to find a price number followed by kr
-                price_match = re.search(
-                    r'(\d+[\d,]*,\d{2})\s*kr', price_text.replace("\n", " ").replace("  ", " ")
-                )
-                if not price_match:
+                price_matches = re.findall(r'(\d{1,4},\d{2})\s*kr', price_text)
+                if not price_matches:
+                    # Fall back to the unit line, e.g. "pr. kg - 89,00 kr. kg"
+                    unit_p = article.select_one('p')
+                    if unit_p:
+                        price_matches = re.findall(r'(\d{1,4},\d{2})', unit_p.get_text(strip=True))
+                if not price_matches:
                     continue
 
-                price_str = price_match.group(1).replace(",", ".")
+                price_str = price_matches[-1].replace(",", ".")
                 price = recover_price(float(price_str))
                 if price is None:
                     continue
