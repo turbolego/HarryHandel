@@ -1506,23 +1506,37 @@ class RemaCatalogScraper(PriceScraper):
                 if not price_el:
                     continue
 
-                # Extract price text. REMA's price badge may concatenate the
-                # strikethrough old price with the current price (e.g.
-                # "149,0089,00 kr"), so we take the value immediately before
-                # the " kr" marker rather than the whole run.
+                # Extract price text. REMA's price badge concatenates, for a
+                # discounted item, the old ("Før...") price, the öre-integer
+                # (= round(price*100)) and the current price, e.g.
+                #   "Før149,00" + "8900" + "89,00 kr"  ->  "Før149,00890089,00 kr"
+                #   "990" + "9,90 kr"                ->  "9909,90 kr"
+                #   "50"  + "5,00 kr"                ->  "505,00 kr"
+                # The current price is the "<int>,<ore>" run immediately before
+                # " kr"; its integer part is glued to the öre-integer, so we
+                # recover the true value with recover_price() (which knows the
+                # prefix must equal round(price*100)).
                 price_text = price_el.get_text(strip=True).replace("\n", " ").replace("  ", " ")
+                # Drop the strikethrough "Før..." was-price so its digits don't
+                # bleed into the current-price run.  ("ø" is U+00F8, not "ö".)
+                price_text = re.sub(r'F[\u00f8o]r?\s*\d{1,4},\d{2}', '', price_text, flags=re.I)
 
-                price_matches = re.findall(r'(\d{1,4},\d{2})\s*kr', price_text)
-                if not price_matches:
-                    # Fall back to the unit line, e.g. "pr. kg - 89,00 kr. kg"
+                # Grab the "<digits>,<ore> kr" run(s); the last one is the current price.
+                price_runs = re.findall(r'(\d+),(\d{2})\s*kr', price_text)
+                price = None
+                if not price_runs:
+                    # Fall back to the unit line ONLY if it carries a current
+                    # price ("... kr") and not just a "Før..." was-price.
                     unit_p = article.select_one('p')
-                    if unit_p:
-                        price_matches = re.findall(r'(\d{1,4},\d{2})', unit_p.get_text(strip=True))
-                if not price_matches:
-                    continue
-
-                price_str = price_matches[-1].replace(",", ".")
-                price = recover_price(float(price_str))
+                    ptext = unit_p.get_text(strip=True) if unit_p else ""
+                    if ptext and "kr" in ptext and not ptext.lower().startswith(("f\u00f8r", "för", "for")):
+                        price_runs = re.findall(r'(\d+),(\d{2})\s*kr', ptext)
+                price = None
+                for int_part, ore in reversed(price_runs):
+                    price = self._rema_parse_price(int_part, ore)
+                    if price is not None and 1 <= price <= 99999:
+                        break
+                    price = None
                 if price is None:
                     continue
 
@@ -1557,6 +1571,40 @@ class RemaCatalogScraper(PriceScraper):
                 print(f"Warning: feilet på REMA-kampanje-artikkel: {e}")
 
         return products
+
+    def _rema_parse_price(self, int_part: str, ore: str):
+        """Recover a REMA campaign price from its concatenated display.
+
+        REMA renders the campaign price as ``<öre-int><int-part>,<ore> kr``
+        where ``öre-int = round(price * 100)``.  E.g. 89,00 kr shows as
+        "8900" + "89,00" -> the DOM text is "890089,00 kr".  We recover the true
+        value P such that ``str(round(P*100)) + str(int(P)) == int_part``.
+        Clean (short) values are returned as-is.
+        """
+        try:
+            ore_i = int(ore)
+        except ValueError:
+            return None
+        # Clean value: short integer part, no öre-int glued on.
+        if len(int_part) <= 3:
+            v = int(int_part) + ore_i / 100.0
+            return v if 0 < v <= 9999.99 else None
+        # Concatenated: try each plausible integer-part length (1-3 digits).
+        for k in range(1, 4):
+            if len(int_part) < k + 1:
+                continue
+            ip_str = int_part[len(int_part) - k:]
+            try:
+                ip = int(ip_str)
+            except ValueError:
+                continue
+            p = ip + ore_i / 100.0
+            if p <= 0:
+                continue
+            # The leading digits must be the öre-integer = round(p * 100).
+            if str(round(p * 100)) + str(ip) == int_part and p < 1000:
+                return round(p, 2)
+        return None
 
 
 class CoopExtraCatalogScraper(PriceScraper):
