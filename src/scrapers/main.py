@@ -1562,71 +1562,84 @@ class RemaCatalogScraper(PriceScraper):
 class CoopExtraCatalogScraper(PriceScraper):
     """Scrape Coop Extra kundeavis (image flipbook) via OCR.
 
-    The kundeavis is a Swiper.js carousel of JPEG images with no structured
-    HTML. Requires Tesseract OCR to extract product names and prices.
+    The kundeavis (https://kundeavis.coop.no/aviser/app/?id=2165) is a Swiper.js
+    carousel of low-res JPEG page images with no structured HTML.  We download each
+    page image and run OCR to recover product names + prices.
+
+    OCR engine: RapidOCR (rapidocr-onnxruntime, pure-pip so it installs in CI with
+    no system package / sudo).  Tesseract is used as a fallback if RapidOCR is not
+    available.  The 350px source images make OCR noisy, so we use a spatial
+    parser: price tokens (direct "39,90" or split "39"+"90") are paired with the
+    nearest name block above them.
     """
 
     BASE_URL = "https://kundeavis.coop.no/aviser/app/"
     STORE_NAME = "Coop Extra"
     MARKET = "coop-extra-norway"
+    # Image tiers under aviser/extra/<region>/<tier>/ost-<week>_NN.jpg
+    IMAGE_BASE = "https://kundeavis.coop.no/aviser/extra/ost/350/ost-50_{}.jpg"
+
+    # OCR / parsing tuning
+    _SCALE = 3.2            # upscale low-res page images to aid OCR
+    _PRICE_MIN = 1.0       # NOK
+    _PRICE_MAX = 450.0     # grocery cap
+    _NAME_CONF = 0.52
+    _NAME_ABOVE = 190      # px (post-scale) window above a price for its name
+
+    # Discount / unit / chrome tokens that are not product names.
+    _JUNK_NAMES = set(
+        """for før spar bonus gjelde gjeld tilbud pris kr ut med pr %
+        stk gram l kg godjul juleuker juleuke 2026 2025 ko-mad lom 20-34 barmstr
+        valgte coop extra coopextra super gjordt billig gjordet billigt
+        prkg prstk prk pr stk sparkr forpris for forpris
+        """.split()
+    )
 
     def scrape(self, catalog_id: str = "2165", max_pages: int = 35) -> List[Dict[str, Any]]:
-        """Scrape Coop Extra kundeavis catalog.
-
-        Args:
-            catalog_id: The kundeavis id parameter (e.g. '2165' for uke 50).
-            max_pages: Maximum number of pages to OCR.
-        """
         url = f"{self.BASE_URL}?id={catalog_id}&grid=1&p=1"
         soup = self.fetch_page(url)
-        if not soup:
-            return []
 
-        # Discover image URLs from swiper slides
+        # Discover page images (Swiper slides), fall back to the known 35-page
+        # flipbook pattern if the app page yields none.
         img_urls: List[str] = []
         seen = set()
-        for img in soup.select("img[src]"):
-            src = str(img.get("src") or "")
-            if "aviser" in src and src.endswith((".jpg", ".jpeg")):
-                if src not in seen:
-                    seen.add(src)
-                    img_urls.append(src)
+        if soup is not None:
+            for img in soup.select("img[src]"):
+                src = str(img.get("src") or "")
+                if "aviser" in src and src.endswith((".jpg", ".jpeg")):
+                    if src not in seen:
+                        seen.add(src)
+                        img_urls.append(src.split("?")[0])
+        if not img_urls:
+            print(f"  (app page gave no images; using flipbook pattern, id={catalog_id})")
+            for n in range(1, max_pages + 1):
+                img_urls.append(self.IMAGE_BASE.format(n))
 
-        # Cleanup image URLs (remove query parameters)
-        img_urls = [u.split('?')[0] for u in img_urls]
-
-        print(f"  Found {len(img_urls)} kundeavis page images for id={catalog_id}")
+        img_urls = img_urls[:max_pages]
+        print(f"  OCR-ing {len(img_urls)} Coop Extra kundeavis pages ...")
 
         products: List[Dict[str, Any]] = []
-
-        for idx, img_url in enumerate(img_urls[:max_pages]):
-            try:
-                page_num = idx + 1
-                print(f"  OCR page {page_num}/{min(len(img_urls), max_pages)}: {img_url.split('/')[-1]}")
-
-                # Download image
-                image = self._download_image(img_url)
-                if image is None:
-                    continue
-
-                # OCR the page
-                import pytesseract
-                text = pytesseract.image_to_string(image, lang="nor")
-                if not text.strip():
-                    # Fallback to English OCR
-                    text = pytesseract.image_to_string(image, lang="eng")
-
-                page_products = self._parse_ocr_page(text, page_num, img_url)
-                products.extend(page_products)
-
-            except Exception as e:
-                print(f"Warning: OCR failed for page {idx + 1}: {e}")
+        for idx, img_url in enumerate(img_urls):
+            page_num = idx + 1
+            print(f"  OCR page {page_num}/{len(img_urls)}: {img_url.split('/')[-1]}")
+            page_products = self._ocr_catalog_page(img_url, page_num)
+            products.extend(page_products)
 
         print(f"  Extracted {len(products)} products from Coop Extra kundeavis")
         return products
 
+    # -- OCR ---------------------------------------------------------------
+    def _ocr_catalog_page(self, img_url: str, page_num: int) -> List[Dict[str, Any]]:
+        image = self._download_image(img_url)
+        if image is None:
+            return []
+        blocks = self._ocr_blocks(image)
+        if not blocks:
+            return []
+        return self._parse_ocr_blocks(blocks, page_num, img_url)
+
     def _download_image(self, url: str) -> Any:
-        """Download an image and return a PIL Image."""
+        """Download an image and return a PIL Image (RGB), or None on error."""
         try:
             import urllib.request
             from PIL import Image as PILImage
@@ -1636,64 +1649,187 @@ class CoopExtraCatalogScraper(PriceScraper):
                 data = resp.read()
             return PILImage.open(io.BytesIO(data)).convert("RGB")
         except Exception as e:
-            print(f"Warning: Failed to download {url}: {e}")
+            print(f"    Warning: failed to download {url}: {e}")
             return None
 
-    def _parse_ocr_page(self, text: str, page_num: int, source_url: str) -> List[Dict[str, Any]]:
-        """Parse OCR text to extract product name + price pairs."""
-        import pytesseract
-        products: List[Dict[str, Any]] = []
+    def _ocr_blocks(self, image: Any) -> List[Dict[str, Any]]:
+        """Run OCR and return a list of blocks {x,y,w,h,txt,conf,cx}.
 
-        # Normalize whitespace
-        lines = [line.strip() for line in text.split("\n") if line.strip()]
+        Prefers RapidOCR (no system deps); falls back to Tesseract with data.
+        Returns [] if no engine is available.
+        """
+        arr = self._preprocess_image(image)
+        if arr is None:
+            return []
+        blocks = self._ocr_with_rapid(arr)
+        if blocks is not None:
+            return blocks
+        return self._ocr_with_tesseract(arr, image)
 
-        # Norwegian price pattern: "39,90 kr" or "39.90 kr" or just "39,90"
-        price_pattern = re.compile(r'(\d[\d\s\.,]*)\s*(?:kr|NOK)?', re.IGNORECASE)
+    def _preprocess_image(self, image: Any) -> Any:
+        """Grayscale + upscale a PIL image to a numpy array for OCR."""
+        try:
+            import numpy as np
+            from PIL import Image, ImageOps
+            g = ImageOps.grayscale(image.convert("RGB"))
+            g = g.resize((int(g.width * self._SCALE), int(g.height * self._SCALE)), Image.LANCZOS)
+            return np.array(g)
+        except Exception:
+            return None
 
-        for i, line in enumerate(lines):
-            m = price_pattern.search(line)
-            if not m:
-                continue
-
-            price_str = m.group(1).replace(" ", "").replace(".", "").replace(",", ".")
+    def _ocr_with_rapid(self, arr: Any) -> Any:
+        try:
+            from rapidocr_onnxruntime import RapidOCR
+            import numpy as np
+        except Exception:
+            return None
+        if not hasattr(self, "_rapid_ocr"):
             try:
-                price = float(price_str)
-            except ValueError:
+                self._rapid_ocr = RapidOCR()
+            except Exception as e:
+                print(f"    Warning: RapidOCR init failed: {e}")
+                return None
+        res, _ = self._rapid_ocr(np.array(arr))
+        blocks = []
+        for it in (res or []):
+            if not (isinstance(it, (list, tuple)) and len(it) >= 3):
                 continue
-
-            price = recover_price(price)
-            if price is None or price < 1 or price > 5000:
+            box, txt, conf = it[0], str(it[1]), float(it[2])
+            txt = txt.strip()
+            if not txt:
                 continue
+            xs = [p[0] for p in box]
+            ys = [p[1] for p in box]
+            blocks.append({
+                "x": min(xs), "y": min(ys),
+                "w": max(xs) - min(xs), "h": max(ys) - min(ys),
+                "txt": txt, "conf": conf,
+                "cx": (min(xs) + max(xs)) / 2,
+            })
+        return blocks
 
-            # Product name: look at text around the price
-            name = ""
-            search_range = range(max(0, i - 2), min(len(lines), i + 3))
-            for j in search_range:
-                candidate = lines[j]
-                # Skip lines that are just prices or numbers
-                if re.match(r'^[\d\s\.,kr\-]+$', candidate):
-                    continue
-                if len(candidate) < 2:
-                    continue
-                # Skip common non-product words
-                skip_words = ["uten", "med", "pr", "kg", "stk", "liter", "før", "pris", "tilbud"]
-                if candidate.lower().strip() in skip_words:
-                    continue
-                name = candidate
-                break
-
-            if not name:
-                name = f"Produkt side {page_num}"
-
-            # Clean up name
-            name = re.sub(r'[\d\s\.,kr\-]+$', "", name).strip()
-            if not name:
-                name = f"Produkt side {page_num}"
-
-            if not _name_is_plausible(name):
+    def _ocr_with_tesseract(self, arr: Any, image: Any) -> List[Dict[str, Any]]:
+        """Tesseract fallback: use image_to_data for bounding-box text lines."""
+        try:
+            import pytesseract
+            from PIL import Image
+        except Exception:
+            print("    Warning: neither RapidOCR nor Tesseract available; skipping page.")
+            return []
+        pil = image if isinstance(image, Image.Image) else Image.fromarray(arr)
+        data = pytesseract.image_to_data(pil, lang="nor", config="--oem 1 --psm 3")
+        blocks = []
+        rows = data.split("\n")
+        header = rows[0].split("\t")
+        for row in rows[1:]:
+            cols = row.split("\t")
+            if len(cols) < 12:
                 continue
+            txt = cols[11].strip()
+            try:
+                conf = float(cols[10])
+            except Exception:
+                continue
+            if not txt or conf < 0.5:
+                continue
+            x, y, w, h = (int(cols[i]) for i in range(4))
+            blocks.append({"x": x, "y": y, "w": w, "h": h, "txt": txt,
+                           "conf": conf, "cx": x + w / 2})
+        return blocks
 
-            prod: Dict[str, Any] = {
+    # -- Parsing -----------------------------------------------------------
+    _PRICE_INT = re.compile(r"^\s*(\d{1,4})\s*$")
+    _PRICE_DEC = re.compile(r"^\s*(\d{1,4})[.,](\d{1,2})\s*$")
+    _HAS_WORD = re.compile(r"[A-Za-zÀ-ÿ]{2,}")
+
+    def _is_name(self, b: Dict[str, Any]) -> bool:
+        """Heuristic: is this OCR block a product name (not a price/label)?"""
+        if b.get("conf", 0) < self._NAME_CONF:
+            return False
+        t = b["txt"]
+        low = t.lower().strip()
+        if not self._HAS_WORD.search(t) or len(low) < 3:
+            return False
+        # pure numbers / units / prices
+        if re.fullmatch(r"[\d\s.,%/kr:()-]+", t):
+            return False
+        # multi-buy labels "3 for" / "3 for 2"
+        if re.fullmatch(r"\d+\s*for(\s*\d+)?", low) or re.fullmatch(r"for\s*\d+", low):
+            return False
+        # slogans
+        if "!" in low or low.startswith(("alt til", "alt til jul")):
+            return False
+        # discount / kr-labels glued to a word: "sparkr10.00", "forpris39.90", "prfr..."
+        if re.search(r"spara?fr|kr\d+\b|\d+kr|forpris|foepr", low):
+            return False
+        # OCR garbage: long all-caps run with no spaces (e.g. "FERLETRIYAYORYCRACOTNAGS")
+        core = low.replace(" ", "")
+        if len(core) >= 14 and not core.isupper() and t == t.upper() and " " not in t:
+            return False
+        if low in self._JUNK_NAMES:
+            return False
+        return True
+
+    def _parse_ocr_blocks(self, blocks: List[Dict[str, Any]], page_num: int,
+                          source_url: str) -> List[Dict[str, Any]]:
+        """Pair price tokens with the nearest name block above them."""
+        # 1) detect prices
+        prices: List[tuple] = []
+        ints = [b for b in blocks if self._PRICE_INT.fullmatch(b["txt"])]
+
+        for b in blocks:
+            if self._PRICE_DEC.fullmatch(b["txt"]):
+                v = float(b["txt"].replace(",", "."))
+                if self._PRICE_MIN <= v <= self._PRICE_MAX:
+                    prices.append((round(v, 2), b["cx"], b["y"] + b["h"] / 2, b["txt"]))
+
+        # split integer + øre blocks: "39" + "90" -> 39,90
+        for ib in ints:
+            base = int(ib["txt"])
+            if base < 1 or base > 449:
+                continue
+            best = None
+            for ob in ints:
+                if ob is ib:
+                    continue
+                ore = int(ob["txt"])
+                if not (0 <= ore < 100):
+                    continue
+                dx = ob["x"] - (ib["x"] + ib["w"])
+                if -50 <= dx <= ib["w"] * 1.6 and abs(ob["y"] - ib["y"]) <= max(30, ib["h"]):
+                    if best is None or dx > best[0]:
+                        best = (dx, ore)
+            if best:
+                p = round(base + best[1] / 100, 2)
+                if self._PRICE_MIN <= p <= self._PRICE_MAX:
+                    prices.append((p, ib["cx"], ib["y"] + ib["h"] / 2, f"{base},{best[1]:02d}"))
+
+        # 2) candidate names
+        names = [b for b in blocks if self._is_name(b)]
+        products: List[Dict[str, Any]] = []
+        seen = set()
+        for price, px, py, label in prices:
+            cands = []
+            for n in names:
+                gap = py - (n["y"] + n["h"])
+                if -40 <= gap <= self._NAME_ABOVE:
+                    cands.append((gap / 100 + abs(n["cx"] - px) / 300, n["txt"]))
+            if not cands:
+                continue
+            cands.sort(key=lambda t: t[0])
+            name = re.sub(r"[\d\s.,kr/%-]+$", "", cands[0][1]).strip()
+            # drop OCR garbage that starts with stray punctuation
+            name = re.sub(r"^[^A-Za-zÀ-ÿ]+", "", name).strip()
+            low_name = name.lower()
+            if low_name in ("parti", "partivare", ""):
+                continue
+            if not name or len(name) < 3:
+                continue
+            key = (name.lower(), price)
+            if key in seen:
+                continue
+            seen.add(key)
+            products.append({
                 "name": name,
                 "category": "kampanje",
                 "stores": [self.STORE_NAME],
@@ -1702,9 +1838,7 @@ class CoopExtraCatalogScraper(PriceScraper):
                 "unit": "per item",
                 "market": self.MARKET,
                 "url": source_url,
-            }
-            products.append(prod)
-
+            })
         return products
 
 
@@ -1759,7 +1893,7 @@ def main():
     # (set KASSALAPP_TOKEN in repo secrets to enable).
     # Coop Extra kundeavis (image-based catalog - OCR required)
     print("Scraping Coop Extra kundeavis (OCR)...")
-    coop_extra_scraper = CoopExtraCatalogScraper(headless=False)
+    coop_extra_scraper = CoopExtraCatalogScraper(headless=True)
     coop_extra_products = coop_extra_scraper.scrape(catalog_id="2165")
     all_products["norway"].extend(coop_extra_products)
     print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
