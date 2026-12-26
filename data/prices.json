@@ -65176,6 +65176,576 @@
           "price": 99.0
         }
       ]
+    },
+    {
+      "name": "Fruktmums Persika Från 6 Månader",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Svarta Bönor",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Citrus Essence Normal Skin Body Lotion",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Nöt/kyckl/lax För Kastrerad Kattmat Gelé 8-pack",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Gourmet Organic Granola",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 66.2
+        }
+      ]
+    },
+    {
+      "name": "Kimchi",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 71.88,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 71.88
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 12.25,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 12.25
+        }
+      ]
+    },
+    {
+      "name": "Skogshonung Svensk",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 112.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 112.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingsteak Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 115.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 115.0
+        }
+      ]
+    },
+    {
+      "name": "Tofu Silkesmjuk Ekologisk/vegansk",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 30.23,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 30.23
+        }
+      ]
+    },
+    {
+      "name": "Salt Hallon",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Hazelnut Hackad Karl Fazer Chokladkaka",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Salty Toffee Crunch Karl Fazer Chokladkaka",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Vanilj Mild Grekisk Yoghurt 5,3%",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 26.4,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 26.4
+        }
+      ]
+    },
+    {
+      "name": "Grevé 12 Månader Skivad 28%",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 42.5,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 42.5
+        }
+      ]
+    },
+    {
+      "name": "Hälsa Lågt Gi Bakad i Stenugn",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Skärbräda Plast",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Vörtbröd Utan Russin Skivad",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Honey Treasures Balsam",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Jordgubb Från 6 Månader",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Original Silik Napp 6-16 Månader",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Klassiker Glass",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 137.2,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 137.2
+        }
+      ]
+    },
+    {
+      "name": "Mango Sugar Free Fruktdryck",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 16.98,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 16.98
+        }
+      ]
+    },
+    {
+      "name": "Grekisk Yoghurt Naturell 10%",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 35.8,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 35.8
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Mature 35%",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Stjärnmix Favorit",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Getost",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Hallon Lakrits Sockerfri Vegan",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Tortilla Original Medium 8-pack",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:49:26.891689+00:00",
+      "last_seen": "2026-12-26T21:49:26.891689+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:49:26.891689+00:00",
+          "price": 26.45
+        }
+      ]
     }
   ]
 }
