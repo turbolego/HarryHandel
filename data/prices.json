@@ -100592,6 +100592,367 @@
           "price": 20.77
         }
       ]
+    },
+    {
+      "name": "Paj Ost & skinka Felix 220g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Paj XL Ost & Skinka Felix 300g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Partypuffar Ost Mjau 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Ost-och Chiaruta Bonjour 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Tapasbricka Mallorca PAUL och THOM 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Pizzarulle Mozzarella & Skinka Grandiosa 155g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Pizza X-Tra Allt Calzone Grandiosa 165g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Pizzarulle Kebab Grandiosa 155g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Ost & Bacongrill Andersson & Tillman 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Snack Strings Cheddar GÖL 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Cheddar & Jalapeño Ridderheims 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Pasta Spenat Spaghetteria Knorr 2 port.",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Tortellini Ost Xtra 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Carbonara Knorr 2 port.",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Chili Con Carne Knorr 47g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Pizza pockets Ham & cheese Findus 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Snack Strings Umami GÖL 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Paj Ost & Skinka Coop 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 78.0
+        }
+      ]
+    },
+    {
+      "name": "Paj Ost & Broccoli Coop 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:13.635939+00:00",
+      "last_seen": "2026-12-26T23:54:13.635939+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:13.635939+00:00",
+          "price": 78.0
+        }
+      ]
     }
   ]
 }
