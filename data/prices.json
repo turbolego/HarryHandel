@@ -87083,6 +87083,120 @@
           "price": 22.0
         }
       ]
+    },
+    {
+      "name": "Vitlök Finhackad KOCKENS 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlök Rostad KOCKENS 44g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlökspulver Xtra 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Salladskrydda Italiensk Santa Maria 52g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlökspulver KOCKENS 52g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlökssalt Santa Maria 83g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:13:32.158637+00:00",
+      "last_seen": "2026-12-26T23:13:32.158637+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:13:32.158637+00:00",
+          "price": 25.5
+        }
+      ]
     }
   ]
 }
