@@ -2075,6 +2075,7 @@ def main():
         ("coop-prix", "Coop Prix", "coop-prix-no", "coop-prix-offers.json"),
         ("coop-mega", "Coop Mega", "coop-mega-no", "coop-mega-offers.json"),
         ("matkroken", "Matkroken", "matkroken-no", "matkroken-offers.json"),
+        ("coop-obs", "Coop Obs", "coop-obs-no", "coop-obs-offers.json"),
     ]
     for slug, store_name, market, cache_name in offer_sources:
         offer_products = KundeavisTilbudScraper(
