@@ -78894,6 +78894,25 @@
           "price": 19.95
         }
       ]
+    },
+    {
+      "name": "Fisk nuggets Coop 220g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:29:21.109525+00:00",
+      "last_seen": "2026-12-26T22:29:21.109525+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:29:21.109525+00:00",
+          "price": 24.9
+        }
+      ]
     }
   ]
 }
