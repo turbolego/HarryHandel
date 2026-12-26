@@ -98369,6 +98369,386 @@
           "price": 31.71
         }
       ]
+    },
+    {
+      "name": "Vitmögelost Tryffelbrie Falbygdens 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 46.02
+        }
+      ]
+    },
+    {
+      "name": "Camembert Président 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Brie Gourmet Président 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Kittost Marquis Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Vitmögelost White chili Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Brie Ovale Président 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Brie President Président 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 68.5
+        }
+      ]
+    },
+    {
+      "name": "Brie Kolibrie Kolibrie 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Chèvre Coop 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Vitmögelost White Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Whiskykubbe Wernerssons 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 145.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 145.0
+        }
+      ]
+    },
+    {
+      "name": "Brännvinskubbe Wernerssons 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 145.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 145.0
+        }
+      ]
+    },
+    {
+      "name": "Getost Rulle Soignon 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Getost Mild Chevrette Falbygdens 260g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 74.1
+        }
+      ]
+    },
+    {
+      "name": "Blåmögelost Aura Falbygdens 167g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 46.59
+        }
+      ]
+    },
+    {
+      "name": "Kaltbach Creamy Falbygdens 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 66.5
+        }
+      ]
+    },
+    {
+      "name": "Ost Black Bomber Snowdonia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Red Storm Snowdonia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Fransk Bondost Coeur Basque Primeur Engelmanns 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.31,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 79.31
+        }
+      ]
+    },
+    {
+      "name": "Ost Amber Mist Snowdonia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:55.997097+00:00",
+      "last_seen": "2026-12-26T23:49:55.997097+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:55.997097+00:00",
+          "price": 93.0
+        }
+      ]
     }
   ]
 }
