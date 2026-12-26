@@ -81516,6 +81516,272 @@
           "price": 173.25
         }
       ]
+    },
+    {
+      "name": "Delikatessköttbullar Små Felix 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 69.0
+        }
+      ]
+    },
+    {
+      "name": "Köttbullar Delikatess Scan 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 65.5
+        }
+      ]
+    },
+    {
+      "name": "Köttbullar klassiska Felix 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 69.0
+        }
+      ]
+    },
+    {
+      "name": "Pannbiffar Scan 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Baconburgare 4-pack Scan 4x150g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 108.84
+        }
+      ]
+    },
+    {
+      "name": "Miniköttbullar Ost & skinka Scan 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Delikatessköttbullar Scan 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 49.17
+        }
+      ]
+    },
+    {
+      "name": "Hamburgare Högrev 4-pack Scan 4x150g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 108.84
+        }
+      ]
+    },
+    {
+      "name": "Farfars Delikatessköttbullar Dafgårds 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingköttbullar Kronfågel 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 70.5
+        }
+      ]
+    },
+    {
+      "name": "Delikatessköttbullar Små Dafgårds 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Kycklingköttbullar Coop 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingköttbullar Ivars 1000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 70.5
+        }
+      ]
+    },
+    {
+      "name": "Cevapcici Banja Luka Brajlovic 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:45:16.599811+00:00",
+      "last_seen": "2026-12-26T22:45:16.599811+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:45:16.599811+00:00",
+          "price": 93.7
+        }
+      ]
     }
   ]
 }
