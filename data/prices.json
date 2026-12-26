@@ -14594,6 +14594,670 @@
           "price": 37.5
         }
       ]
+    },
+    {
+      "name": "Potet Mandel 4kg Bama",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/11406-potet-mandel-4kg-bama",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Urge Sleek Sitrus 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3288-urge-sleek-sitrus-330ml-boks",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange Zero 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3301-fanta-orange-zero-330ml-boks",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Sprite Zero 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3287-sprite-zero-330ml-boks",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Wienerpølser 10 Stk, 680 g",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 2.54,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/14272-wienerpolser-10-stk-680-g",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 2.54
+        }
+      ]
+    },
+    {
+      "name": "Klementin pr stk 110g",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/2954-klementin-pr-stk-110g",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola Zero 0,33l glassflaske",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 15.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/4160-coca-cola-zero-0-33l-glassflaske",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola 330ml flaske",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 16.74,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/4173-coca-cola-330ml-flaske",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 16.74
+        }
+      ]
+    },
+    {
+      "name": "Rosinbolle Løs Fersk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 54.79,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/35085-rosinbolle-los-fersk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 54.79
+        }
+      ]
+    },
+    {
+      "name": "Skivet Fenalår 100g Ringdal",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/35723-skivet-fenalar-100g-ringdal",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Druer Grønne Beger 500g Bama",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/2557-druer-gronne-beger-500g-bama",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Ringdal Kokt Mør 400g",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/32182-ringdal-kokt-mor-400g",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 59.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 59.9
+    },
+    {
+      "name": "Paprika Rød pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/539-paprika-rod-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 28.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 28.9
+    },
+    {
+      "name": "Brokkoli Stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Gulrot Beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Rød Søt Spiss 300g",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 36.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/2559-paprika-rod-sot-spiss-300g",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 36.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Crispi Salat stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Løk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 27.0,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/11493-gul-lok-strompe-2stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 27.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 27.0
+    },
+    {
+      "name": "Bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 30.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 30.0
+    },
+    {
+      "name": "Klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 42.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 42.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 42.9
+    },
+    {
+      "name": "Sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 99.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 99.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 99.9
+    },
+    {
+      "name": "Lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 40.0,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 40.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 40.0
+    },
+    {
+      "name": "Avokado stk",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 40.0,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 40.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 40.0
+    },
+    {
+      "name": "Pærer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/497-paerer-pr-kg",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 44.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 44.9
+    },
+    {
+      "name": "Lettmelk 1,0% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 35.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/10353-lettmelk-1-0-1-75l-tine",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 35.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Q",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 33.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/13078-lettmelk-0-5-1-75l-q",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 33.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/10352-lettmelk-0-5-1-75l-tine",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 26.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/10348-helmelk-1l-tine",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/10519-helmelk-1-75l-tine",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokomelk 250ml Tine",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 12.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokolademelk 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Spar/Europartner"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-spar_no",
+      "url": "https://www.sesum.no/produkt/13079-sjokolademelk-1l-q",
+      "first_seen": "2026-12-26T20:32:58.062383+00:00",
+      "last_seen": "2026-12-26T20:32:58.062383+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:32:58.062383+00:00",
+          "price": 34.9
+        }
+      ]
     }
   ],
   "sweden": [
