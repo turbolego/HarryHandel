@@ -95519,6 +95519,443 @@
           "price": 44.95
         }
       ]
+    },
+    {
+      "name": "Block Supreme mature Violife 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Medium Mature 35% Castello 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 71.58
+        }
+      ]
+    },
+    {
+      "name": "Havarti Medium Mature 26% Castello 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 71.58
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Whisky Barbers 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Portvin Barbers 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Purple Vale Snowdonia Cheese Company 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 79.95
+        }
+      ]
+    },
+    {
+      "name": "Skivor Original Vegan Violife 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Parmigiano Reggiano Zeta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 73.95
+        }
+      ]
+    },
+    {
+      "name": "Parmigiano Reggiano Zeta 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 87.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 87.5
+        }
+      ]
+    },
+    {
+      "name": "Riven Parmigiano Reggiano Zeta 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Grovriven Parmesanost Zeta 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 43.5
+        }
+      ]
+    },
+    {
+      "name": "Parmigiano Reggiano Zeta 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 139.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 139.0
+        }
+      ]
+    },
+    {
+      "name": "Paesano Italiano Galbani 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 26.99
+        }
+      ]
+    },
+    {
+      "name": "Feta 2-pack Zeta 2x65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Grillost Svensk Zeta 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Vitost Tärnad Örter & kryddor Apetina 265g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Buffelmozzarella Zeta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Vitost Tärnad i lake Apetina 410g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Norrloumi Norrmejerier 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Salladsost Tärnad I Olja Xtra 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Grana Padano 12 Mån Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 131.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 131.0
+        }
+      ]
+    },
+    {
+      "name": "Vitost Tärnad Vitlök & persilja Apetina 410g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Västerbotten Västerbottensost 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:44:33.166471+00:00",
+      "last_seen": "2026-12-26T23:44:33.166471+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:44:33.166471+00:00",
+          "price": 93.0
+        }
+      ]
     }
   ]
 }
