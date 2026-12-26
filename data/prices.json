@@ -79806,6 +79806,215 @@
           "price": 319.2
         }
       ]
+    },
+    {
+      "name": "Rundstycken Hatting 12 st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Lussekatt Bonjour 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Pita Bröd 2-pack Hatting 2 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Pitabröd 6-pack Hatting 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Ricotta Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Färskost Vitlök & örter Boursin 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Wienerbröd med vaniljkräm Bonjour 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Kanel Malen Santa Maria 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Vitlök Crème Bonjour 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Kardemumma Malen Santa Maria 18g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Vaniljmunk Bonjour 63g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:37:32.338680+00:00",
+      "last_seen": "2026-12-26T22:37:32.338680+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:37:32.338680+00:00",
+          "price": 10.36
+        }
+      ]
     }
   ]
 }
