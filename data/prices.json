@@ -95956,6 +95956,405 @@
           "price": 93.0
         }
       ]
+    },
+    {
+      "name": "Fetaost Olympus 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Mager Arla Köket 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 26.18
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Gratäng 24% Arla Köket 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 26.18
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Texmex Jalapeño & chili Arla Köket 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 26.18
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Texmex 29% Arla Köket 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 26.18
+        }
+      ]
+    },
+    {
+      "name": "Vitost Original Hel Bit Apetina 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Pizza 32% Arla Köket 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 26.18
+        }
+      ]
+    },
+    {
+      "name": "Granarolo Quattrocento Granarolo 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Grillost Svensk Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 52.0
+        }
+      ]
+    },
+    {
+      "name": "Burrata Zeta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Vitost Hel Bit Apetina 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Familjefavoriter Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 64.9
+        }
+      ]
+    },
+    {
+      "name": "Salladsost Tärnad Xtra 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Präst Allerum 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Veggie Oddlygood 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Quattrocento Granarolo 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 199.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 199.0
+        }
+      ]
+    },
+    {
+      "name": "Färskost Le Roule Vitlök & Örter Falbygdens 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Feta Fontana 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Getost Fontana 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Mozzarella Riven Veggie Oddlygood 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Cypriot Halloumiburger Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:45:24.512351+00:00",
+      "last_seen": "2026-12-26T23:45:24.512351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:45:24.512351+00:00",
+          "price": 68.0
+        }
+      ]
     }
   ]
 }
