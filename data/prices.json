@@ -84879,6 +84879,253 @@
           "price": 35.0
         }
       ]
+    },
+    {
+      "name": "Fiskpinnar Frasiga Findus 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Fiskpinnar Coop 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Fiskpinnar Fish & Crisp FINDUS 364g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Remouladsås K-Salat 400ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Remouladsås Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Remouladsås Eriks Såser 230ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Remouladsås Lohmanders 230ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Remouladsås Mills 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Sås Dill & citron Lohmanders 230ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Gurksallad Rydbergs 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Dressing Dill & citron Felix 335ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Räksallad RYDBERGS 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Räksallad RYDBERGS 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:02.932739+00:00",
+      "last_seen": "2026-12-26T23:01:02.932739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:02.932739+00:00",
+          "price": 43.5
+        }
+      ]
     }
   ]
 }
