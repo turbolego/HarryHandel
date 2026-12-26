@@ -93049,6 +93049,405 @@
           "price": 69.5
         }
       ]
+    },
+    {
+      "name": "Ost Munkens Svarta 10% Wästgöta Kloster 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 69.5
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Light Philadelphia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Munkens Svarta Skivad Wästgöta Kloster 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 33.77
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Brie Kavli 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 62.0
+        }
+      ]
+    },
+    {
+      "name": "Protein Mild Cheese Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 66.95
+        }
+      ]
+    },
+    {
+      "name": "Messmör Gammaldags Fjällbrynt 450gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Ost Svecia 28% Arla Ko 710g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 97.98
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Philadelphia Original Philadelphia 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Brännvinsost Morfars lagrad 12 mån Falbygdens 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 104.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 104.38
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Cheddar Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 38.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Rike Allerum 670g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 89.0
+        }
+      ]
+    },
+    {
+      "name": "Ädelost Kavli 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Ost Combi Creme Plivit 800gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Grillad paprika Philadelphia 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Rike mild Skånemejerier 670g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 75.95
+        }
+      ]
+    },
+    {
+      "name": "Messmör Original Fjällbrynt 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 43.95
+        }
+      ]
+    },
+    {
+      "name": "Dackeost Arla Ko 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 107.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 107.1
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Pizza Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 38.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Gry Eko Arla Ko Ekologisk 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 86.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 86.62
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Gräslök Philadelphia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Hot Jalapeño Kavli 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:40:00.234234+00:00",
+      "last_seen": "2026-12-26T23:40:00.234234+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:40:00.234234+00:00",
+          "price": 62.0
+        }
+      ]
     }
   ]
 }
