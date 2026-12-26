@@ -21113,6 +21113,253 @@
           "price": 37.0
         }
       ]
+    },
+    {
+      "name": "Tine Fettfri Melk Skummet 0,1% fett 1 l, TINE",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/132-tine-tine-fettfri-melk-skummet-01-fett/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Reker I Lake 400 g, Gode Hav",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 79.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/4960-gode-hav-reker-i-lake/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 79.5
+        }
+      ]
+    },
+    {
+      "name": "Mørke sjokoladeknapper 115 g, Odense",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 49.8,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69106-odense-morke-sjokoladeknapper/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 49.8
+        }
+      ]
+    },
+    {
+      "name": "Fanta Exotic 1,5 l, Fanta",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 39.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/7942-fanta-fanta-exotic/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Ekstra tynne tortilla Store 192 g, Old El Paso",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/59029-old-el-paso-ekstra-tynne-tortilla-store/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Taco Salsa Medium 226 g, Old El Paso",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 24.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/17458-old-el-paso-taco-salsa-medium/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Castello Garlic Whipped Cream Cheese 125 g, Castello (3 for 2)",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 26.8,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/64616-castello-garlic-whipped-cream-cheese/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 26.8
+        }
+      ]
+    },
+    {
+      "name": "Lårbiff av kylling naturell 600 g, Ytterøy",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 131.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/66896-ytteroy-larbiff-av-kylling-naturell-saktevoksende/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 131.9
+        }
+      ]
+    },
+    {
+      "name": "Torshovskinke 150 g, Strøm-Larsen",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 67.04,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/18454-strom-larsen-torshovskinke/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 67.04
+        }
+      ]
+    },
+    {
+      "name": "Non Stop 150 g, FREIA",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 46.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/66156-freia-non-stop/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 46.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Kiwi Chile / Italia 4 stk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 53.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/22819-gul-kiwi-chile-italia/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Nøye Utvalgte Fersk Tynnribbe Rutet svor ca. 5,3 kg, Strøm-Larsen",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 999.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/27099-strom-larsen-noye-utvalgte-fersk-tynnribbe-rutet-s/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 999.9
+        }
+      ]
+    },
+    {
+      "name": "Skattekiste Fiskekaker 700 g, Lofoten",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 119.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/70374-lofoten-skattekiste-fiskekaker/",
+      "first_seen": "2026-12-26T20:49:41.249323+00:00",
+      "last_seen": "2026-12-26T20:49:41.249323+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:49:41.249323+00:00",
+          "price": 119.0
+        }
+      ]
     }
   ],
   "sweden": [
