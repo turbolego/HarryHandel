@@ -83416,6 +83416,101 @@
           "price": 26.45
         }
       ]
+    },
+    {
+      "name": "Fiskbullar Dillsås Abba 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:52:16.406376+00:00",
+      "last_seen": "2026-12-26T22:52:16.406376+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:52:16.406376+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Fiskbullar Räksås Abba 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:52:16.406376+00:00",
+      "last_seen": "2026-12-26T22:52:16.406376+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:52:16.406376+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Fiskbullar Hummersås Coop 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:52:16.406376+00:00",
+      "last_seen": "2026-12-26T22:52:16.406376+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:52:16.406376+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Fiskbullar Coop 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:52:16.406376+00:00",
+      "last_seen": "2026-12-26T22:52:16.406376+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:52:16.406376+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Fiskbullar Dillsås Coop 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:52:16.406376+00:00",
+      "last_seen": "2026-12-26T22:52:16.406376+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:52:16.406376+00:00",
+          "price": 22.95
+        }
+      ]
     }
   ]
 }
