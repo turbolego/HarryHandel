@@ -81231,6 +81231,291 @@
           "price": 30.24
         }
       ]
+    },
+    {
+      "name": "Lövbiff Skivad Coop 420g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 106.26
+        }
+      ]
+    },
+    {
+      "name": "Lövbiff Eko Änglamark 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 114.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 114.0
+        }
+      ]
+    },
+    {
+      "name": "Lövbiff Skivad Naturbeteskött COOP 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 138.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 138.0
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff Skivad Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 76.8
+        }
+      ]
+    },
+    {
+      "name": "Entrecote Skivad Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 187.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 187.5
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff Skivad Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 187.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 187.0
+        }
+      ]
+    },
+    {
+      "name": "Oxfilé COOP 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 143.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 143.04
+        }
+      ]
+    },
+    {
+      "name": "Entrecôte Skivad Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 103.0
+        }
+      ]
+    },
+    {
+      "name": "Rostbiff Skivad Coop 525g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 133.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 133.88
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 237.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 237.5
+        }
+      ]
+    },
+    {
+      "name": "Entrecote Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 348.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 348.5
+        }
+      ]
+    },
+    {
+      "name": "Rostbiff Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 163.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 163.5
+        }
+      ]
+    },
+    {
+      "name": "Utvald Oxfilé Scan 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 158.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 158.16
+        }
+      ]
+    },
+    {
+      "name": "Rostas COOP 230g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 77.97
+        }
+      ]
+    },
+    {
+      "name": "Oxfilé Skivad Änglamark 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 173.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:44:20.785645+00:00",
+      "last_seen": "2026-12-26T22:44:20.785645+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:44:20.785645+00:00",
+          "price": 173.25
+        }
+      ]
     }
   ]
 }
