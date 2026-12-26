@@ -43,9 +43,10 @@ jobs:
           KASSALAPP_TOKEN: ${{ secrets.KASSALAPP_TOKEN }}
         run: |
           cd src
-          python -m scrapers.main
-          # cwd is src/ here, so copy the scraper output to the repo root
-          cp data/prices.json ../data/prices.json
+          # Write to the repo-root data file so the merge loads the existing
+          # catalog.  With the default path this writes src/data/prices.json
+          # (gitignored), and a scraper returning 0 would wipe that store.
+          python -m scrapers.main --output ../data/prices.json
 
       - name: Generate fallback data if no products found
         if: failure() || steps.scraper.outcome == 'skipped'
