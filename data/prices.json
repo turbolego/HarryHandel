@@ -76253,6 +76253,443 @@
           "price": 9.95
         }
       ]
+    },
+    {
+      "name": "Snacktomater COOP 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater Fantastica 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 54.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat Kvist 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 6.99
+        }
+      ]
+    },
+    {
+      "name": "Plommontomat 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat Cocktail Eko 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater Mix 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat 170g Delikata",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Cocktailtomater Gula 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Plommontomat COOP 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Kvisttomat Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 9.5
+        }
+      ]
+    },
+    {
+      "name": "Passerade tomater Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Eko Änglamark 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Coop 285g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Vitlök Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Körsbärstomater hela Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Örter Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Pizzasås Tomat Mutti 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Strimlade Zeta 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 42.5
+        }
+      ]
+    },
+    {
+      "name": "Pizzasås Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade Xtra 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 7.84
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Chili Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:19:37.846344+00:00",
+      "last_seen": "2026-12-26T22:19:37.846344+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:19:37.846344+00:00",
+          "price": 13.72
+        }
+      ]
     }
   ]
 }
