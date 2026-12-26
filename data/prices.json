@@ -16115,6 +16115,824 @@
           "price": 34.9
         }
       ]
+    },
+    {
+      "name": "Klementin pr stk 110g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 1.29,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/2954-klementin-pr-stk-110g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 1.29
+        }
+      ]
+    },
+    {
+      "name": "Toro Carbonara Pastasaus 29g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 10.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10262-toro-carbonara-pastasaus-29g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 10.0
+        }
+      ]
+    },
+    {
+      "name": "Kylling Vingeklubb Grillet 700g Prior",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/11287-kylling-vingeklubb-grillet-700g-prior",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Synnøve Revet Økonomipakke 370g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/8101-synnove-revet-okonomipakke-370g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Fjordland Risgrøt 970g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/7821-fjordland-risgrot-970g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Kalkun Hel Fryst Prior",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 69.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/1346-kalkun-hel-fryst-prior",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 69.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 69.0
+    },
+    {
+      "name": "Poteter pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 1.95,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3027-poteter-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 1.95
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 1.95
+    },
+    {
+      "name": "Kick Lakris Lemon 19g Malaco",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 5.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/16211-kick-lakris-lemon-19g-malaco",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Strimler Jordbær 80g Malaco",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 15.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/16220-strimler-jordbaer-80g-malaco",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Burn Original 500ml boks",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3866-burn-original-500ml-boks",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Tights, 20 Den, Black, 40-44",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 59.4,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/31360-tights-20-den-black-40-44",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 59.4
+        }
+      ]
+    },
+    {
+      "name": "Familieribbe av Svin Rutet med Svor Fryst Gilde",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 59.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/1282-familieribbe-av-svin-rutet-med-svor-fryst-gilde",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 59.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 59.0
+    },
+    {
+      "name": "Ribbe av Svin med Rutet Svor Gilde",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 69.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/1284-ribbe-av-svin-med-rutet-svor-gilde",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 69.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 69.0
+    },
+    {
+      "name": "Familieribbe av Svin Fryst First Price",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 49.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/1452-familieribbe-av-svin-fryst-first-price",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 49.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 49.0
+    },
+    {
+      "name": "Agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 56.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 56.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 56.9
+    },
+    {
+      "name": "Brokkoli Stk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Gulrot Beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Rød Søt Spiss 300g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 26.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/2559-paprika-rod-sot-spiss-300g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 22.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Løk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/11493-gul-lok-strompe-2stk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Rødløk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 33.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/11495-rodlok-strompe-2stk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Blomkål Stykk 300g Bama",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/537-blomkal-stykk-300g-bama",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 9.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 9.9
+    },
+    {
+      "name": "Klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 35.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 35.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 35.0
+    },
+    {
+      "name": "Avokado 2pk",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Druer Grønne Beger 500g Bama",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/2557-druer-gronne-beger-500g-bama",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Røde druer 500g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/25250-rode-druer-500g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Appelsiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 29.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/547-appelsiner-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 29.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 29.0
+    },
+    {
+      "name": "Honningmelon pr kg",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/564-honningmelon-pr-kg",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 39.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 39.9
+    },
+    {
+      "name": "Fersken Runde 4pk Cevita",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/11376-fersken-runde-4pk-cevita",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 1,0% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 35.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10353-lettmelk-1-0-1-75l-tine",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 35.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Q",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/13078-lettmelk-0-5-1-75l-q",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 33.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10352-lettmelk-0-5-1-75l-tine",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 26.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10348-helmelk-1l-tine",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10519-helmelk-1-75l-tine",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokomelk 250ml Tine",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 14.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokolademelk 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 35.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/13079-sjokolademelk-1l-q",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 35.9
+        }
+      ]
+    },
+    {
+      "name": "Friele Frokost Filtermalt 250g",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/9836-friele-frokost-filtermalt-250g",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Havrebrød Rett Fra Ovnen 800g Kløverbakeriet",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/14761-havrebrod-rett-fra-ovnen-800g-kloverbakeriet",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Kjøttdeig 14% uten salt og vann 400g Gilde",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 59.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/40534-kjottdeig-14-uten-salt-og-vann-400g-gilde",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 59.0
+        }
+      ]
+    },
+    {
+      "name": "Fiskekaker Hjemmelagde 450g Lofoten",
+      "category": "sesum",
+      "stores": [
+        "Bunnpris"
+      ],
+      "price": 79.0,
+      "currency": "NOK",
+      "market": "kassal-bunnpris",
+      "url": "https://www.sesum.no/produkt/6157-fiskekaker-hjemmelagde-450g-lofoten",
+      "first_seen": "2026-12-26T20:37:10.486666+00:00",
+      "last_seen": "2026-12-26T20:37:10.486666+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:37:10.486666+00:00",
+          "price": 79.0
+        }
+      ]
     }
   ],
   "sweden": [
