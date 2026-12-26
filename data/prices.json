@@ -102359,6 +102359,329 @@
           "price": 24.39
         }
       ]
+    },
+    {
+      "name": "Chips Smör & havssalt OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Majssnacks Mjölkchoklad Crispies Chocolate Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 47.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Lättsaltade Sv. LantChips 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 24.39
+        }
+      ]
+    },
+    {
+      "name": "Tarragona Cloetta 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Gräddkarameller Bonbons Sockerfria WERTHER'S ORIGINAL 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Chips Jalapeño Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Choco Crunch Umamisalt OLW 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 30.76
+        }
+      ]
+    },
+    {
+      "name": "Chips Brynt smör & ramslök OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Salty Liquorice Nellie Dellies 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Chips Saltade Lay's 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Center Cloetta 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Räfflade chips Havssalt Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Blissful Bites Chocolate Cookie Werther's Original 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Chips salt & vinäger Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Godis Hallon & Saltlakrits Sockerfri Wellibites 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Chips Chili cheese FjordChips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Rye Snack Creamy Ranch Finn Crisp 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:58:11.289100+00:00",
+      "last_seen": "2026-12-26T23:58:11.289100+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:58:11.289100+00:00",
+          "price": 39.0
+        }
+      ]
     }
   ]
 }
