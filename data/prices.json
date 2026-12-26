@@ -100953,6 +100953,139 @@
           "price": 78.0
         }
       ]
+    },
+    {
+      "name": "Jordnötsringar Estrella 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Cheez Doodles OLW 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Salty twirls Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Cheez Cruncherz OLW 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Snacks Sky mix Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Ostringar Chili cheese Estrella 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Stjärnor Sourcream & Onion Estrella 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:54:44.621535+00:00",
+      "last_seen": "2026-12-26T23:54:44.621535+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:54:44.621535+00:00",
+          "price": 17.51
+        }
+      ]
     }
   ]
 }
