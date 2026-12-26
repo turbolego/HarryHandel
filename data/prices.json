@@ -86684,6 +86684,44 @@
           "price": 72.95
         }
       ]
+    },
+    {
+      "name": "Potatis Fast Belana Klass 1 Sverige ca 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:00.463722+00:00",
+      "last_seen": "2026-12-26T23:10:00.463722+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:00.463722+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig King Edvard Klass 1 Sverige ca 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:00.463722+00:00",
+      "last_seen": "2026-12-26T23:10:00.463722+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:00.463722+00:00",
+          "price": 15.9
+        }
+      ]
     }
   ]
 }
