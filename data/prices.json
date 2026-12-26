@@ -84290,6 +84290,82 @@
           "price": 28.35
         }
       ]
+    },
+    {
+      "name": "Bregott Smör & raps Normalsaltat Bregott 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:58:41.718431+00:00",
+      "last_seen": "2026-12-26T22:58:41.718431+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:58:41.718431+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Extrasaltat Bregott 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:58:41.718431+00:00",
+      "last_seen": "2026-12-26T22:58:41.718431+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:58:41.718431+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Bregott Havssalt Smör & raps Bregott 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:58:41.718431+00:00",
+      "last_seen": "2026-12-26T22:58:41.718431+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:58:41.718431+00:00",
+          "price": 49.5
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Normalsaltat Bregott 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:58:41.718431+00:00",
+      "last_seen": "2026-12-26T22:58:41.718431+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:58:41.718431+00:00",
+          "price": 69.95
+        }
+      ]
     }
   ]
 }
