@@ -78723,6 +78723,177 @@
           "price": 39.9
         }
       ]
+    },
+    {
+      "name": "Mozzarella Coop 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Original Philadelphia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Tex mex Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Original Philadelphia 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Vörtlimpa Utan russin Skogaholm 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Grana Padano 12 Mån Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Västerbottensost Original 33% 14 Mån 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 103.0
+        }
+      ]
+    },
+    {
+      "name": "Grevé Mild Arla Ko 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 78.4
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Mozzarella Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:28:30.291322+00:00",
+      "last_seen": "2026-12-26T22:28:30.291322+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:28:30.291322+00:00",
+          "price": 19.95
+        }
+      ]
     }
   ]
 }
