@@ -82029,6 +82029,158 @@
           "price": 75.95
         }
       ]
+    },
+    {
+      "name": "Nötfärs Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 78.5
+        }
+      ]
+    },
+    {
+      "name": "Nötfärs Coop 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 124.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 124.0
+        }
+      ]
+    },
+    {
+      "name": "Nötfärs 12% Coop 2000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 300.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 300.0
+        }
+      ]
+    },
+    {
+      "name": "Högrevsfärs Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 78.8
+        }
+      ]
+    },
+    {
+      "name": "Hamburgare Naturbeteskött Coop 452g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 69.95
+        }
+      ]
+    },
+    {
+      "name": "Högrevsburgare Scan 452g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 88.95
+        }
+      ]
+    },
+    {
+      "name": "Nötfärs 12% Scan 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 162.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 162.0
+        }
+      ]
+    },
+    {
+      "name": "Nötfärs Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 177.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:04.037232+00:00",
+      "last_seen": "2026-12-26T22:47:04.037232+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:04.037232+00:00",
+          "price": 177.0
+        }
+      ]
     }
   ]
 }
