@@ -66183,6 +66183,462 @@
           "price": 14.5
         }
       ]
+    },
+    {
+      "name": "Mellanmjölk Längre Hållbarhet Coop 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Längre Hållbarhet Coop 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Längre Hållbarhet Coop 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Coop 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Coop 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk ESL Coop 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Eko Änglamark 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Eko Arla Ko 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko Änglamark 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Längre Hållbarhet 0,5% Coop 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko Änglamark 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Arla Ko 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Arla Ko 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölk Lång hållbarhet Arla 0,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Mjölk Lång hållbarhet Arla 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 21.88
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk Eko Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Eko Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Eko Arla Ko 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Eko Arla Ko 1,5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:56:21.093799+00:00",
+      "last_seen": "2026-12-26T21:56:21.093799+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:56:21.093799+00:00",
+          "price": 19.95
+        }
+      ]
     }
   ]
 }
