@@ -70705,6 +70705,462 @@
           "price": 47.27
         }
       ]
+    },
+    {
+      "name": "Clementiner Clemenules Klass 1 Spanien 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Apelsiner Navel Klass 1 Sydafrika 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 7.17
+        }
+      ]
+    },
+    {
+      "name": "Äpple Royal Gala Klass 1 Italien 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 4.14
+        }
+      ]
+    },
+    {
+      "name": "Clementiner i korg Klass 1 Spanien 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Banan Styck Klass 1 Centralamerika 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 3.29
+        }
+      ]
+    },
+    {
+      "name": "Päron Conference Klass 1 Nederländerna 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.18
+        }
+      ]
+    },
+    {
+      "name": "Grapefrukt Röd Klass 1 Marocko 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 11.9
+        }
+      ]
+    },
+    {
+      "name": "Äpple Pink Lady Klass 1 Sydafrika 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 7.29
+        }
+      ]
+    },
+    {
+      "name": "Druvor Gröna Prime COOP Klass 1 Spanien 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Lime Klass 1 Brasilien 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 6.9
+        }
+      ]
+    },
+    {
+      "name": "Banan Eko Fairtrade Styck Änglamark Klass 1 Peru 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.38
+        }
+      ]
+    },
+    {
+      "name": "Äpple Eko Royal Gala Klass 1 Italien 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.92
+        }
+      ]
+    },
+    {
+      "name": "Citron Klass 1 Spanien 135g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 7.9
+        }
+      ]
+    },
+    {
+      "name": "Päron Alexander Lukas Klass 1 Sverige 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.92
+        }
+      ]
+    },
+    {
+      "name": "Citron Eko Änglamark Klass 1 Spanien 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Äpple Granny Smith Klass 1 Sydafrika 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.92
+        }
+      ]
+    },
+    {
+      "name": "Lime 3-pack Eko Änglamark Klass 1 Brasilien 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Druvor Röda Kärnfria COOP Klass 1 Peru 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Äpple Ingrid Marie Klass 1 Sverige 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 5.24
+        }
+      ]
+    },
+    {
+      "name": "Päron Eko Xenia Klass 1 Nederländerna 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 14.97
+        }
+      ]
+    },
+    {
+      "name": "Äpple Golden Delicious Klass 1 Italien 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 4.3
+        }
+      ]
+    },
+    {
+      "name": "Pomelo Klass 1 Kina 916g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Druvor Autumn Crisp COOP Klass 1 Peru 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Äpple Röda Klass 1 Polen 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:06:18.015299+00:00",
+      "last_seen": "2026-12-26T22:06:18.015299+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:06:18.015299+00:00",
+          "price": 14.9
+        }
+      ]
     }
   ]
 }
