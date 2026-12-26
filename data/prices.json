@@ -90940,6 +90940,253 @@
           "price": 19.5
         }
       ]
+    },
+    {
+      "name": "Potatis- & purjolöksoppa Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Österrikisk Gulasch Felix 475g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Sparrissoppa Grön Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Tomatsoppa Mild Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Skärgårdssoppa Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Italiensk Tomatsoppa Felix 475g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Mustig tomatsoppa Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Skogssvampsoppa Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Currysoppa Thai Röd Felix 475g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Soppa Veggie Tomato & mozarella Felix 470g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Thaisoppa Kelda 5 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Ärtsoppa utan fläsk Knorr 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Soppa Creamy asparagus Knorr 570 ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:30:18.443254+00:00",
+      "last_seen": "2026-12-26T23:30:18.443254+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:30:18.443254+00:00",
+          "price": 30.95
+        }
+      ]
     }
   ]
 }
