@@ -99129,6 +99129,386 @@
           "price": 64.59
         }
       ]
+    },
+    {
+      "name": "Le Gruyère Réserve Falbygdens 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 72.5
+        }
+      ]
+    },
+    {
+      "name": "Laphroaig Cheddar isle of kintyre 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 83.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 83.24
+        }
+      ]
+    },
+    {
+      "name": "Vitmögelost Brie Extra creamy Castello 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Manchego D.O.P Gran Valle de Montecelo 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Comté Opastöriserad Falbygdens 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 65.95
+        }
+      ]
+    },
+    {
+      "name": "Brie Président 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Ost Comté Aoc 6-8mån Engelmanns 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 56.67
+        }
+      ]
+    },
+    {
+      "name": "Vesterhavsost Thise 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 88.02
+        }
+      ]
+    },
+    {
+      "name": "Le Gruyère Premier Cru 32% VON MUHLENEN Ca 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 65.16
+        }
+      ]
+    },
+    {
+      "name": "Pizza Kantarell Grandiosa 310g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Pizza Margherita Grandiosa 310g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Cheddar & lök OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Veganost Riven Original Flavour Violife 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 22.24
+        }
+      ]
+    },
+    {
+      "name": "Block Greek White Vegan Violife 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 29.96
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Dip Original Kavli 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Dip Hot Chili Kavli 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Ost & jalapeño Santa Maria 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Rye snacks Cheddar Cheese Finn Crisp 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 39.0
+        }
+      ]
+    },
+    {
+      "name": "Rye Snack Brynt Smör & Havssalt Finn Crisp 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 39.0
+        }
+      ]
+    },
+    {
+      "name": "Dressing Nacho Cheese Kavli 230g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:51:31.826633+00:00",
+      "last_seen": "2026-12-26T23:51:31.826633+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:51:31.826633+00:00",
+          "price": 16.5
+        }
+      ]
     }
   ]
 }
