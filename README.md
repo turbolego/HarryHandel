@@ -21,6 +21,16 @@ The dashboard tracks prices from the following Norwegian grocery chains:
 
 The fallback demo data includes products from these chains, with store names listed per product.
 
+## Kanban board
+
+A GitHub Project board tracks coverage store by store: one card per Norwegian or Swedish grocery chain. Every card's goal is to index all products available in that store's public catalog (webpage and/or product catalog) so they appear on the HarryHandel dashboard and product catalog.
+
+- Board: https://github.com/users/hummern/projects/1
+- Columns: Todo → In Progress → Done (Blocked when external)
+- Fields: Country, Products indexed (from `data/prices.json`), Data source, Coverage
+
+The board is shared with `@kveita`; the issues live in this repo.
+
 ## Data Structure
 
 The scraped data is saved as JSON at `data/prices.json` with the following structure:
