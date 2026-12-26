@@ -87444,6 +87444,177 @@
           "price": 24.56
         }
       ]
+    },
+    {
+      "name": "Broccoli Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Broccoli Mix Xtra 1000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Broccolibuketter Eko Änglamark 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Broccoli Mix Coop 750g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Broccoli Findus 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Ost & broccolisoppa Varma Koppen Blå Band 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Soppa Ost & broccoli Felix 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Paj Bacon & broccoli Felix 220g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Paj Kyckling & broccoli Felix 215g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:16:11.547928+00:00",
+      "last_seen": "2026-12-26T23:16:11.547928+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:16:11.547928+00:00",
+          "price": 31.18
+        }
+      ]
     }
   ]
 }
