@@ -78666,6 +78666,63 @@
           "price": 28.9
         }
       ]
+    },
+    {
+      "name": "Banan Eko Fairtrade Styck Änglamark Peru 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:27:37.486814+00:00",
+      "last_seen": "2026-12-26T22:27:37.486814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:27:37.486814+00:00",
+          "price": 5.38
+        }
+      ]
+    },
+    {
+      "name": "Druvo Röda Kärnfria COOP Klass 1 Peru 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:27:37.486814+00:00",
+      "last_seen": "2026-12-26T22:27:37.486814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:27:37.486814+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Druvo Gröna Prime COOP Klass 1 Spanien 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:27:37.486814+00:00",
+      "last_seen": "2026-12-26T22:27:37.486814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:27:37.486814+00:00",
+          "price": 39.9
+        }
+      ]
     }
   ]
 }
