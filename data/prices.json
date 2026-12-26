@@ -82181,6 +82181,234 @@
           "price": 177.0
         }
       ]
+    },
+    {
+      "name": "Revbensspjäll Coop 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.64,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 93.64
+        }
+      ]
+    },
+    {
+      "name": "Revben Scan 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 85.95
+        }
+      ]
+    },
+    {
+      "name": "Revbensspjäll Rimmat Saltmästarn 1150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 125.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 125.35
+        }
+      ]
+    },
+    {
+      "name": "Rökt Sidfläsk i bit Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 52.24
+        }
+      ]
+    },
+    {
+      "name": "Julribs Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 123.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 123.0
+        }
+      ]
+    },
+    {
+      "name": "Rimmat Fläsklägg Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Fläskytterfilé Coop 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 89.45
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk Rimmat Bit Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 46.85
+        }
+      ]
+    },
+    {
+      "name": "Grytbitar Fläsk Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk Bit Coop ca 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 92.75
+        }
+      ]
+    },
+    {
+      "name": "Revben Knäckta Scan 850g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 50.92
+        }
+      ]
+    },
+    {
+      "name": "Kamben Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:47:45.673073+00:00",
+      "last_seen": "2026-12-26T22:47:45.673073+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:47:45.673073+00:00",
+          "price": 40.75
+        }
+      ]
     }
   ]
 }
