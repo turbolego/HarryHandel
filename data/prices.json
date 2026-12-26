@@ -13321,6 +13321,499 @@
           "price": 24.9
         }
       ]
+    },
+    {
+      "name": "Potetgull Classic Salt 240g Maarud",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13191-potetgull-classic-salt-240g-maarud",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Marsipanpølser 5stk 110g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10311-marsipanpolser-5stk-110g-nidar",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Julenisse Melkesjokolade 100g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18242-freia-julenisse-melkesjokolade-100g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Julemarsipan Marsipan og Sjokolade 193g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10313-julemarsipan-marsipan-og-sjokolade-193g-nidar",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Smågodt Beger",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21573-smagodt-beger",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Bondens Beste Potetchips Himalayasalt 180g Sørlandschips",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21571-bondens-beste-potetchips-himalayasalt-180g-sorlandschips",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "Bondens Parmesan 180g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25227-bondens-parmesan-180g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "Bondens Paprika 180g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25399-bondens-paprika-180g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "Bondens Salt&Pepper 180g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26302-bondens-salt-pepper-180g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "Tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 49.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 49.9
+    },
+    {
+      "name": "Sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 89.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 89.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 89.9
+    },
+    {
+      "name": "Lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 29.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 29.9
+    },
+    {
+      "name": "Agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Rød pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/539-paprika-rod-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 24.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 24.9
+    },
+    {
+      "name": "Brokkoli Stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Gulrot Beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 37.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Rød Søt Spiss 300g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 25.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2559-paprika-rod-sot-spiss-300g",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 25.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 37.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Crispi Salat stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 18.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Løk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 22.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11493-gul-lok-strompe-2stk",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 22.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 22.9
+    },
+    {
+      "name": "Bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 19.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 19.9
+    },
+    {
+      "name": "Druer Grønne Beger 500g Bama",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2557-druer-gronne-beger-500g-bama",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Pærer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 36.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/497-paerer-pr-kg",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 36.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 36.9
+    },
+    {
+      "name": "Helmelk 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 35.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10348-helmelk-1l-tine",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 35.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.3,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13070-lettmelk-0-5-1l-q",
+      "first_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:28:33.328606+00:00",
+          "price": 19.3
+        }
+      ]
     }
   ],
   "sweden": [
