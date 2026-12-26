@@ -83131,6 +83131,234 @@
           "price": 71.88
         }
       ]
+    },
+    {
+      "name": "Glass Klassiker 18-pack GB Glace 18 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 135.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 135.34
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Classic Almond White Chocolate 10-pack Magnum 10 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 85.13
+        }
+      ]
+    },
+    {
+      "name": "Glass SaltKaramell SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 85.0
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Mini Classic Almond & White Chocolate 6-pack Magnum 6 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar Jordgubb & vanilj 8-pack Xtra 8 st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Mini Almond 6-pack Magnum 6 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Hasselnötsglass Nutella Ferrero 470ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 63.88
+        }
+      ]
+    },
+    {
+      "name": "Glass Sandwich 6-pack GB Glace 6 st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Familjemix 15-pack SIA Glass 15 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 135.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 135.34
+        }
+      ]
+    },
+    {
+      "name": "Glassbåtar 6-pack SIA Glass 6 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar Karamell & vanilj 8-pack Xtra 960ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar 8-pack Xtra 8 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:50:27.719270+00:00",
+      "last_seen": "2026-12-26T22:50:27.719270+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:50:27.719270+00:00",
+          "price": 32.95
+        }
+      ]
     }
   ]
 }
