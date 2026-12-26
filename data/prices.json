@@ -90142,6 +90142,272 @@
           "price": 24.95
         }
       ]
+    },
+    {
+      "name": "Paprika Gul Klass 1. Spanien 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 23.98
+        }
+      ]
+    },
+    {
+      "name": "Gurka Styck Klass 1. Sverige 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Grön Sparris Coop 200g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Vitlök Klass 1. Spanien 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 5.39
+        }
+      ]
+    },
+    {
+      "name": "Paprika Röd Klass 1. Spanien 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 21.78
+        }
+      ]
+    },
+    {
+      "name": "Snacktomater COOP Klass 1. Marocko 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Gurka Klass 1. Spanien 280g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Clementiner Clemenules Klass 1. Spanien 150g Medlemspris",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Tomater Fantastica Klass 1. Nederländerna 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 54.9
+        }
+      ]
+    },
+    {
+      "name": "Haricots Verts Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Gurka Eko Klass 1. Spanien 280g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Bananscharlottenlök Klass 1. Frankrike 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 3.49
+        }
+      ]
+    },
+    {
+      "name": "Paprika Grön Klass 1. Spanien 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 12.62
+        }
+      ]
+    },
+    {
+      "name": "Apelsiner Navel Klass 1. Sydafrika 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:41.048779+00:00",
+      "last_seen": "2026-12-26T23:25:41.048779+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:41.048779+00:00",
+          "price": 7.17
+        }
+      ]
     }
   ]
 }
