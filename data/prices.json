@@ -79711,6 +79711,101 @@
           "price": 59.15
         }
       ]
+    },
+    {
+      "name": "Lutfisk Skinnfri SKÄRHAMNS 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 140.59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:36:22.100108+00:00",
+      "last_seen": "2026-12-26T22:36:22.100108+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:36:22.100108+00:00",
+          "price": 140.59
+        }
+      ]
+    },
+    {
+      "name": "Surimi 8-pack Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:36:22.100108+00:00",
+      "last_seen": "2026-12-26T22:36:22.100108+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:36:22.100108+00:00",
+          "price": 8.47
+        }
+      ]
+    },
+    {
+      "name": "Lutfisk med skinn SKÄRHAMNS 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 135.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:36:22.100108+00:00",
+      "last_seen": "2026-12-26T22:36:22.100108+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:36:22.100108+00:00",
+          "price": 135.86
+        }
+      ]
+    },
+    {
+      "name": "Laxfile Bolands Fisk butikspackad ca 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 538.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:36:22.100108+00:00",
+      "last_seen": "2026-12-26T22:36:22.100108+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:36:22.100108+00:00",
+          "price": 538.8
+        }
+      ]
+    },
+    {
+      "name": "Torskfilé Bolands Fisk butikspackad ca 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 319.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:36:22.100108+00:00",
+      "last_seen": "2026-12-26T22:36:22.100108+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:36:22.100108+00:00",
+          "price": 319.2
+        }
+      ]
     }
   ]
 }
