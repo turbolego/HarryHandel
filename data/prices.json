@@ -21588,6 +21588,272 @@
           "price": 89.9
         }
       ]
+    },
+    {
+      "name": "Stekepannesett ø 20/28 cm, Tefal, Change, Black",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 799.0,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 799.0
+        }
+      ]
+    },
+    {
+      "name": "Vinglass 4-pk 620 ml, Toscany, TOTW",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Melkesjokolade 200 g, Freia (3 for 90)",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Skjærebrett 58x19x1,5 cm, akasie",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 99.5,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 99.5
+        }
+      ]
+    },
+    {
+      "name": "Gol juletre 120 cm, 120 LED-lys",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 909.3,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 909.3
+        }
+      ]
+    },
+    {
+      "name": "Kongerøkelse 80 ml ekstra kryddet",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 47.9,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 47.9
+        }
+      ]
+    },
+    {
+      "name": "Systemlys istapp 250 LED 5 m, Hafjell",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 419.4,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 419.4
+        }
+      ]
+    },
+    {
+      "name": "Votter ull, grå, Trysil",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 129.0,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 129.0
+        }
+      ]
+    },
+    {
+      "name": "After Eight 400 g",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "Dåhjort 37x18x28 cm liggende",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 299.4,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 299.4
+        }
+      ]
+    },
+    {
+      "name": "Superduk 140x250 cm rød",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 89.4,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 89.4
+        }
+      ]
+    },
+    {
+      "name": "Kubbelys 6-pk 5,7x11 cm parafin rød",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Gravlys 80 timer hjerteformet i glass",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Ferrari FXX K Evo 1:24, Rastar",
+      "category": "europris",
+      "stores": [
+        "Europris"
+      ],
+      "price": 249.0,
+      "currency": "NOK",
+      "market": "kassal-europris_no",
+      "url": "https://www.europris.no/",
+      "first_seen": "2026-12-26T21:04:27.604814+00:00",
+      "last_seen": "2026-12-26T21:04:27.604814+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:04:27.604814+00:00",
+          "price": 249.0
+        }
+      ]
     }
   ],
   "sweden": [
