@@ -78096,6 +78096,576 @@
           "price": 12.9
         }
       ]
+    },
+    {
+      "name": "Endivesallad Klass 1 Nederländerna 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Alfalfa Groddar Eko Sverige 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Sallat Grön Eko Kruka Änglamark Sverige 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Krasse Eko Sverige 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Koriander COOP Klass 1 Spanien 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Basilika Eko Änglamark Sverige 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Peppar Röd Klass 1 Spanien 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 4.9
+        }
+      ]
+    },
+    {
+      "name": "Gräslök COOP Marocko 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 11.9
+        }
+      ]
+    },
+    {
+      "name": "Kruspersilja COOP Spanien 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Persilja Eko Kruka Änglamark Sverige 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 17.94
+        }
+      ]
+    },
+    {
+      "name": "Timjan Eko Änglamark Sverige 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Dill Eko Änglamark Sverige 35g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Bladpersilja COOP Spanien 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Mynta COOP Spanien 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Koriander Eko Änglamark Sverige 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Timjan COOP Tyskland 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Dill Italien 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Rosmarin COOP Italien 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Bladpersilja Italien ca 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Peppar Röd Klass 1 Nederländerna 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Chillimix Peppar Nederländerna 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Oregano Eko Kruka Änglamark Sverige 225g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Salvia COOP Italien 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Basilika Eko Svegro 1 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Jalapeño Grön Klass 1 Nederländerna 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Dragon COOP Klass 1 Marocko 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Oregano COOP Marocko 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Peppar Grön Klass 1 Spanien 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 4.9
+        }
+      ]
+    },
+    {
+      "name": "Apelsin Navel Navelinas Shamouti Navel COOP Klass 1 Spanien 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Clementin Coop Klass 1 Spanien 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:26:38.042354+00:00",
+      "last_seen": "2026-12-26T22:26:38.042354+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:26:38.042354+00:00",
+          "price": 28.9
+        }
+      ]
     }
   ]
 }
