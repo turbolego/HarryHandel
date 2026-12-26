@@ -82409,6 +82409,253 @@
           "price": 40.75
         }
       ]
+    },
+    {
+      "name": "Lammracks Scan 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 296.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 296.45
+        }
+      ]
+    },
+    {
+      "name": "Lammytterfilé Scan 460g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 273.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 273.7
+        }
+      ]
+    },
+    {
+      "name": "Lammstek Benfri Scan 650g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 161.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 161.85
+        }
+      ]
+    },
+    {
+      "name": "Lammlägg Scan 780g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 194.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 194.22
+        }
+      ]
+    },
+    {
+      "name": "Lammkotlett Scan 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 184.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 184.05
+        }
+      ]
+    },
+    {
+      "name": "Lamm Racks Naturkött 730g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 304.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 304.41
+        }
+      ]
+    },
+    {
+      "name": "Lammfärs Scan 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 82.95
+        }
+      ]
+    },
+    {
+      "name": "Lammstek benfri Scan 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 126.2
+        }
+      ]
+    },
+    {
+      "name": "Lammrostbiff Scan 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 162.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 162.4
+        }
+      ]
+    },
+    {
+      "name": "Lammkabanoss Örter & vitlök Wurstmaster 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 40.44
+        }
+      ]
+    },
+    {
+      "name": "Lammstek med ben Naturkött 2400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 393.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 393.6
+        }
+      ]
+    },
+    {
+      "name": "Lammframdel Naturkött 2300g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 289.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 289.8
+        }
+      ]
+    },
+    {
+      "name": "Lammgrytbitar Halal Qibbla Halal 2400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 255.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:48:26.314920+00:00",
+      "last_seen": "2026-12-26T22:48:26.314920+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:48:26.314920+00:00",
+          "price": 255.48
+        }
+      ]
     }
   ]
 }
