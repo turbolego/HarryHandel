@@ -92650,6 +92650,405 @@
           "price": 80.5
         }
       ]
+    },
+    {
+      "name": "Messmör Original Fjällbrynt 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Västerbottenost Gourmetbit Västerbottensost 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 63.5
+        }
+      ]
+    },
+    {
+      "name": "Skivad ost Mild & krämig 17% Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 33.77
+        }
+      ]
+    },
+    {
+      "name": "Präst XO 24 Mån Allerum 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 82.5
+        }
+      ]
+    },
+    {
+      "name": "Port Salut Mild Skivad Skånemejerier 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Präst 18 mån ALLERUM 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 105.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 105.0
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost 27% Wernerssons 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 49.17
+        }
+      ]
+    },
+    {
+      "name": "Gräddost Åseda Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 75.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddost Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Grevé 18 mån ALLERUM 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 105.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 105.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Billinge Skivad Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Gräddost 38% Wernerssons 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 52.46
+        }
+      ]
+    },
+    {
+      "name": "Juledamer Kroon 1640g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 180.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 180.4
+        }
+      ]
+    },
+    {
+      "name": "Edamer Skivad Goda Ostar 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Ost Munkens Svarta Wästgöta Kloster 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 69.5
+        }
+      ]
+    },
+    {
+      "name": "Räkost Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Ost Munkens Svarta Skivad Wästgöta Kloster 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 56.08
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Vitlök & örter Philadelphia 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Munkens Svarta 31% Wästgöta Kloster 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 110.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 110.08
+        }
+      ]
+    },
+    {
+      "name": "Messmör Original Fjällbrynt 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Ost Munkens Röda Wästgöta Kloster 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:39:12.750576+00:00",
+      "last_seen": "2026-12-26T23:39:12.750576+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:39:12.750576+00:00",
+          "price": 69.5
+        }
+      ]
     }
   ]
 }
