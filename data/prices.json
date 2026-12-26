@@ -85601,6 +85601,215 @@
           "price": 53.9
         }
       ]
+    },
+    {
+      "name": "Torskrygg 4-pack Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 165.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 165.62
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer i bitar Royal Greenland 375g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer Fina 3-pack FINDUS 375g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 117.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 117.73
+        }
+      ]
+    },
+    {
+      "name": "Torskfilébitar i block Xtra 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.31,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 64.31
+        }
+      ]
+    },
+    {
+      "name": "Stillahavstorsk 3-pack Coop 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 83.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 83.24
+        }
+      ]
+    },
+    {
+      "name": "Stillahavstorsk Rygg Coop 250g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 68.1
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer 4-pack Royal Greenland 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 116.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 116.41
+        }
+      ]
+    },
+    {
+      "name": "Torskfilé Sprödbakad Coop 360g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 63.95
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer ROYAL GREENLAND 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 106.95
+        }
+      ]
+    },
+    {
+      "name": "Torskfilé Tempurainbakad Compass 1kg Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 104.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 104.0
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer Sprödbakade 4-pack FINDUS 360g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:04:20.086112+00:00",
+      "last_seen": "2026-12-26T23:04:20.086112+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:04:20.086112+00:00",
+          "price": 65.95
+        }
+      ]
     }
   ]
 }
