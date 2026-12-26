@@ -18263,6 +18263,2229 @@
           "price": 35.9
         }
       ]
+    },
+    {
+      "name": "9840 friele frokostkaffe filtermalt 500g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 77.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/9840-friele-frokostkaffe-filtermalt-500g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 77.9
+        }
+      ]
+    },
+    {
+      "name": "18352 freia dronningsjokolade 100g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 26.4,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18352-freia-dronningsjokolade-100g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 26.4
+        }
+      ]
+    },
+    {
+      "name": "9836 friele frokost filtermalt 250g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/9836-friele-frokost-filtermalt-250g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "4270 pynteglasur hvit tube 125g dr oetker",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/4270-pynteglasur-hvit-tube-125g-dr-oetker",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "4249 writing icing black 25g dr oetker",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/4249-writing-icing-black-25g-dr-oetker",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "18286 freia vaniljesukker 175g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18286-freia-vaniljesukker-175g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "4272 konditorfarger 4x10g dr oetker",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/4272-konditorfarger-4x10g-dr-oetker",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "2582 writing icing christmas 76g dr oetker",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/2582-writing-icing-christmas-76g-dr-oetker",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "18354 freia kokesjokolade lys 100g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 43.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18354-freia-kokesjokolade-lys-100g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 43.9
+        }
+      ]
+    },
+    {
+      "name": "12199 hvetemel siktet 2kg regal",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/12199-hvetemel-siktet-2kg-regal",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "18284 freia bakepulver 250g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 20.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18284-freia-bakepulver-250g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 20.9
+        }
+      ]
+    },
+    {
+      "name": "10534 vaniljesaus uten 500ml piano",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10534-vaniljesaus-uten-500ml-piano",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "32873 vaniljesaus uten sukker 500ml piano",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/32873-vaniljesaus-uten-sukker-500ml-piano",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "28986 sunniva presset cloudy eple 1l",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/28986-sunniva-presset-cloudy-eple-1l",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "22663 orango sukkerfri appelsin 1 5l coop",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/22663-orango-sukkerfri-appelsin-1-5l-coop",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "22433 kalas sukkerfri frukt 1 5l coop",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/22433-kalas-sukkerfri-frukt-1-5l-coop",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "21857 spirit uten tilsatt sukker sitron og limette 1 5l coop",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/21857-spirit-uten-tilsatt-sukker-sitron-og-limette-1-5l-coop",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "587 granateple stykk 380g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/587-granateple-stykk-380g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "5073 brokkolini 200g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/5073-brokkolini-200g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "23926 klementin 1kg x tra",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/23926-klementin-1kg-x-tra",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "530 klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 14.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "9949 vossakorv grov og rokt 350g gilde",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/9949-vossakorv-grov-og-rokt-350g-gilde",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "1346 kalkun hel fryst prior",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.8,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/1346-kalkun-hel-fryst-prior",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.8
+        }
+      ]
+    },
+    {
+      "name": "10351 kulturmelk 1kg tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.8,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10351-kulturmelk-1kg-tine",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.8
+        }
+      ]
+    },
+    {
+      "name": "10360 skummet kulturmelk 1kg tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10360-skummet-kulturmelk-1kg-tine",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "32452 agurker i skiver 490g x tra",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 17.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/32452-agurker-i-skiver-490g-x-tra",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "10183 toro ertestuing snarkokt 164g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 17.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10183-toro-ertestuing-snarkokt-164g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "10836 idun sennep grov glass 275g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 7.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10836-idun-sennep-grov-glass-275g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 7.9
+        }
+      ]
+    },
+    {
+      "name": "13544 strandaskinke 135g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/13544-strandaskinke-135g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "9743 julesild 3x240g delikat",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/9743-julesild-3x240g-delikat",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "23778 sursild 1kg x tra",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 32.4,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/23778-sursild-1kg-x-tra",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 32.4
+        }
+      ]
+    },
+    {
+      "name": "42135 sylte pr kg x tra",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/42135-sylte-pr-kg-x-tra",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "9653 julepostei med bacon 185g mills",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/9653-julepostei-med-bacon-185g-mills",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "22043 eplemos med biter 500g coop",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 23.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/22043-eplemos-med-biter-500g-coop",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 23.9
+        }
+      ]
+    },
+    {
+      "name": "13191 potetgull classic salt 240g maarud",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/13191-potetgull-classic-salt-240g-maarud",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "10309 laban nissefest i skum og gele 350g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10309-laban-nissefest-i-skum-og-gele-350g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "18353 freia selskaps sjokolade 100g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18353-freia-selskaps-sjokolade-100g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "18281 freia hvit sjokolade 90g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 15.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/18281-freia-hvit-sjokolade-90g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "7264 agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 27.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "3017 tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 55.0,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "3155 brokkoli stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "11476 gulrot beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "3161 isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "11529 crispi salat stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "544 bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 28.0,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "3840 avokado 2pk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "522 sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 50.0,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 50.0
+        }
+      ]
+    },
+    {
+      "name": "2949 lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 90.0,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 90.0
+        }
+      ]
+    },
+    {
+      "name": "11380 avokado stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "10483 sjokomelk 250ml tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "coop-extra-no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "7264 agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "3017 tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 55.0,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "3155 brokkoli stk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 26.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "11476 gulrot beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "3161 isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 29.5,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "11529 crispi salat stk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "544 bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 26.0,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 26.0
+        }
+      ]
+    },
+    {
+      "name": "530 klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 20.0,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 20.0
+        }
+      ]
+    },
+    {
+      "name": "3840 avokado 2pk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "522 sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 54.0,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 54.0
+        }
+      ]
+    },
+    {
+      "name": "2949 lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 96.0,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 96.0
+        }
+      ]
+    },
+    {
+      "name": "11380 avokado stk",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 31.9,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 31.9
+        }
+      ]
+    },
+    {
+      "name": "10483 sjokomelk 250ml tine",
+      "category": "sesum",
+      "stores": [
+        "Obs"
+      ],
+      "price": 10.5,
+      "currency": "NOK",
+      "market": "coop-obs-no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 10.5
+        }
+      ]
+    },
+    {
+      "name": "38858 salatblanding coop",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/38858-salatblanding-coop",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "602 purre pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 27.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/602-purre-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "530 klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "7264 agurk stk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 27.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "3017 tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 55.0,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "3155 brokkoli stk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 22.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "11476 gulrot beger 750g",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "3161 isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 25.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 25.9
+        }
+      ]
+    },
+    {
+      "name": "11529 crispi salat stk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "544 bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 28.0,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "3840 avokado 2pk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "522 sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 50.0,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 50.0
+        }
+      ]
+    },
+    {
+      "name": "2949 lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 90.0,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 90.0
+        }
+      ]
+    },
+    {
+      "name": "11380 avokado stk",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "10483 sjokomelk 250ml tine",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "1487 tynnribbe av svin krydret first price",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/1487-tynnribbe-av-svin-krydret-first-price",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "42407 klementiner i nett 1kg first price",
+      "category": "sesum",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 14.9,
+      "currency": "NOK",
+      "market": "kiwi-no",
+      "url": "https://www.sesum.no/produkt/42407-klementiner-i-nett-1kg-first-price",
+      "first_seen": "2026-12-26T20:41:21.505141+00:00",
+      "last_seen": "2026-12-26T20:41:21.505141+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:41:21.505141+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Xtra fersktymnribbe",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 4.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_11.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216862",
+          "price": 4.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216862",
+      "last_seen": "2026-12-26T19:52:39.883601",
+      "quantity": 1
+    },
+    {
+      "name": "SURKAL",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 4.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_18.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216942",
+          "price": 4.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216942",
+      "last_seen": "2026-12-26T19:52:39.883724",
+      "quantity": 1
+    },
+    {
+      "name": "SNARKOKT",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 10.6,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_21.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216963",
+          "price": 10.6
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216964",
+      "last_seen": "2026-12-26T19:52:39.883754",
+      "quantity": 1
+    },
+    {
+      "name": "potete",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 14.8,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_12.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216871",
+          "price": 39.6
+        },
+        {
+          "date": "2026-12-26T18:22:10.216874",
+          "price": 14.8
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216872",
+      "last_seen": "2026-12-26T19:52:39.883632",
+      "quantity": 1
+    },
+    {
+      "name": "Sennep",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 15.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_19.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216946",
+          "price": 15.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216947",
+      "last_seen": "2026-12-26T19:52:39.883730",
+      "quantity": 1
+    },
+    {
+      "name": "AGURKERISKNUR",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 17.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_18.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216937",
+          "price": 17.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216938",
+      "last_seen": "2026-12-26T19:52:39.883718",
+      "quantity": 1
+    },
+    {
+      "name": "OOBETERISXNER",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 17.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_18.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216929",
+          "price": 199.17
+        },
+        {
+          "date": "2026-12-26T18:22:10.216932",
+          "price": 17.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216929",
+      "last_seen": "2026-12-26T19:52:39.883712",
+      "quantity": 1
+    },
+    {
+      "name": "BLUE",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_19.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216954",
+          "price": 23.9
+        },
+        {
+          "date": "2026-12-26T18:22:10.216958",
+          "price": 19.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216955",
+      "last_seen": "2026-12-26T19:52:39.883749",
+      "quantity": 1
+    },
+    {
+      "name": "OSTE",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 20.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_22.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216976",
+          "price": 20.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216976",
+      "last_seen": "2026-12-26T19:52:39.883771",
+      "quantity": 1
+    },
+    {
+      "name": "ROMME",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 20.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_21.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216967",
+          "price": 20.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216968",
+      "last_seen": "2026-12-26T19:52:39.883760",
+      "quantity": 1
+    },
+    {
+      "name": "SYLTE",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 20.6,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_17.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216915",
+          "price": 20.6
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216916",
+      "last_seen": "2026-12-26T19:52:39.883688",
+      "quantity": 1
+    },
+    {
+      "name": "Prxg",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_19.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216950",
+          "price": 24.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216951",
+      "last_seen": "2026-12-26T19:52:39.883736",
+      "quantity": 1
+    },
+    {
+      "name": "pant",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.5,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_26.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.217014",
+          "price": 25.0
+        },
+        {
+          "date": "2026-12-26T18:22:10.217018",
+          "price": 29.5
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.217015",
+      "last_seen": "2026-12-26T19:52:39.883829",
+      "quantity": 1
+    },
+    {
+      "name": "RULL",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_17.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216907",
+          "price": 12.9
+        },
+        {
+          "date": "2026-12-26T18:22:10.216910",
+          "price": 29.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216907",
+      "last_seen": "2026-12-26T19:52:39.883682",
+      "quantity": 1
+    },
+    {
+      "name": "ULEBACON",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_14.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216902",
+          "price": 29.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216903",
+      "last_seen": "2026-12-26T19:52:39.883670",
+      "quantity": 1
+    },
+    {
+      "name": "HELSIDE",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 34.39,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_18.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216920",
+          "price": 34.39
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216920",
+      "last_seen": "2026-12-26T19:52:39.883694",
+      "quantity": 1
+    },
+    {
+      "name": "PARTY",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 36.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_22.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216980",
+          "price": 36.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216980",
+      "last_seen": "2026-12-26T19:52:39.883777",
+      "quantity": 1
+    },
+    {
+      "name": "LETTMELK",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 38.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_25.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.217002",
+          "price": 38.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.217002",
+      "last_seen": "2026-12-26T19:52:39.883805",
+      "quantity": 1
+    },
+    {
+      "name": "Edame",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_13.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216889",
+          "price": 35.39
+        },
+        {
+          "date": "2026-12-26T18:22:10.216893",
+          "price": 39.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216890",
+      "last_seen": "2026-12-26T19:52:39.883656",
+      "quantity": 1
+    },
+    {
+      "name": "Sursild",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_18.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216924",
+          "price": 39.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216925",
+      "last_seen": "2026-12-26T19:52:39.883700",
+      "quantity": 1
+    },
+    {
+      "name": "LETTMEEK",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 42.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_25.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.217006",
+          "price": 42.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.217006",
+      "last_seen": "2026-12-26T19:52:39.883811",
+      "quantity": 1
+    },
+    {
+      "name": "ORIGINAL",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 45.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_22.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216984",
+          "price": 45.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216985",
+      "last_seen": "2026-12-26T19:52:39.883783",
+      "quantity": 1
+    },
+    {
+      "name": "Spar fra",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_13.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216880",
+          "price": 33.49
+        },
+        {
+          "date": "2026-12-26T18:22:10.216884",
+          "price": 49.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216881",
+      "last_seen": "2026-12-26T19:52:39.883644",
+      "quantity": 1
+    },
+    {
+      "name": "Stjerneskudd",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_23.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216997",
+          "price": 49.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216998",
+      "last_seen": "2026-12-26T19:52:39.883799",
+      "quantity": 1
+    },
+    {
+      "name": "MIX",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 50.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_22.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216988",
+          "price": 50.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216989",
+      "last_seen": "2026-12-26T19:52:39.883788",
+      "quantity": 1
+    },
+    {
+      "name": "Xtrae",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 57.03,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_11.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216866",
+          "price": 57.03
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216867",
+      "last_seen": "2026-12-26T19:52:39.883608",
+      "quantity": 1
+    },
+    {
+      "name": "aopn",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_22.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216971",
+          "price": 59.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216972",
+      "last_seen": "2026-12-26T19:52:39.883766",
+      "quantity": 1
+    },
+    {
+      "name": "OPPOAL",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 70.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_25.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.217010",
+          "price": 70.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.217011",
+      "last_seen": "2026-12-26T19:52:39.883817",
+      "quantity": 1
+    },
+    {
+      "name": "Uvalgetkanarieref butkkl bet",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 79.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_14.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216898",
+          "price": 79.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216899",
+      "last_seen": "2026-12-26T19:52:39.883663",
+      "quantity": 1
+    },
+    {
+      "name": "RwRlat",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 84.9,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_23.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216993",
+          "price": 84.9
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216993",
+      "last_seen": "2026-12-26T19:52:39.883794",
+      "quantity": 1
+    },
+    {
+      "name": "PINNEKJOTT",
+      "category": "kampanje",
+      "stores": [
+        "Coop Extra"
+      ],
+      "price": 269.0,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "coop-extra-no",
+      "url": "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_10.jpg",
+      "history": [
+        {
+          "date": "2026-12-26T18:22:10.216849",
+          "price": 99.0
+        },
+        {
+          "date": "2026-12-26T18:22:10.216854",
+          "price": 269.0
+        }
+      ],
+      "first_seen": "2026-12-26T18:22:10.216850",
+      "last_seen": "2026-12-26T19:52:39.883594",
+      "quantity": 1
+    },
+    {
+      "name": "Kjøttdeigsaus Toro",
+      "category": "kjøttdeig",
+      "stores": [
+        "KIWI"
+      ],
+      "price": 12.7,
+      "currency": "NOK",
+      "unit": "per item",
+      "market": "kiwi-no",
+      "history": [
+        {
+          "date": "2026-12-26T16:07:53.669186",
+          "price": 12.7
+        }
+      ],
+      "first_seen": "2026-12-26T16:07:53.669186",
+      "last_seen": "2026-12-26T19:52:39.886584",
+      "quantity": 1
     }
   ],
   "sweden": [
