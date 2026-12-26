@@ -94265,6 +94265,405 @@
           "price": 20.77
         }
       ]
+    },
+    {
+      "name": "Rondelé med Vitlök & Örter Président 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 24.16
+        }
+      ]
+    },
+    {
+      "name": "Kräfost Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Rondelé med valnötter Président 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 24.16
+        }
+      ]
+    },
+    {
+      "name": "Mascarpone Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Räk & Kräftost Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 35.52
+        }
+      ]
+    },
+    {
+      "name": "Färskost Naturell Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Lättost Räkor Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Färskost Pepparrot Cantadou 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Cream cheese Naturell Arla 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 29.81
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Flamin' Chorizo Cheddar Kavli 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 62.0
+        }
+      ]
+    },
+    {
+      "name": "Färskost Vitlök & Örter Cantadou 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Färskost Naturell Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Chèvre Kavli 230g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 35.52
+        }
+      ]
+    },
+    {
+      "name": "Färskost Vitlök & örter Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Brie Kavli 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Ricotta Zeta 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Sriracha Strong Kavli 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 62.0
+        }
+      ]
+    },
+    {
+      "name": "Cream Cheese Vitlök & örter Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mildost Kavli 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Färskost Röd Paprika Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mildost Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:42:07.788834+00:00",
+      "last_seen": "2026-12-26T23:42:07.788834+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:42:07.788834+00:00",
+          "price": 37.95
+        }
+      ]
     }
   ]
 }
