@@ -88850,6 +88850,291 @@
           "price": 46.0
         }
       ]
+    },
+    {
+      "name": "Prinsesstårta FRÖDINGE 480g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 57.68
+        }
+      ]
+    },
+    {
+      "name": "Schwarzwaldtårta FRÖDINGE 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 57.68
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Salted Caramel ALMONDY 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Moussetårta Lemon ALMONDY 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Daim ALMONDY 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Russinkakor Stora Coop Boländerna 200g Butikspackad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Kladdkaka Kärleksmums FRÖDINGE 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Drömrulltårta Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Toblerone ALMONDY 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Wienerbröd med vaniljkräm Bonjour 80g Butikspackad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 23.0
+        }
+      ]
+    },
+    {
+      "name": "Äppelpaj FRÖDINGE 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Smulpaj Äpple & kanel Coop 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Chokladtårta Fransk DELICATO 850g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 130.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 130.61
+        }
+      ]
+    },
+    {
+      "name": "Smulpaj Jordgubb & rabarber Coop 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Kanellängd Stora Coop Boländerna 325g Butikspackad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:21:49.447465+00:00",
+      "last_seen": "2026-12-26T23:21:49.447465+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:21:49.447465+00:00",
+          "price": 40.0
+        }
+      ]
     }
   ]
 }
