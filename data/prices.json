@@ -85449,6 +85449,158 @@
           "price": 34.21
         }
       ]
+    },
+    {
+      "name": "Pinklax Ullmo 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Laxportioner skinnfri vardagslax Compass 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 73.77
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé Coop 250g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 72.83
+        }
+      ]
+    },
+    {
+      "name": "Regnbågslax Varmrökt ASC Korshags ca 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 154.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 154.95
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé 4-pack Korshags 4x125g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 129.0
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé Eko Änglamark 250g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 80.87
+        }
+      ]
+    },
+    {
+      "name": "Laxburgare 6-pack Compass 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Fisktärningar Sej & lax Compass 300g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:03:31.085111+00:00",
+      "last_seen": "2026-12-26T23:03:31.085111+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:03:31.085111+00:00",
+          "price": 53.9
+        }
+      ]
     }
   ]
 }
