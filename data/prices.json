@@ -76690,6 +76690,310 @@
           "price": 13.72
         }
       ]
+    },
+    {
+      "name": "Avokado Ätmogen 3-pack COOP Chile 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Avokado Mogen Coop Klass 1 Chile 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Avokado Eko 2-pack Klass 1 Kenya 340g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Avokado i nät Hass Klass 1 Peru 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Gurka Styck Klass 1 Sverige 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Gurka Klass 1 Spanien 280g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Gurka Eko Klass 1 Spanien 280g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Snackpaprika Röd Klass 1 Nederländerna 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Mix COOP Klass 1 Nederländerna 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Röd Klass 1 Spanien 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 21.78
+        }
+      ]
+    },
+    {
+      "name": "Paprika Gul Klass 1 Spanien 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 23.98
+        }
+      ]
+    },
+    {
+      "name": "Paprikamix Eko Klass 1 Nederländerna 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 46.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Minimix Klass 1 Nederländerna 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Grön Klass 1 Spanien 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 12.62
+        }
+      ]
+    },
+    {
+      "name": "Paprika Padron Klass 1 Spanien 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Snack Röd COOP Klass 1 Marocko 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:22:08.174746+00:00",
+      "last_seen": "2026-12-26T22:22:08.174746+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:22:08.174746+00:00",
+          "price": 21.9
+        }
+      ]
     }
   ]
 }
