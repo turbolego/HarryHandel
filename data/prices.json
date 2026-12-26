@@ -103062,6 +103062,329 @@
           "price": 7.52
         }
       ]
+    },
+    {
+      "name": "Gräddkarameller Creamy Sockerfria WERTHER'S ORIGINAL 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Center Cloetta 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Linsbågar Cheddar Estrella 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Chewit Blue Raspberry Malaco 115g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Original Estrella 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Zoo Malaco 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Tortillachips Blå El Taco Truck 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Coco Dubbel Marabou 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Godis Licorice Love TWEEK 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Tortillachips El Taco Truck 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Godis Päron & melon Wellibites 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Chips Julhjärtan Salt Estrella 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Daim Dubbel Daim 56g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Salt & vinäger Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Snöre Kola Malaco 94g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Godis Smoothie Chews TWEEK 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Toblerone Toblerone 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:59:24.523569+00:00",
+      "last_seen": "2026-12-26T23:59:24.523569+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:59:24.523569+00:00",
+          "price": 27.0
+        }
+      ]
     }
   ]
 }
