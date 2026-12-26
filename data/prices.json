@@ -87767,6 +87767,310 @@
           "price": 29.95
         }
       ]
+    },
+    {
+      "name": "Pistagenötter Rostade & saltade Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Pistagenötter Rostade & saltade Xtra 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Salta OLW 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Salt Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Klassisk OLW 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Havssalt Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Torrostade OLW 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Cashew & jordnötter Honung & salt Estrella 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Mandel Xtra 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 58.95
+        }
+      ]
+    },
+    {
+      "name": "Chilinötter Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Med Bär OLW 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Mandlar Rostade & saltade Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Virginia Traditional OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Saltade Xtra 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Eko Kung Markatta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 66.2
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Favorit Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:01.238703+00:00",
+      "last_seen": "2026-12-26T23:18:01.238703+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:01.238703+00:00",
+          "price": 41.6
+        }
+      ]
     }
   ]
 }
