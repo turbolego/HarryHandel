@@ -1610,7 +1610,7 @@ class RemaCatalogScraper(PriceScraper):
 class CoopExtraCatalogScraper(PriceScraper):
     """Scrape Coop Extra kundeavis (image flipbook) via OCR.
 
-    The kundeavis (https://kundeavis.coop.no/aviser/app/?id=2165) is a Swiper.js
+    The kundeavis (https://kundeavis.coop.no/aviser/app/?id=2080) is a Swiper.js
     carousel of low-res JPEG page images with no structured HTML.  We download each
     page image and run OCR to recover product names + prices.
 
@@ -1625,7 +1625,7 @@ class CoopExtraCatalogScraper(PriceScraper):
     STORE_NAME = "Coop Extra"
     MARKET = "coop-extra-norway"
     # Image tiers under aviser/extra/<region>/<tier>/ost-<week>_NN.jpg
-    IMAGE_BASE = "https://kundeavis.coop.no/aviser/extra/ost/350/ost-50_{}.jpg"
+    IMAGE_BASE = "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_{}.jpg"
 
     # OCR / parsing tuning
     _SCALE = 3.2            # upscale low-res page images to aid OCR
@@ -1643,7 +1643,7 @@ class CoopExtraCatalogScraper(PriceScraper):
         """.split()
     )
 
-    def scrape(self, catalog_id: str = "2165", max_pages: int = 35) -> List[Dict[str, Any]]:
+    def scrape(self, catalog_id: str = "2080", max_pages: int = 31) -> List[Dict[str, Any]]:
         url = f"{self.BASE_URL}?id={catalog_id}&grid=1&p=1"
         soup = self.fetch_page(url)
 
@@ -1942,7 +1942,7 @@ def main():
     # Coop Extra kundeavis (image-based catalog - OCR required)
     print("Scraping Coop Extra kundeavis (OCR)...")
     coop_extra_scraper = CoopExtraCatalogScraper(headless=True)
-    coop_extra_products = coop_extra_scraper.scrape(catalog_id="2165")
+    coop_extra_products = coop_extra_scraper.scrape(catalog_id="2080")
     all_products["norway"].extend(coop_extra_products)
     print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
 
