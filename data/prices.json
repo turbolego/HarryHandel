@@ -64606,6 +64606,576 @@
           "price": 39.98
         }
       ]
+    },
+    {
+      "name": "Kycklingpastej Original",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Japansk Soja Låg Salthalt",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 27.39,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 27.39
+        }
+      ]
+    },
+    {
+      "name": "Paprika Mix Klass 1",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Havrekakor Utan Vanligt Socker",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Svarta Bönor Ekologiska",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 15.61,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 15.61
+        }
+      ]
+    },
+    {
+      "name": "0-2 Years Extra Soft Barntandborste",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Vitkål Eko Klass 1",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 19.88,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 19.88
+        }
+      ]
+    },
+    {
+      "name": "Hallonsylt Ekologisk",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Lingonsylt Ekologisk",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 39.7,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 39.7
+        }
+      ]
+    },
+    {
+      "name": "Kristyr Vit",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 24.1,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 24.1
+        }
+      ]
+    },
+    {
+      "name": "Kristyr Rosa",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 24.1,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 24.1
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor Stora Ekologiska",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Longlife 9v Power Batteri",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 41.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 41.95
+        }
+      ]
+    },
+    {
+      "name": "Dinapp X Mam Teats Från 6 Månader",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Big Bar",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Påsklämmor",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Morötter Naturligt Syrade",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Baharatli Dili Kalkon Mortadella Skivad",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 16.55,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 16.55
+        }
+      ]
+    },
+    {
+      "name": "Blåbärssylt Ekologisk",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 44.65,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 44.65
+        }
+      ]
+    },
+    {
+      "name": "Bostongurka Gurkmix",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 33.07,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 33.07
+        }
+      ]
+    },
+    {
+      "name": "Peanut Chocolate Big Bar",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Fläskkotlett med Ben Skivad Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 95.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 95.0
+        }
+      ]
+    },
+    {
+      "name": "Rostbiff Nöt i Bit Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 239.1,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 239.1
+        }
+      ]
+    },
+    {
+      "name": "Citroner Klass 2",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 10.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 10.0
+        }
+      ]
+    },
+    {
+      "name": "Keso Naturell Laktosfri 4%",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Skinkschnitzel Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 149.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 149.0
+        }
+      ]
+    },
+    {
+      "name": "Oxfilé i Skivor Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 599.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 599.0
+        }
+      ]
+    },
+    {
+      "name": "Julsylta",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Fläskkotlett med Ben Skivad Sverige",
+      "category": "hemkop",
+      "stores": [
+        "Hemköp"
+      ],
+      "price": 99.0,
+      "currency": "SEK",
+      "market": "hemkop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:48:38.037193+00:00",
+      "last_seen": "2026-12-26T21:48:38.037193+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:48:38.037193+00:00",
+          "price": 99.0
+        }
+      ]
     }
   ]
 }
