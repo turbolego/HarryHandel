@@ -89401,6 +89401,272 @@
           "price": 17.5
         }
       ]
+    },
+    {
+      "name": "Tranbärsdryck Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 39.0
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Päron Kiviks 1.5 l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck skogsbär 8-pack Coop 1600ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Smultron Kiviks 1.5 l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Svarta vinbär Kiviks 1.5 l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Tropical 8-pack Coop 1600ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Nektarin & äpple Kiviks 1.5 l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Svarta vinbär Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 39.0
+        }
+      ]
+    },
+    {
+      "name": "Hallonsoda Coop 1.5 l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Koncentrat Citron & Lime Kiviks 2 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck apelsinsmak 8-pack Coop 1600ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Koncentrat Päron Kiviks 2 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Koncentrat Hallon & persika Kiviks 2 dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Mystic Dragon 10-pack Capri Sun 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:23:35.260952+00:00",
+      "last_seen": "2026-12-26T23:23:35.260952+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:23:35.260952+00:00",
+          "price": 40.65
+        }
+      ]
     }
   ]
 }
