@@ -25426,6 +25426,234 @@
           "price": 34.9
         }
       ]
+    },
+    {
+      "name": "7264  agurk stk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "3017  tomater pr kg",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "3155  brokkoli stk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "3161  isbergsalat stk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "11529  crispi salat stk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 41.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 41.9
+        }
+      ]
+    },
+    {
+      "name": "544  bananer pr kg",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "530  klementiner pr kg",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "3840  avokado 2pk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "522  sitron pr kg",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 60.0,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 60.0
+        }
+      ]
+    },
+    {
+      "name": "2949  lime pr kg",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 99.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 99.9
+        }
+      ]
+    },
+    {
+      "name": "11380  avokado stk",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "10483  sjokomelk 250ml tine",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T21:38:53.452458+00:00",
+      "last_seen": "2026-12-26T21:38:53.452458+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:53.452458+00:00",
+          "price": 13.9
+        }
+      ]
     }
   ],
   "sweden": [
