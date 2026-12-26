@@ -79350,6 +79350,234 @@
           "price": 26.45
         }
       ]
+    },
+    {
+      "name": "Löksill Abba 240/120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Sill 5-minuterssill Hela Filéer Abba 430/210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 44.56
+        }
+      ]
+    },
+    {
+      "name": "Löksill Abba 500/250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Matjesfiléer Hela Abba 215/125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 43.01
+        }
+      ]
+    },
+    {
+      "name": "Steksill Coop 420/210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Sill Inläggning Urvattnad Abba 430/190g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 39.41
+        }
+      ]
+    },
+    {
+      "name": "Matjessill i bitar Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Ansjovisfiléer Coop 100/65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Senapssill Abba 230/110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Sill Inlagd Abba 240/120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Sill Ramslök & Citron Abba 220/110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Skärgårdssill Abba 220/110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:34:15.018274+00:00",
+      "last_seen": "2026-12-26T22:34:15.018274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:34:15.018274+00:00",
+          "price": 26.95
+        }
+      ]
     }
   ]
 }
