@@ -95101,6 +95101,424 @@
           "price": 31.5
         }
       ]
+    },
+    {
+      "name": "Smältost 8-pack Den skrattande kon 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Färskost Tomat & örter Arla 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Extra mature Castello 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 57.17
+        }
+      ]
+    },
+    {
+      "name": "Messmör TINE 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Hamburgerost Cheddar Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Whiskykubbe Wernerssons 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 77.5
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Mild Kvibille 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 128.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 128.25
+        }
+      ]
+    },
+    {
+      "name": "Hamburgerost Cheddar Président 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Väddö Burgarcheddar Original Väddö Gårdsmejeri 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Väddö Burgarcheddar Tryffel Väddö Gårdsmejeri 86gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Väddö Burgarcheddar Chili Jalapeño Väddö Gårdsmejeri 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Black 32% Wernerssons 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 59.23
+        }
+      ]
+    },
+    {
+      "name": "Mesost Norsk GUDBRANDSDALEN 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Hushåll Mild smak Violife 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Block Mature Cheddar Vegan Violife 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Block Original Flavour Vegan Violife 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Smältost Chili cheddar Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Smältost Cheddar Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Cheddarpuck Dark Ale Falbygdens 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 78.51
+        }
+      ]
+    },
+    {
+      "name": "Cheddarpuck Mature Falbygdens 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 78.51
+        }
+      ]
+    },
+    {
+      "name": "Cheddar 32% 6 Mån Kvibille 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 84.0
+        }
+      ]
+    },
+    {
+      "name": "Cheddarhjärta Falbygdens 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:51.849035+00:00",
+      "last_seen": "2026-12-26T23:43:51.849035+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:51.849035+00:00",
+          "price": 44.95
+        }
+      ]
     }
   ]
 }
