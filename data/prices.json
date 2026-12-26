@@ -13936,6 +13936,664 @@
           "price": 19.4
         }
       ]
+    },
+    {
+      "name": "Klementin pr stk 110g",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 2.98,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/2954-klementin-pr-stk-110g",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 2.98
+        }
+      ]
+    },
+    {
+      "name": "Mandelpoteter Sous Vide 1kg Grønn&Frisk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/5641-mandelpoteter-sous-vide-1kg-gronn-frisk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Pariseragurker Skivede 580g Stabburet",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10849-pariseragurker-skivede-580g-stabburet",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Cheez Cruncherz Extra Crispy 225g Olw",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/17647-cheez-cruncherz-extra-crispy-225g-olw",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Kinder Adventskalender 351g",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 172.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/2784-kinder-adventskalender-351g",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 172.5
+        }
+      ]
+    },
+    {
+      "name": "Teddy Adventskalender Sjokolade 170g Lindt",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 172.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/2594-teddy-adventskalender-sjokolade-170g-lindt",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 172.5
+        }
+      ]
+    },
+    {
+      "name": "Kinder Kalenderhus Ferrero 234g",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 99.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/18515-kinder-kalenderhus-ferrero-234g",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 99.5
+        }
+      ]
+    },
+    {
+      "name": "Dumle Adventskalender 225g Fazer",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 99.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/5174-dumle-adventskalender-225g-fazer",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 99.5
+        }
+      ]
+    },
+    {
+      "name": "Adventskalender 335g Smarties",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 99.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/18218-adventskalender-335g-smarties",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 99.5
+        }
+      ]
+    },
+    {
+      "name": "Julebrus uten Sukker 1,5l Unil",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/8789-julebrus-uten-sukker-1-5l-unil",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Snack Chips Salt 160g Kims",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/11179-snack-chips-salt-160g-kims",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Nøttemiks Spesial uten salt 160g Den Lille Nøttefabrikken",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 67.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/41021-nottemiks-spesial-uten-salt-160g-den-lille-nottefabrikken",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 67.9
+        }
+      ]
+    },
+    {
+      "name": "Agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 64.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 64.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 64.9
+    },
+    {
+      "name": "Paprika Rød pr kg",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/539-paprika-rod-pr-kg",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 32.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 32.9
+    },
+    {
+      "name": "Brokkoli Stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Gulrot Beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Paprika Rød Søt Spiss 300g",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/2559-paprika-rod-sot-spiss-300g",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Crispi Salat stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Løk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 22.0,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/11493-gul-lok-strompe-2stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 22.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 22.0
+    },
+    {
+      "name": "Bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 19.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 19.9
+    },
+    {
+      "name": "Avokado stk",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 35.0,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 35.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 35.0
+    },
+    {
+      "name": "Pærer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/497-paerer-pr-kg",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 44.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 44.9
+    },
+    {
+      "name": "Lettmelk 1,0% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 36.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10353-lettmelk-1-0-1-75l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 36.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Q",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 33.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/13078-lettmelk-0-5-1-75l-q",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10352-lettmelk-0-5-1-75l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10357-lettmelk-0-5-1l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 1,0% 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 22.2,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10356-lettmelk-1-0-1l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 22.2
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 27.3,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10348-helmelk-1l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 27.3
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10519-helmelk-1-75l-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 22.0,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/13070-lettmelk-0-5-1l-q",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Sjokomelk 250ml Tine",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 12.9,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokolademelk 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Meny"
+      ],
+      "price": 37.5,
+      "currency": "NOK",
+      "market": "meny-norway",
+      "url": "https://www.sesum.no/produkt/13079-sjokolademelk-1l-q",
+      "first_seen": "2026-12-26T20:31:27.382915+00:00",
+      "last_seen": "2026-12-26T20:31:27.382915+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:31:27.382915+00:00",
+          "price": 37.5
+        }
+      ]
     }
   ],
   "sweden": [
