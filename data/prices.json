@@ -81782,6 +81782,253 @@
           "price": 93.7
         }
       ]
+    },
+    {
+      "name": "Stekfläsk Skivor Scan 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Fläskfilé Scan 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 91.85
+        }
+      ]
+    },
+    {
+      "name": "Rimmad Sida I Skivor Andersson & Tillman 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 75.34
+        }
+      ]
+    },
+    {
+      "name": "Fläskfilé putsad Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 139.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 139.5
+        }
+      ]
+    },
+    {
+      "name": "Kotlett Tunnskivad Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Fläskkarre Scan 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 116.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 116.4
+        }
+      ]
+    },
+    {
+      "name": "Kotlett Rapsgris Scan 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Fläskytterfilé Scan 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 116.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 116.6
+        }
+      ]
+    },
+    {
+      "name": "Karré Rapsgris Scan 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Fläskfilé Danish Crown 650g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 83.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 83.85
+        }
+      ]
+    },
+    {
+      "name": "Kotlett skivad Scan 4 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 77.95
+        }
+      ]
+    },
+    {
+      "name": "Kotlett Benfri Scan 827g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 81.18
+        }
+      ]
+    },
+    {
+      "name": "Karré skivad benfri Scan 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:46:26.418110+00:00",
+      "last_seen": "2026-12-26T22:46:26.418110+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:46:26.418110+00:00",
+          "price": 75.95
+        }
+      ]
     }
   ]
 }
