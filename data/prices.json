@@ -102036,6 +102036,329 @@
           "price": 12.5
         }
       ]
+    },
+    {
+      "name": "Turkisk peppar Super Sour Fazer 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Smörpopcorn OLW 3x80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Chips Wasabi Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Marshmallows Party mix Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Micropopcorn Salt OLW 3x80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Hallon Fazer 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Popcornmajs Eko Kung Markatta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.06,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 51.06
+        }
+      ]
+    },
+    {
+      "name": "Chips Vitlök & gräddfil OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Never Stop Mjölkchoklad Marabou 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Chili Cheese Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Plopp Cloetta 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Fruktkola Xtra 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Chips Sourcream & triple onion Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "M Peanut Marabou 135g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Tryffel Gårdschips 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Godisblandning Xtra 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Chips Gräddfil Sv. LantChips 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:36.257728+00:00",
+      "last_seen": "2026-12-26T23:57:36.257728+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:36.257728+00:00",
+          "price": 24.39
+        }
+      ]
     }
   ]
 }
