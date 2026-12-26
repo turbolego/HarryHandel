@@ -70249,6 +70249,462 @@
           "price": 17.5
         }
       ]
+    },
+    {
+      "name": "Juice Apelsin Bravo 2l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 42.5
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple Bravo 2l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Juice Röd apelsin Bravo 2l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Multivitamin Glockengold 2l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Juice Tropisk Bravo 2l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Juice Filippinerna Bravo 1.75l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Apelsinjuice Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Juice blodapelsin Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 34.74
+        }
+      ]
+    },
+    {
+      "name": "Juice Röd Druva Fontana 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Nektar Apelsin Bravo 1.75l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple & fläder Bravo 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin Tropicana 900ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Juice röd grapefrukt & apelsin Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin Coop 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Passion Fontana 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Juice äpple Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Apelsin Nektar God Morgon 1.75l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Multivitamindryck Tropisk Kiviks 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple God Morgon 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Apelsinjuice Eko Änglamark 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Nektar apelsin Xtra 1500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin God Morgon 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Juice Tropisk Coop 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Råsaft Morot Äpple Apelsin Ingefära & Gurkmeja Råsaft 700ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:05:15.058025+00:00",
+      "last_seen": "2026-12-26T22:05:15.058025+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:05:15.058025+00:00",
+          "price": 47.27
+        }
+      ]
     }
   ]
 }
