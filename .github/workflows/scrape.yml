@@ -43,9 +43,10 @@ jobs:
           KASSALAPP_TOKEN: ${{ secrets.KASSALAPP_TOKEN }}
         run: |
           cd src
-          python -m scrapers.main
-          # cwd is src/ here, so copy the scraper output to the repo root
-          cp data/prices.json ../data/prices.json
+          # Write to the repo-root data file so the merge loads the existing
+          # catalog.  With the default path this writes src/data/prices.json
+          # (gitignored), and a scraper returning 0 would wipe that store.
+          python -m scrapers.main --output ../data/prices.json
 
       - name: Generate fallback data if no products found
         if: failure() || steps.scraper.outcome == 'skipped'
@@ -58,7 +59,10 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --quiet && git diff --staged --quiet || git commit -m "Update food prices $(date +'%Y-%m-%d')"
-          # Another push may land while the scrape runs; rebase onto it so the
-          # data commit is never rejected (which silently loses the scrape).
-          git pull --rebase --autostash origin main
+          # Another push may land while the scrape runs; rebase onto main so
+          # the data commit is never rejected (which silently loses the scrape).
+          # Only main needs that rebase; feature-branch runs push to their branch.
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            git pull --rebase --autostash origin main
+          fi
           git push
