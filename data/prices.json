@@ -96355,6 +96355,367 @@
           "price": 68.0
         }
       ]
+    },
+    {
+      "name": "Halloumi Cypriot Block Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 50.0
+        }
+      ]
+    },
+    {
+      "name": "Buffelmozzarella Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 41.0
+        }
+      ]
+    },
+    {
+      "name": "Parmigiano Reggiano 22 Mån Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 54.99
+        }
+      ]
+    },
+    {
+      "name": "Pecorino Romano 6 Mån Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Xtra 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 73.95
+        }
+      ]
+    },
+    {
+      "name": "Halloumi Zeta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Mozzarella Xtra 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Mozzarella Riven Maestrella 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Mozzarella Eko Änglamark 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 37.0
+        }
+      ]
+    },
+    {
+      "name": "Hårdost Kata Castello 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 57.17
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Salladsost Fontana 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Burrata Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Grillost Svensk Eko Änglamark 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 66.0
+        }
+      ]
+    },
+    {
+      "name": "Mini Mozzarella Coop 235g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Salladsost Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Parveggio block Greenvie 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Halloumi Eko Fontana 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.12,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 42.12
+        }
+      ]
+    },
+    {
+      "name": "Halloumi Fontana 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Halloumi Fontana 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:46:11.194763+00:00",
+      "last_seen": "2026-12-26T23:46:11.194763+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:46:11.194763+00:00",
+          "price": 42.54
+        }
+      ]
     }
   ]
 }
