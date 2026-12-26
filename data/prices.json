@@ -90655,6 +90655,234 @@
           "price": 250.68
         }
       ]
+    },
+    {
+      "name": "Lyxlasagne Dafgårds 1000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 88.96
+        }
+      ]
+    },
+    {
+      "name": "Spagetti Bolognese Dafgårds 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Wallenbergare Dafgårds 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Dansk Sjömansbiff Dafgårds 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Lyxlasagne Dafgårds 390g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Karins Lasagne Dafgårds 390g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Kalops Dafgårds 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Pannbiff Dafgårds 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Delikatessköttbullar med mos Dafgårds 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Kålpudding Dafgårds 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Fläskschnitzel Dafgårds 420g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Angusbiff Dafgårds 380g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:28:37.074219+00:00",
+      "last_seen": "2026-12-26T23:28:37.074219+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:28:37.074219+00:00",
+          "price": 40.65
+        }
+      ]
     }
   ]
 }
