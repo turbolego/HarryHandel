@@ -86836,6 +86836,158 @@
           "price": 33.08
         }
       ]
+    },
+    {
+      "name": "Hamburger Gurka Felix 460g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Bostongurka Original Felix 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Gurka hackad COOP 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Gurka Inlagd Cornichon Original Minella 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Saltgurka Hel Felix 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "Gurka Salt 500 Klass 1 Sverige 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Ättiksgurka Hel Felix 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "Saltgurka Skivad Felix 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:11:41.987619+00:00",
+      "last_seen": "2026-12-26T23:11:41.987619+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:11:41.987619+00:00",
+          "price": 28.0
+        }
+      ]
     }
   ]
 }
