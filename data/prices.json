@@ -91187,6 +91187,139 @@
           "price": 30.95
         }
       ]
+    },
+    {
+      "name": "Svarta Bönor GoGreen 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Gröna Bönor Hela Xtra 1kg Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Ärtor Coop 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Kikärtor Eko GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Bruna Bönor GoGreen 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Röda linser Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Belugalinser Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:31:03.095392+00:00",
+      "last_seen": "2026-12-26T23:31:03.095392+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:31:03.095392+00:00",
+          "price": 42.54
+        }
+      ]
     }
   ]
 }
