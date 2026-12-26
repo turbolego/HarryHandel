@@ -10547,6 +10547,1849 @@
       "first_seen": "2026-12-26T19:52:39.885108",
       "last_seen": "2026-12-26T19:52:39.885109",
       "quantity": 1
+    },
+    {
+      "name": "Figurpepperkaker 375 g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10136-figurpepperkaker-375-g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Havreflarn 300g Berthas",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10081-havreflarn-300g-berthas",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Krumkaker 260g Berthas",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10142-krumkaker-260g-berthas",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokopepperkaker med Sjokoladetrekk 325g Berthas",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 42.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10117-sjokopepperkaker-med-sjokoladetrekk-325g-berthas",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 42.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokoflarn 360g Berthas",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26357-sjokoflarn-360g-berthas",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Rustik Kornbrød 600g Mesterbakeren",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24496-rustik-kornbrod-600g-mesterbakeren",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Mesterbakeren Fullkornsbrød 680g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24593-mesterbakeren-fullkornsbrod-680g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Steinovnsbakt Kneippbrød 600 g Mesterbakeren",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24629-steinovnsbakt-kneippbrod-600-g-mesterbakeren",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Walters Mandler 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18324-freia-walters-mandler-200g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Roser 10pk Ansvar 10 stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 99.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25531-roser-10pk-ansvar",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 99.9
+        }
+      ]
+    },
+    {
+      "name": "Julestjerne Rød Flergrenet 12cm Bama 1 stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13136-julestjerne-rod-flergrenet-12cm-bama",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Sesongens Bukett 1 stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 149.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/35517-sesongens-bukett",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 149.0
+        }
+      ]
+    },
+    {
+      "name": "Royal Is Vanilje Diplom-Is 900ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10014-royal-is-vanilje-diplom-is-900ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Royal Is Crème Brûlée Diplom-Is 900ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10015-royal-is-creme-brulee-diplom-is-900ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Royal Is Skogsbær&Sjokolade Diplom-Is 900ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10016-royal-is-skogsbaer-sjokolade-diplom-is-900ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Royal Is Salt Karamell Diplom-Is 900ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10026-royal-is-salt-karamell-diplom-is-900ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Royal Tropisk Kokos, Pasjonsfrukt & Mango 900ml Diplom-Is",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/41793-royal-tropisk-kokos-pasjonsfrukt-mango-900ml-diplom-is",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Appelsinjuice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21036-appelsinjuice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Appelsin Juice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26771-presset-appelsin-juice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Eplejuice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26772-presset-eplejuice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Ananasjuice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26773-presset-ananasjuice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Tropisk Juice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26774-presset-tropisk-juice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Eple & Jordbær Juice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26775-presset-eple-jordbaer-juice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Presset Grapefruktjuice 1l Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26776-presset-grapefruktjuice-1l-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Friele Frokostkaffe Hele Bønner 500g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 77.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/9838-friele-frokostkaffe-hele-bonner-500g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 77.9
+        }
+      ]
+    },
+    {
+      "name": "Friele Frokostkaffe Filtermalt 500g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 77.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/9840-friele-frokostkaffe-filtermalt-500g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 77.9
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola Zero 4x1,5l flaske 6000 ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 68.72,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/14704-coca-cola-zero-4x1-5l-flaske",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 68.72
+        }
+      ]
+    },
+    {
+      "name": "Friele Frokost Filtermalt 250g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/9836-friele-frokost-filtermalt-250g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Rå Appelsinjuice Kaldpresset med Fruktkjøtt 1l",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/8020-ra-appelsinjuice-kaldpresset-med-fruktkjott-1l",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Tomtegløgg Original 500ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10861-tomteglogg-original-500ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Selection Kalv&Kalkun 85g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 10.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1885-sheba-selection-kalv-kalkun-85g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 10.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Selection Lam&Kylling i saus 85g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 10.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1884-sheba-selection-lam-kylling-i-saus-85g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 10.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Sauce Lover Våt Kattematbrett med Tunfisk i Saus 85g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 10.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2800-sheba-sauce-lover-vat-kattematbrett-med-tunfisk-i-saus-85g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 10.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Soup Tunfisk 160g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/19967-sheba-soup-tunfisk-160g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Pedigree Ranchos Sausages 60g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/32624-pedigree-ranchos-sausages-60g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Pedigree Dentastix Small 7stk 110g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27150-pedigree-dentastix-small-7stk-110g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Pedigree Tasty Minis Cheesy Bites 140g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/5028-pedigree-tasty-minis-cheesy-bites-140g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Dreamies Kylling Kattesnacks 60g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2793-dreamies-kylling-kattesnacks-60g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Dreamies Creamy Chicken 40g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2806-dreamies-creamy-chicken-40g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Dreamies Catnip 60g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/5030-dreamies-catnip-60g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Fresh&Fine Fjærkre 6x50g 300 g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3217-sheba-fresh-fine-fjaerkre-6x50g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Sheba Fresh&Fine Tunfisk&Laks&Hvit Fisk i saus 300g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3222-sheba-fresh-fine-tunfisk-laks-hvit-fisk-i-saus-300g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Lutefisk Helside 0,8-1,3KG Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 119.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27959-lutefisk-helside-0-8-1-3kg-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 119.0
+        }
+      ]
+    },
+    {
+      "name": "Laksefilet Naturell 650g Gode Hav",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 149.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/39630-laksefilet-naturell-650g-gode-hav",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 149.9
+        }
+      ]
+    },
+    {
+      "name": "Røkt Laks Halvside 500g Gode ha",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 169.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/39467-rokt-laks-halvside-500g-gode-ha",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 169.9
+        }
+      ]
+    },
+    {
+      "name": "Peppermakrell 100g Gode Hav",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/41954-peppermakrell-100g-gode-hav",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Bringebær 125 Gr. 125 g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25310-bringebaer-125-gr",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Bringebær 125-150g beger",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/2036-bringebaer-125-150g-beger",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Hot Wings Kylling 700g Solvinge",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24975-hot-wings-kylling-700g-solvinge",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Kylling Lårfilet Naturell 600g Solvinge",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 109.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21660-kylling-larfilet-naturell-600g-solvinge",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 109.9
+        }
+      ]
+    },
+    {
+      "name": "Fryst Krydret Kalkun Sousvide 450g Stange",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 299.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/39465-fryst-krydret-kalkun-sousvide-450g-stange",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 299.0
+        }
+      ]
+    },
+    {
+      "name": "Kalkun Hel Fryst Prior",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 79.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1346-kalkun-hel-fryst-prior",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 79.0
+        }
+      ]
+    },
+    {
+      "name": "Kyllingfilet 750g Solvinge tilbud – 109,90 kr",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 109.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25312-kyllingfilet-750g-solvinge",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 109.9
+        }
+      ]
+    },
+    {
+      "name": "Kalkunbryst Marinert ca 1,6kg Prior",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 219.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1348-kalkunbryst-marinert-ca-1-6kg-prior",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 219.9
+        }
+      ]
+    },
+    {
+      "name": "Kalkun Hel Fryst Stange",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 89.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24951-kalkun-hel-fryst-stange",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 89.0
+        }
+      ]
+    },
+    {
+      "name": "Meierismør 500g Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10399-meierismor-500g-tine",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Kremfløte 37% 300ml Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 17.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10498-kremflote-37-300ml-tine",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Hjertefiskekaker 700g Gode Hav",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24973-hjertefiskekaker-700g-gode-hav",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Fjordland Risgrøt 970g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/7821-fjordland-risgrot-970g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Grandiosa Pizza 575g Stabburet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10803-grandiosa-pizza-575g-stabburet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Couscous 500g Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 23.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/7453-couscous-500g-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 23.9
+        }
+      ]
+    },
+    {
+      "name": "Kremet Soppsaus 250ml Stange",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24418-kremet-soppsaus-250ml-stange",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Bearnaisesaus 250ml Stange",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24419-bearnaisesaus-250ml-stange",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Rund Peppersaus 250ml Stange",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24423-rund-peppersaus-250ml-stange",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Ertestuing 600g Jul Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27598-ertestuing-600g-jul-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Rødbeter Skivede 580g Stabburet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10851-rodbeter-skivede-580g-stabburet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Pariseragurker Skivede 580g Stabburet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10849-pariseragurker-skivede-580g-stabburet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Surkål 450g Stabburet tilbud – 7,90 kr hos Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 7.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11950-surkal-450g-stabburet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 7.9
+        }
+      ]
+    },
+    {
+      "name": "Rødkål 450g Stabburet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 14.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11947-rodkal-450g-stabburet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Tzatziki 250g Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26460-tzatziki-250g-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Kålrotstappe 500g Ferdig Preppa tilbud – 27,90 kr",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 27.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26207-kalrotstappe-500g-ferdig-preppa",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "Rødkål pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/593-rodkal-pr-kg",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Toro Bearnaise Saus 28g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 12.5,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10154-toro-bearnaise-saus-28g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Kålrotstappe Jul 1kg Rema",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25929-kalrotstappe-jul-1kg-rema",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Synnøve Lettost 1,25kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 109.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26148-synnove-lettost-1-25kg",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 109.9
+        }
+      ]
+    },
+    {
+      "name": "Gulost Original Ca1,25kg Synnøve",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 109.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1637-gulost-original-ca1-25kg-synnove",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 109.9
+        }
+      ]
+    },
+    {
+      "name": "Krydret Brunost 500g Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 41.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10464-krydret-brunost-500g-tine",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 41.9
+        }
+      ]
+    },
+    {
+      "name": "Edamer Vellagret 850g Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 140.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10413-edamer-vellagret-850g-tine",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 140.0
+        }
+      ]
+    },
+    {
+      "name": "Edamer Ost 850g Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 130.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10412-edamer-ost-850g-tine",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 130.0
+        }
+      ]
+    },
+    {
+      "name": "Define Hårspray Extreme Hold 200ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 72.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/12822-define-harspray-extreme-hold-200ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 72.9
+        }
+      ]
+    },
+    {
+      "name": "Define Shampoo Moroccan Argan Oil Tørt/Normalt Hår 250ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/16302-define-shampoo-moroccan-argan-oil-tort-normalt-har-250ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Define Balsam Moroccan Argan Oil Tørt/normalt Hår 200ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/16303-define-balsam-moroccan-argan-oil-tort-normalt-har-200ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Define Men Mud Soft 80ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 47.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/12851-define-men-mud-soft-80ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 47.9
+        }
+      ]
+    },
+    {
+      "name": "Define Moulding Clay Men 80ml",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 74.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/12849-define-moulding-clay-men-80ml",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 74.9
+        }
+      ]
+    },
+    {
+      "name": "Firkløver 200g Freia",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11339-firklover-200g-freia",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Spekepølse Jalapenos 220g Spekeloftet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24453-spekepolse-jalapenos-220g-spekeloftet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Spekepølse Rødvin 220g Spekeloftet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 49.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24454-spekepolse-rodvin-220g-spekeloftet",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Ternet Bacon 2x125g Nordfjord 250 g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 42.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/39797-ternet-bacon-2x125g-nordfjord",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 42.9
+        }
+      ]
+    },
+    {
+      "name": "Rødbetsalat 400g Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/41956-rodbetsalat-400g-rema-1000",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Serrano Gran Reserva Duroc 50% 80g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/30295-serrano-gran-reserva-duroc-50-80g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Waldorfsalat 400g Salatmestern",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 36.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/28431-waldorfsalat-400g-salatmestern",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 36.9
+        }
+      ]
+    },
+    {
+      "name": "Strynskinke 150g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 99.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24455-strynskinke-150g-nordfjord",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Stratos Salty Caramel 185g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10276-stratos-salty-caramel-185g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Brokkolini 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/5073-brokkolini-200g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Rosenkål 400g Bama",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/7260-rosenkal-400g-bama",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Hodekål pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/509-hodekal-pr-kg",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Klasetomat Våre Beste 500g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26073-klasetomat-vare-beste-500g",
+      "first_seen": "2026-12-26T20:17:15.014687+00:00",
+      "last_seen": "2026-12-26T20:17:15.014687+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:17:15.014687+00:00",
+          "price": 39.9
+        }
+      ]
     }
   ],
   "sweden": [
