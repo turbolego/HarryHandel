@@ -71997,6 +71997,462 @@
           "price": 13.32
         }
       ]
+    },
+    {
+      "name": "Grillkorv Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Tjock Scan 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 84.18
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Eko Scan 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd Större 8-pack Korvbrödsbagarn 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Ost & bacon Coop 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Fuet Coop 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med Tunt Skinn Scan 960g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 71.88
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Ring Scan 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Wienerkorv 15-pack Lithells 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 68.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med tunt skinn Scan 640g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd Durum 8-pack Korvbrödsbagarn 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med skinn Lithells 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 61.5
+        }
+      ]
+    },
+    {
+      "name": "Falukorv rak Andersson & Tillman 2000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 159.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 159.95
+        }
+      ]
+    },
+    {
+      "name": "Kryddkorv Cheddar & jalapeño Coop 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Ost & bacon Scan 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 44.96
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd Potato 6-pack Korvbrödsbagarn 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Provencale Scan 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Scan 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Korv Stockholmare Original Alspånsrökt Gudruns 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Varmkorv Lithells 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 67.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Lithells 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Roslagsgrill Andersson & Tillman 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 107.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 107.89
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Andersson & Tillman 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Deli Scan 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:09:20.007020+00:00",
+      "last_seen": "2026-12-26T22:09:20.007020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:09:20.007020+00:00",
+          "price": 45.38
+        }
+      ]
     }
   ]
 }
