@@ -85316,6 +85316,139 @@
           "price": 16.56
         }
       ]
+    },
+    {
+      "name": "Ägg 10-pack M/L Frigående utomhus Coop 10 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 38.73
+        }
+      ]
+    },
+    {
+      "name": "Ägg 20-pack M/L Frigående utomhus Stjärnägg 20 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Ägg 12-pack M/L Eko Änglamark 12 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 47.43
+        }
+      ]
+    },
+    {
+      "name": "Ägg 10-pack M/L Frigående inomhus Stjärnägg 10 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Ägg 12-pack Frigående Uggelsta Ägg 12 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Ägg 20-pack M Frigående inomhus Coop 20-p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Ägg 15-pack M Frigående inomhus Coop 15-p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.21,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:02:42.749514+00:00",
+      "last_seen": "2026-12-26T23:02:42.749514+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:02:42.749514+00:00",
+          "price": 34.21
+        }
+      ]
     }
   ]
 }
