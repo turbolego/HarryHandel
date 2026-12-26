@@ -71598,6 +71598,405 @@
           "price": 217.71
         }
       ]
+    },
+    {
+      "name": "Matlagningsgrädde 13% Arla Köket 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 25.19
+        }
+      ]
+    },
+    {
+      "name": "Laxlåda Grön Ko 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 72.13
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13% Arla Köket 7.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 37.24
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröst i basilikasås Gooh 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Köttfärspaj XL Felix 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Lasagne Eko Grön Ko 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 72.13
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matlagningsgrädde 13% Coop 3dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 15.47
+        }
+      ]
+    },
+    {
+      "name": "Biff Stroganoff Carolines Saltsjö-Boo 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 76.58
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13% Coop 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Fiskgryta Bouillabaisse Grön Ko 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 73.55
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilépasta Carolines Saltsjö-Boo 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 76.58
+        }
+      ]
+    },
+    {
+      "name": "Mat Flora Flora by Milda 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Oxfilépasta Carolines Saltsjö-Boo 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 80.99
+        }
+      ]
+    },
+    {
+      "name": "Paj XL Ost & Skinka Felix 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Coop Bistro Kyckling Röd Curry Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 56.74
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13% Coop 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Kyckling & currygryta med ris Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 45.93
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matlagningsgrädde 13% Coop 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Kyckling Gul Curry Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 56.74
+        }
+      ]
+    },
+    {
+      "name": "Korv stroganoff med ris Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 45.93
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 15% Kelda 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.32,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:08:22.209081+00:00",
+      "last_seen": "2026-12-26T22:08:22.209081+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:08:22.209081+00:00",
+          "price": 13.32
+        }
+      ]
     }
   ]
 }
