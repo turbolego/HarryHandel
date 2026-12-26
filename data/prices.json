@@ -71161,6 +71161,443 @@
           "price": 14.9
         }
       ]
+    },
+    {
+      "name": "Matcha Ceremonial Grade A Renée Voltaire 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 250.68
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Äppellund 17-pack Arvid Nordquist 17st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citron 25-pack Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Green Chai 17-pack Eko Yogi Tea 17påsar",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Vanilj 20-pack Coop 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citrus 20-pack Coop 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Supreme matcha green Pukka 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citron 16-pack Eko Fredsted 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Original 20-pack Eko Kung Markatta 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citron 25-pack Eko Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Skogsbär 25-pack Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Ingefära 25-pack Twinings 25st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Mango & Lychee 25-pack Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Earl Grey 25-pack Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Fläderkulle 17-pack Arvid Nordquist 17st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citron & Ingefära 20-pack Friggs 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Chai 20-pack Coop 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Japanese sencha 20-pack Lipton 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Citrus Yerba Green Eko 20-pack Pukka 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Rabarber & Mynta 20-pack Friggs 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Matcha 25-pack Twinings 25pås",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Grönt te Strawberry Marshmallow 24-pack Lovaré 24-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 27.26
+        }
+      ]
+    },
+    {
+      "name": "Matcha Latte Grade Renée Voltaire 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 217.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:07:23.002040+00:00",
+      "last_seen": "2026-12-26T22:07:23.002040+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:07:23.002040+00:00",
+          "price": 217.71
+        }
+      ]
     }
   ]
 }
