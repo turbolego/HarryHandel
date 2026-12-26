@@ -84366,6 +84366,253 @@
           "price": 69.95
         }
       ]
+    },
+    {
+      "name": "Vispgrädde 40% Coop 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 40% Eko Änglamark 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 40% Eko Änglamark 3dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vispgrädde 36% Arla 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 37.7
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36% Coop 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36% Arla Köket 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36% Arla Köket 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 19.54
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vispgrädde 35% VALIO 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36% Coop 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde Färsk 40% Arla Ko 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matlagningsgrädde 13% Arla 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 30.2
+        }
+      ]
+    },
+    {
+      "name": "Låglaktos Visp 24% Flora by Milda 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Visp 31% Flora by Milda 2.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:59:26.917357+00:00",
+      "last_seen": "2026-12-26T22:59:26.917357+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:59:26.917357+00:00",
+          "price": 11.83
+        }
+      ]
     }
   ]
 }
