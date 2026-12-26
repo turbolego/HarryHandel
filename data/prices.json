@@ -93866,6 +93866,405 @@
           "price": 45.95
         }
       ]
+    },
+    {
+      "name": "Philadelphia Västerbottensost Philadelphia 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Kryddost Boxholms Ca 475g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 76.5
+        }
+      ]
+    },
+    {
+      "name": "Riven ost Cheese mix Light Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 38.0
+        }
+      ]
+    },
+    {
+      "name": "Rike Intensiv & Krämig Allerum 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 75.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Spicy chili cheddar Kavli 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 35.52
+        }
+      ]
+    },
+    {
+      "name": "Norvegia Skivad TINE 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Pepparrot Crème Bonjour 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Vintagecheddar Engelmanns Ca 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 64.45
+        }
+      ]
+    },
+    {
+      "name": "Grana Padano Riven 10 Mån Coop 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Vitlök Crème Bonjour 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Ädelost Gräddädel Kavli 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Riven Parmigiano Regggiano Coop 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.06,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 28.06
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Gräslök Crème Bonjour 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Raket Kavli 250",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 35.52
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Kantarell Crème Bonjour 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Pecorino Romano Riven 8 Mån Coop 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Kantarellost Kavli 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 45.86
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Naturell Crème Bonjour 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Räkost Kavli 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Grekisk Vitlök Crème Bonjour 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Creme Bonjour Rostad Paprika Crème Bonjour 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:41:24.731547+00:00",
+      "last_seen": "2026-12-26T23:41:24.731547+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:41:24.731547+00:00",
+          "price": 20.77
+        }
+      ]
     }
   ]
 }
