@@ -74980,6 +74980,424 @@
           "price": 31.5
         }
       ]
+    },
+    {
+      "name": "Isbergsallat Klass 1 Spanien 725g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 23.85
+        }
+      ]
+    },
+    {
+      "name": "Sallad Underbar Mix Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Rosésallad Klass 1 Sverige 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 27.96
+        }
+      ]
+    },
+    {
+      "name": "Krispig Mix Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Salladskål Klass 1 Sverige 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 32.89
+        }
+      ]
+    },
+    {
+      "name": "Isbergssallat Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 20.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsallat Eko Klass 1 Danmark 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 31.9
+        }
+      ]
+    },
+    {
+      "name": "Sallat Sweet Heart Gem 3-pack 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Säsongsmix COOP 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Ärtskott Skörda Hemma 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Fetaost grekisk Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Småbladsmix COOP 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Sallad Cosmopolitan Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Mâche COOP 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Solros Groddar Eko Nyttogrönt 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "Pizzasallad Chef´s Cut 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "Roman Sallat Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Feta Eko Fontana 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Crispsallat Klass 1 Danmark 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Böngroddar Eko 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Salladslök Klass 1 Tyskland 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Sallat Crisp Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:17:32.940190+00:00",
+      "last_seen": "2026-12-26T22:17:32.940190+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:17:32.940190+00:00",
+          "price": 24.9
+        }
+      ]
     }
   ]
 }
