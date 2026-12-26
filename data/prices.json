@@ -101276,6 +101276,234 @@
           "price": 40.65
         }
       ]
+    },
+    {
+      "name": "Micro Popcorn Butter 3-pack Coop 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Cheez doodles OLW 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Peppar Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Ringar Sourcream & onion OLW 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Chips Paprika & havssalt Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Super Cheez Doodles OLW 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Polly Banana Split Cloetta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Micro Popcorn Salt 3-pack Coop 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Havssalt & vinäger Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Remix Sour Fazer 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Popcorn Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Chips Brynt smör & chili Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:46.447613+00:00",
+      "last_seen": "2026-12-26T23:55:46.447613+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:46.447613+00:00",
+          "price": 45.0
+        }
+      ]
     }
   ]
 }
