@@ -87615,6 +87615,158 @@
           "price": 31.18
         }
       ]
+    },
+    {
+      "name": "Pommes frites sötpotatis Coop 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Pommes frites extra tunna Coop 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 44.0
+        }
+      ]
+    },
+    {
+      "name": "Potatisklyftor Utan skal Coop 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 38.0
+        }
+      ]
+    },
+    {
+      "name": "Pommes frites vågskurna Coop 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 37.0
+        }
+      ]
+    },
+    {
+      "name": "Pommes frites kryddade & räfflade Coop 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 44.0
+        }
+      ]
+    },
+    {
+      "name": "Vitlökskroketter Felix 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.12,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 42.12
+        }
+      ]
+    },
+    {
+      "name": "Pommes frites Skinny Fries Aviko 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Pommes Strips Xtra 2000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:17:05.325080+00:00",
+      "last_seen": "2026-12-26T23:17:05.325080+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:17:05.325080+00:00",
+          "price": 29.95
+        }
+      ]
     }
   ]
 }
