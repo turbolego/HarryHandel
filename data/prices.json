@@ -87254,6 +87254,196 @@
           "price": 26.9
         }
       ]
+    },
+    {
+      "name": "Bladspenat Coop 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Spenat Hackad Coop 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Hackad spenat Xtra 1000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Babyspenat Eko Änglamark 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Babyspenat Eko Änglamark 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Spenat Stuvad Findus 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Spenat Hackad Findus 450g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Spenat Hackad Eko Änglamark 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Bladspenat Eko Änglamark 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Lasagneplattor Spenat Barilla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:15:17.195004+00:00",
+      "last_seen": "2026-12-26T23:15:17.195004+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:15:17.195004+00:00",
+          "price": 24.56
+        }
+      ]
     }
   ]
 }
