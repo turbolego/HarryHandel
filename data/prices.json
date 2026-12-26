@@ -86988,6 +86988,101 @@
           "price": 28.0
         }
       ]
+    },
+    {
+      "name": "Vitlök Supersolo Klass 1 Kina 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:12:34.661739+00:00",
+      "last_seen": "2026-12-26T23:12:34.661739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:12:34.661739+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Bananscharlottenlök Klass 1 Frankrike 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:12:34.661739+00:00",
+      "last_seen": "2026-12-26T23:12:34.661739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:12:34.661739+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Lök Mix COOP Klass 1 Sverige 1005g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:12:34.661739+00:00",
+      "last_seen": "2026-12-26T23:12:34.661739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:12:34.661739+00:00",
+          "price": 18.93
+        }
+      ]
+    },
+    {
+      "name": "Lök Gul Eko Änglamark Klass 1 Sverige 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:12:34.661739+00:00",
+      "last_seen": "2026-12-26T23:12:34.661739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:12:34.661739+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Vitlök Morado Coop Klass 1 Spanien 57g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:12:34.661739+00:00",
+      "last_seen": "2026-12-26T23:12:34.661739+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:12:34.661739+00:00",
+          "price": 22.0
+        }
+      ]
     }
   ]
 }
