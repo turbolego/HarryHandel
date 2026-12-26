@@ -99851,6 +99851,443 @@
           "price": 33.08
         }
       ]
+    },
+    {
+      "name": "Dino Puffs Ost & lök 3 ÅR GOODIES 30g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Pastasås Mild ost Kelda 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Pastasås svamp & ost Kelda 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Pastasås Mild Ost VALIO 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Pastasås Smakrik Ost VALIO 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Sås Cheese & Chili Santa Maria 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Ost Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Smördegsstänger Ost Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Brödpinnar French Twists Ost Fine Foods 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ost Friggs 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Mini Ost Coop 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Snackpack Cheese 10-pack Friggs 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Ost Friggs 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Proteinkakor Ost Friggs 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ost 4-pack Friggs 123.2g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Kattgodis Mix Lax & ost DREAMIES 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Ost DREAMIES 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Ost DREAMIES 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Pizza Ost & Skinka Coop 340g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 56.0
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Ost & Skinka Coop 150g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Ost Xtra 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Soppa Ost & broccoli Blå Band 7.5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Tillskottsfoder Kyckling & ost Coop 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:53:09.610274+00:00",
+      "last_seen": "2026-12-26T23:53:09.610274+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:53:09.610274+00:00",
+          "price": 26.0
+        }
+      ]
     }
   ]
 }
