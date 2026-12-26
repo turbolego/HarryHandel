@@ -83720,6 +83720,253 @@
           "price": 22.5
         }
       ]
+    },
+    {
+      "name": "Köttbuljong 12-pack Knorr 12 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:29.277639+00:00",
+      "last_seen": "2026-12-26T22:54:29.277639+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:29.277639+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Kokosmjölk Santa Maria 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Redning Ljus Maizena 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Kokosmjölk Lätt Santa Maria 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Sås Hot Pepper Santa Maria 85ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kokosmjölk Eko Santa Maria 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Linser Gröna GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Paprikapulver Santa Maria 37g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Majsstärkelse Maizena 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Ärtor Skånska Apetit 1kg Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Redning Brun Maizena 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Svampbuljong Knorr 6 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Ärtor Små Fina Skånska Apetit 250g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:54:55.179831+00:00",
+      "last_seen": "2026-12-26T22:54:55.179831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:54:55.179831+00:00",
+          "price": 15.5
+        }
+      ]
     }
   ]
 }
