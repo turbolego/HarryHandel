@@ -80775,6 +80775,177 @@
           "price": 32.13
         }
       ]
+    },
+    {
+      "name": "Plättar 20-pack Coop 20 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Kvargplättar Äpple & Kanel Gooh 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Kvargplättar Banan Gooh 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Kvargplättar Kakao & Hallon Gooh 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Pannkakor 6-pack Coop 6 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 22.24
+        }
+      ]
+    },
+    {
+      "name": "Pannkakor 16-pack Kungsörnen 800g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Pannkakor 14-pack Coop 14 st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Raggmunk 12-pack Kungsörnen 720g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfria & Glutenfria Pannkakor 6-pack Kungsörnen 360g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:42:29.179350+00:00",
+      "last_seen": "2026-12-26T22:42:29.179350+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:42:29.179350+00:00",
+          "price": 29.81
+        }
+      ]
     }
   ]
 }
