@@ -83967,6 +83967,196 @@
           "price": 15.5
         }
       ]
+    },
+    {
+      "name": "Snacktomater COOP Klass 1 Marocko 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater Fantastica Klass 1 Nederländerna 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 54.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat Kvist Klass 1 Nederländerna 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 6.99
+        }
+      ]
+    },
+    {
+      "name": "Plommontomat Klass 1 Spanien 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat Cocktail Eko Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater Mix Klass 1 Spanien 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Tomat 170Gr Delikata Klass 1 Belgien 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Cocktailtomater Gula Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Plommontomat COOP Klass 1 Sverige 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Kvisttomat Eko Änglamark Klass 1 Spanien 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:55:37.657822+00:00",
+      "last_seen": "2026-12-26T22:55:37.657822+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:55:37.657822+00:00",
+          "price": 44.9
+        }
+      ]
     }
   ]
 }
