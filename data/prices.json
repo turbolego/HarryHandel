@@ -86437,6 +86437,253 @@
           "price": 29.29
         }
       ]
+    },
+    {
+      "name": "Blandfärs 18% Scan 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 108.0
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs Scan 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 91.0
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 55.5
+        }
+      ]
+    },
+    {
+      "name": "Salsicciafärs Nonna Elide 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs John's 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Chorizofärs Nonna Elide 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Fläskfärs Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Fläskfärs Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 40.48
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs Scan 2000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 202.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 202.0
+        }
+      ]
+    },
+    {
+      "name": "Blandfärs 18% Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Fläskfärs 17% Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfärs Guldfågeln 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:08:40.028149+00:00",
+      "last_seen": "2026-12-26T23:08:40.028149+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:08:40.028149+00:00",
+          "price": 72.95
+        }
+      ]
     }
   ]
 }
