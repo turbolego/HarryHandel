@@ -85126,6 +85126,196 @@
           "price": 43.5
         }
       ]
+    },
+    {
+      "name": "Smörgåsgurka Felix 370g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Skivad Eko Änglamark 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Felix 715g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Mor Annas Önos 590g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Gurka Tunnskivad Mor Annas Önos 590g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Björnekulla 820g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Skivad Xtra 1600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Coop 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Björnekulla 560g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Smörgåsgurka Minella 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:01:53.013334+00:00",
+      "last_seen": "2026-12-26T23:01:53.013334+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:01:53.013334+00:00",
+          "price": 16.56
+        }
+      ]
     }
   ]
 }
