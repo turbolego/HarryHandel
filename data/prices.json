@@ -101751,6 +101751,291 @@
           "price": 29.95
         }
       ]
+    },
+    {
+      "name": "Popcorn Saltade Estrella 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Potatisflingor Stack & snack Salt Coop 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 54.0
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Sour Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Butter Popcorn Sundlings 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranchers cut Ranch Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Sportlunch Cloetta 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Popcorn Cheddar Estrella 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranchers cut Persilja & parmesan Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Never Stop Crunchy Corn Marabou 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Cheddar Popcorn Sundlings 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranchers cut Jalapeno Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Sur Melon Fazer 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Salted Popcorn Sundlings 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranchers cut Sourcream & onion Coop 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Palle Kuling Fruktpengar Fazer 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:57:01.936475+00:00",
+      "last_seen": "2026-12-26T23:57:01.936475+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:57:01.936475+00:00",
+          "price": 12.5
+        }
+      ]
     }
   ]
 }
