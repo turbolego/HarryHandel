@@ -1229,6 +1229,129 @@ class CoopScraper(PriceScraper):
         return products
 
 
+
+class KundeavisTilbudScraper(PriceScraper):
+    """Scrape a store's weekly offer page on kundeavisogtilbud.no.
+
+    The store has no online shop; its public catalog is the weekly offer list.
+    The page is JS-rendered; each offer link carries data-offer-id /
+    data-offer-name and old/current prices (NOK).  Two pages cover the offers.
+    If the headless browser is blocked by the site's consent/bot wall, fall
+    back to a cached snapshot in data/<cache_name>.
+    """
+
+    BASE = "https://www.kundeavisogtilbud.no"
+
+    def __init__(self, headless: bool = True, slug: str = "", store_name: str = "",
+                 market: str = "", cache_name: str = ""):
+        super().__init__(headless=headless)
+        self.slug = slug
+        self.store_name = store_name
+        self.market = market
+        self.cache_path = Path(__file__).resolve().parent.parent.parent / "data" / cache_name
+
+    @property
+    def page_url(self) -> str:
+        return f"{self.BASE}/butikker/{self.slug}/tilbud"
+
+    def _fetch(self, url: str):
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=self.headless)
+            page = browser.new_page()
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            ok = False
+            for _ in range(3):
+                try:
+                    page.wait_for_selector("a.js-offer-link-item", timeout=20000)
+                    ok = True
+                    break
+                except Exception:
+                    # Cookie/consent walls often sit in front of the offer grid.
+                    for sel in (
+                        "button:has-text('Godta')",
+                        "button:has-text('Accept')",
+                        "button:has-text('Jeg godtar')",
+                        "[aria-label*='Godta']",
+                    ):
+                        try:
+                            el = page.locator(sel).first
+                            if el.count() and el.is_visible():
+                                el.click()
+                                page.wait_for_timeout(2000)
+                                break
+                        except Exception:
+                            pass
+            if not ok:
+                print(f"  Warning: no offer links loaded for {url}")
+            html = page.content()
+            browser.close()
+            return BeautifulSoup(html, "html.parser")
+
+    def scrape(self) -> List[Dict[str, Any]]:
+        products: List[Dict[str, Any]] = []
+        seen: set = set()
+        for page_no in (1, 2):
+            url = self.page_url if page_no == 1 else f"{self.page_url}?page=2"
+            soup = self._fetch(url)
+            if not soup:
+                continue
+            for a in soup.select("a.js-offer-link-item"):
+                try:
+                    oid = (a.get("data-offer-id") or "").strip()
+                    name = (a.get("data-offer-name") or "").strip()
+                    text = a.get_text(" ", strip=True)
+                    prices = [
+                        float(x.replace(",", "."))
+                        for x in re.findall(r"(\d+[.,]\d{2})\s*kr", text, re.I)
+                    ]
+                    if not prices:
+                        continue
+                    price = prices[-1]
+                    old = prices[-2] if len(prices) >= 2 else None
+                    key = oid or (name, price)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    item: Dict[str, Any] = {
+                        "name": name or f"Offer {oid}".strip(),
+                        "category": "kampanje",
+                        "stores": [self.store_name],
+                        "price": price,
+                        "currency": "NOK",
+                        "unit": "per item",
+                        "market": self.market,
+                        "url": a.get("href") or "",
+                    }
+                    if old is not None:
+                        item["original_price"] = old
+                    if oid:
+                        item["offer_id"] = oid
+                    products.append(item)
+                except Exception as e:
+                    print(f"Warning: Failed to parse {self.store_name} offer: {e}")
+        if not products and self.cache_path.exists():
+            cached = json.loads(self.cache_path.read_text(encoding="utf-8"))
+            for o in cached:
+                item: Dict[str, Any] = {
+                    "name": o.get("name") or f"Offer {o.get('id', '')}",
+                    "category": "kampanje",
+                    "stores": [self.store_name],
+                    "price": o["price"],
+                    "currency": "NOK",
+                    "unit": "per item",
+                    "market": self.market,
+                    "url": o.get("url") or "",
+                }
+                if o.get("original_price") is not None:
+                    item["original_price"] = o["original_price"]
+                if o.get("id"):
+                    item["offer_id"] = o["id"]
+                products.append(item)
+            print(f"  Playwright returned 0; using {len(products)} cached {self.store_name} offers")
+        print(f"  {len(products)} {self.store_name} offers parsed")
+        return products
+
+
 def load_existing_data(output_path: Path) -> Dict[str, Any]:
     """Load existing price data from file."""
     if output_path.exists():
@@ -1610,7 +1733,7 @@ class RemaCatalogScraper(PriceScraper):
 class CoopExtraCatalogScraper(PriceScraper):
     """Scrape Coop Extra kundeavis (image flipbook) via OCR.
 
-    The kundeavis (https://kundeavis.coop.no/aviser/app/?id=2165) is a Swiper.js
+    The kundeavis (https://kundeavis.coop.no/aviser/app/?id=2080) is a Swiper.js
     carousel of low-res JPEG page images with no structured HTML.  We download each
     page image and run OCR to recover product names + prices.
 
@@ -1625,7 +1748,7 @@ class CoopExtraCatalogScraper(PriceScraper):
     STORE_NAME = "Coop Extra"
     MARKET = "coop-extra-norway"
     # Image tiers under aviser/extra/<region>/<tier>/ost-<week>_NN.jpg
-    IMAGE_BASE = "https://kundeavis.coop.no/aviser/extra/ost/350/ost-50_{}.jpg"
+    IMAGE_BASE = "https://kundeavis.coop.no/aviser/extra/ost/350/ost-52_{}.jpg"
 
     # OCR / parsing tuning
     _SCALE = 3.2            # upscale low-res page images to aid OCR
@@ -1643,7 +1766,7 @@ class CoopExtraCatalogScraper(PriceScraper):
         """.split()
     )
 
-    def scrape(self, catalog_id: str = "2165", max_pages: int = 35) -> List[Dict[str, Any]]:
+    def scrape(self, catalog_id: str = "2080", max_pages: int = 31) -> List[Dict[str, Any]]:
         url = f"{self.BASE_URL}?id={catalog_id}&grid=1&p=1"
         soup = self.fetch_page(url)
 
@@ -1942,9 +2065,24 @@ def main():
     # Coop Extra kundeavis (image-based catalog - OCR required)
     print("Scraping Coop Extra kundeavis (OCR)...")
     coop_extra_scraper = CoopExtraCatalogScraper(headless=True)
-    coop_extra_products = coop_extra_scraper.scrape(catalog_id="2165")
+    coop_extra_products = coop_extra_scraper.scrape(catalog_id="2080")
     all_products["norway"].extend(coop_extra_products)
     print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
+
+    print("Scraping kundeavisogtilbud.no weekly offers...")
+    offer_sources = [
+        ("naerbutikken", "Nærbutikken", "narbutikken-no", "narbutikken-offers.json"),
+        ("coop-prix", "Coop Prix", "coop-prix-no", "coop-prix-offers.json"),
+        ("coop-mega", "Coop Mega", "coop-mega-no", "coop-mega-offers.json"),
+        ("matkroken", "Matkroken", "matkroken-no", "matkroken-offers.json"),
+    ]
+    for slug, store_name, market, cache_name in offer_sources:
+        offer_products = KundeavisTilbudScraper(
+            headless=True, slug=slug, store_name=store_name,
+            market=market, cache_name=cache_name,
+        ).scrape()
+        all_products["norway"].extend(offer_products)
+        print(f"  Found {len(offer_products)} products from {store_name} tilbud")
 
     print("Scraping Kassal API (chain prices)...")
     kassal_products = KassalApiScraper().scrape()
