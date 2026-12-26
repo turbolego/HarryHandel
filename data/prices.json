@@ -75398,6 +75398,424 @@
           "price": 24.9
         }
       ]
+    },
+    {
+      "name": "Kyckling Bröstfile Mörad Kronfågel 1000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 98.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 98.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé Guldfågeln 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 144.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 144.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilé mörad Kronfågel 2000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 202.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 202.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklinglårfilé Guldfågeln 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 144.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 144.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé mörad Guldfågeln 2000g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 199.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 199.0
+        }
+      ]
+    },
+    {
+      "name": "Majskyckling Bröstfilé Guldfågeln 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 153.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 153.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklinginnerfilé mörad Xtra 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.21,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 52.21
+        }
+      ]
+    },
+    {
+      "name": "Majskycklinglårfilé Guldfågeln 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 121.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 121.8
+        }
+      ]
+    },
+    {
+      "name": "Kycklingburgare Friterade Guldfågeln 760g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 97.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilé Tunnskivad Guldfågeln 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 102.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 102.9
+        }
+      ]
+    },
+    {
+      "name": "Kyckling Grillad Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklinginnerfiléer Grillade Barbecue Guldfågeln 540g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 94.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé Strimlad Guldfågeln 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 92.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingspett Grillade Guldfågeln 480g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 94.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklinglårfilé Coop 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 75.6
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé Eko Reko 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 178.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 178.39
+        }
+      ]
+    },
+    {
+      "name": "Tacokyckling Guldfågeln 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 87.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 87.5
+        }
+      ]
+    },
+    {
+      "name": "Strimlad Kycklinglårfilé Guldfågeln 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 92.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfiléer Grillkryddade Guldfågeln 540g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 94.95
+        }
+      ]
+    },
+    {
+      "name": "Kyckling Hel Guldfågeln 1500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 89.93
+        }
+      ]
+    },
+    {
+      "name": "Kycklinglårfilé Eko Reko 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 169.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 169.95
+        }
+      ]
+    },
+    {
+      "name": "Kyckling Grillad Örtkrydda Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:14.620990+00:00",
+      "last_seen": "2026-12-26T22:18:14.620990+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:14.620990+00:00",
+          "price": 18.95
+        }
+      ]
     }
   ]
 }
