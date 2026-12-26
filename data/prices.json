@@ -12390,6 +12390,937 @@
           "price": 39.9
         }
       ]
+    },
+    {
+      "name": "Røde druer 500g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25250-rode-druer-500g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Crispi Mix 175g Ferdig Preppa",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/38331-crispi-mix-175g-ferdig-preppa",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Avokado 2pk 2 stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Kålrot pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 8.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/617-kalrot-pr-kg",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 8.9
+        }
+      ]
+    },
+    {
+      "name": "Mandelpotet 1kg Jul Rema",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/30145-mandelpotet-1kg-jul-rema",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Klementiner pr kg tilbud – 9,90 kr/kg hos Bunnpris",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potet Julemandel No 4kg Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 39.8,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/42015-potet-julemandel-no-4kg-rema-1000",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 39.8
+        }
+      ]
+    },
+    {
+      "name": "Toalettpapir 3-lags 24pk Rema 1000 552 m",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25755-toalettpapir-3-lags-24pk-rema-1000",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "Kyllingkjøttboller 600g Solvinge",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24989-kyllingkjottboller-600g-solvinge",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Kjøttkaker med grønnsaker 550g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25228-kjottkaker-med-gronnsaker-550g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Svenske Kjøttboller 600g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25610-svenske-kjottboller-600g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Kjøttkaker 550g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25721-kjottkaker-550g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Pinnekjøtt Urøkt Prima",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 199.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21405-pinnekjott-urokt-prima",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 199.0
+        }
+      ]
+    },
+    {
+      "name": "Tynnribbe med Svor Rema 1000",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 119.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25426-tynnribbe-med-svor-rema-1000",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 119.0
+        }
+      ]
+    },
+    {
+      "name": "Medisterkaker Fersk 800g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25546-medisterkaker-fersk-800g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Vossakorv Krydret og Bøkerøkt 350g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.8,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/30531-vossakorv-krydret-og-bokerokt-350g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 19.8
+        }
+      ]
+    },
+    {
+      "name": "Ribbe av Svin med Rutet Svor Gilde",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 99.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/1284-ribbe-av-svin-med-rutet-svor-gilde",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Ekstra Kjøttrik Ribbe ca 3,2kg Gilde",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 79.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/42165-ekstra-kjottrik-ribbe-ca-3-2kg-gilde",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 79.0
+        }
+      ]
+    },
+    {
+      "name": "Grov Julepølse Urøkt 400g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 52.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/28283-grov-julepolse-urokt-400g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 52.9
+        }
+      ]
+    },
+    {
+      "name": "Urtemarinert Ytrefilet av Svin 400g Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25427-urtemarinert-ytrefilet-av-svin-400g-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Ribbenstek Gilde",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 149.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27778-ribbenstek-gilde",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 149.0
+        }
+      ]
+    },
+    {
+      "name": "Tynnribbe M Svor Prima",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/37655-tynnribbe-m-svor-prima",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.0
+        }
+      ]
+    },
+    {
+      "name": "Pinnekjøtt Urøkt Fersk Nordfjord",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 279.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/39723-pinnekjott-urokt-fersk-nordfjord",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 279.0
+        }
+      ]
+    },
+    {
+      "name": "Tynnribbe Krydret Prima",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 99.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27268-tynnribbe-krydret-prima",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Urøkt Pinnekjøtt Spekeloftet",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 299.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/41955-urokt-pinnekjott-spekeloftet",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 299.0
+        }
+      ]
+    },
+    {
+      "name": "Ribbe Kjøttrik Fryst",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 89.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26355-ribbe-kjottrik-fryst",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 89.0
+        }
+      ]
+    },
+    {
+      "name": "Grillede Kyllingvinger med Grillkrydder 800g Solvinge",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21678-grillede-kyllingvinger-med-grillkrydder-800g-solvinge",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Crispy Wings Kylling 700g Solvinge",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24974-crispy-wings-kylling-700g-solvinge",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Crispo 155g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10329-crispo-155g-nidar",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11338-freia-melkesjokolade-200g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Fruktnøtt 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11340-freia-fruktnott-200g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Helnøtt 200g Freia",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11341-helnott-200g-freia",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade Havsalt 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18240-freia-melkesjokolade-havsalt-200g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Boble Melkesjokolade med Luftbobler 150g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18256-freia-boble-melkesjokolade-med-luftbobler-150g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade med Daim 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18326-freia-melkesjokolade-med-daim-200g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade Kvikk Lunsj 200g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18337-freia-melkesjokolade-kvikk-lunsj-200g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade med Toppris 190g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25501-freia-melkesjokolade-med-toppris-190g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Stratos Melkeglede 175g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/28839-stratos-melkeglede-175g-nidar",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Stratos Helt Sprøtt 150g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/28841-stratos-helt-sprott-150g-nidar",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Smash Storplate 160g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10328-smash-storplate-160g-nidar",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade Salt Lakris 190g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/18304-freia-melkesjokolade-salt-lakris-190g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade Popcorn Mais&Havs 190g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/27422-freia-melkesjokolade-popcorn-mais-havs-190g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade 150g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/29088-freia-melkesjokolade-150g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade 200g Toppris",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/29834-freia-melkesjokolade-200g-toppris",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Freia Melkesjokolade Biscoff 190g",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/37299-freia-melkesjokolade-biscoff-190g",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Stratos Sjokoladefamilien Storplate 160g Nidar",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/40779-stratos-sjokoladefamilien-storplate-160g-nidar",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Melkesjokolade Riskrisp&Karamell190g Freia",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/35278-melkesjokolade-riskrisp-karamell190g-freia",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Potetgull Paprika 250g Maarud",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13142-potetgull-paprika-250g-maarud",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Potetgull Salt&Pepper 250g Maarud",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 24.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13143-potetgull-salt-pepper-250g-maarud",
+      "first_seen": "2026-12-26T20:24:17.242771+00:00",
+      "last_seen": "2026-12-26T20:24:17.242771+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:24:17.242771+00:00",
+          "price": 24.9
+        }
+      ]
     }
   ],
   "sweden": [
