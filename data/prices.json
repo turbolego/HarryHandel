@@ -79578,6 +79578,139 @@
           "price": 26.95
         }
       ]
+    },
+    {
+      "name": "Stillahavsflundra Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 70.93
+        }
+      ]
+    },
+    {
+      "name": "Hälleflundra Grönländsk 4-pack Royal Greenland 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Sejfilé i Block Xtra 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 56.5
+        }
+      ]
+    },
+    {
+      "name": "Sejportion Compass 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Alaska Pollockfilé Compass 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Burger Fish & Crisp 2-pack Findus 230g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Strömmingsfilé Compass 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:35:05.305450+00:00",
+      "last_seen": "2026-12-26T22:35:05.305450+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:35:05.305450+00:00",
+          "price": 59.15
+        }
+      ]
     }
   ]
 }
