@@ -25654,6 +25654,538 @@
           "price": 13.9
         }
       ]
+    },
+    {
+      "name": "Fun light fun light julebrus",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/36826-fun-light-fun-light-julebrus/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Nidar labans nissefest",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/16639-nidar-labans-nissefest/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Gardsbrenneriet frisider eple og bringebaer",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 75.12,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/68139-gardsbrenneriet-frisider-eple-og-bringebaer/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 75.12
+        }
+      ]
+    },
+    {
+      "name": "Orkla tomteglogg original",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 4.45,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/14488-orkla-tomteglogg-original/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 4.45
+        }
+      ]
+    },
+    {
+      "name": "Gardsbrenneriet frisider granskudd einebaer og hyl",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 75.12,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69206-gardsbrenneriet-frisider-granskudd-einebaer-og-hyl/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 75.12
+        }
+      ]
+    },
+    {
+      "name": "Tundra tundra tonic water agurk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 20.64,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/64328-tundra-tundra-tonic-water-agurk/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 20.64
+        }
+      ]
+    },
+    {
+      "name": "Inicio maxi fakkelboks 10  timer",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/70224-inicio-maxi-fakkelboks-10-timer/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Gilde wienerpolse 8  stk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 67.92,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/956-gilde-wienerpolse-8-stk/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 67.92
+        }
+      ]
+    },
+    {
+      "name": "Freia boble melkesjokolade",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/63565-freia-boble-melkesjokolade/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Strom larsen fennikelsalami skivet",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 42.32,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/65933-strom-larsen-fennikelsalami-skivet/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 42.32
+        }
+      ]
+    },
+    {
+      "name": "Coca cola coca cola original taste 6  x 15 l",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 109.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/64798-coca-cola-coca-cola-original-taste-6-x-15l/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 109.0
+        }
+      ]
+    },
+    {
+      "name": "Coca cola coca cola zero sugar 6  x 15 l",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 99.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/64799-coca-cola-coca-cola-zero-sugar-6-x-15l/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Axa bjorn lettkokte havregryn",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 27.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/1035-axa-bjorn-lettkokte-havregryn/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Aass bryggeri aass uten original 6  x 033 l",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 44.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69101-aass-bryggeri-aass-uten-original-6-x-033l/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 44.5
+        }
+      ]
+    },
+    {
+      "name": "Rorosmeieriet okologisk helmjolk 40  fett",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 28.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/24244-rorosmeieriet-okologisk-helmjolk-40-fett/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Dr oetker natron",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/28123-dr-oetker-natron/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Gilde stjernebacon",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 40.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/36515-gilde-stjernebacon/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Synnove skrella mozzarella ostestenger",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 37.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/28769-synnove-skrella-mozzarella-ostestenger/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Santa maria mini taco tubs",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/31297-santa-maria-mini-taco-tubs/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Q q frokostyoghurt blabaer porsjonspose",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 15.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/20881-q-q-frokostyoghurt-blabaer-porsjonspose/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Dognvill burger 2pk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 81.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/67665-dognvill-burger-2pk/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 81.0
+        }
+      ]
+    },
+    {
+      "name": "Gulrotter vasket norge",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 46.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/27853-gulrotter-vasket-norge/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Eng fugl saktevoksende kyllingfilet",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 169.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69580-eng-fugl-saktevoksende-kyllingfilet/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 169.9
+        }
+      ]
+    },
+    {
+      "name": "Jif klorin wc gel",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 54.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/66920-jif-klorin-wc-gel/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 54.9
+        }
+      ]
+    },
+    {
+      "name": "R avfallspose med handtak 15  l",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 18.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69967-r-avfallspose-med-handtak-15-l/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Ferdig preppa kalrotstappe",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 56.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/68338-ferdig-preppa-kalrotstappe/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 56.0
+        }
+      ]
+    },
+    {
+      "name": "Silver seafood snokrabbe str 8 ",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 899.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/70256-silver-seafood-snokrabbe-str-8/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 899.9
+        }
+      ]
+    },
+    {
+      "name": "Synnove finden mini muslibar salt karamell",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.8,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69682-synnove-finden-mini-muslibar-salt-karamell/",
+      "first_seen": "2026-12-26T21:41:10.166831+00:00",
+      "last_seen": "2026-12-26T21:41:10.166831+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:41:10.166831+00:00",
+          "price": 32.8
+        }
+      ]
     }
   ],
   "sweden": [
