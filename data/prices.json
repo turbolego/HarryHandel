@@ -89914,6 +89914,234 @@
           "price": 10.95
         }
       ]
+    },
+    {
+      "name": "Till allt sås Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 44.0
+        }
+      ]
+    },
+    {
+      "name": "Bearnaisesås Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Fem Pepparsås 3-pack Blå Band 3 pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Kantarellsås 3-pack Blå Band 3 pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Dressing Original Max 220ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Sås Green Garlic Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 44.0
+        }
+      ]
+    },
+    {
+      "name": "Rödvinssås 3-pack Blå Band 3 pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Sweet Chili Sås Mindre socker Santa Maria 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Bearnaisesås Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Gräddsås 3-pack Blå Band 3 pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Tzatziki Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Dressing Green & Garlic Max 220ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:25:00.805936+00:00",
+      "last_seen": "2026-12-26T23:25:00.805936+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:25:00.805936+00:00",
+          "price": 24.95
+        }
+      ]
     }
   ]
 }
