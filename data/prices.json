@@ -22272,6 +22272,386 @@
           "price": 53.91
         }
       ]
+    },
+    {
+      "name": "5073  brokkolini 200 g",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/5073-brokkolini-200g",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "7260  rosenkal 400 g bama",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/7260-rosenkal-400g-bama",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "509  hodekal pr kg",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/509-hodekal-pr-kg",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "26073  klasetomat vare beste 500 g",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 39.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/26073-klasetomat-vare-beste-500g",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "25250  rode druer 500 g",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25250-rode-druer-500g",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "38331  crispi mix 175 g ferdig preppa",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/38331-crispi-mix-175g-ferdig-preppa",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "3840  avokado 2pk",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "617  kalrot pr kg",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 8.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/617-kalrot-pr-kg",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 8.9
+        }
+      ]
+    },
+    {
+      "name": "30145  mandelpotet 1kg jul rema",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/30145-mandelpotet-1kg-jul-rema",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "530  klementiner pr kg",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "42015  potet julemandel no 4kg rema 1000 ",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 39.8,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/42015-potet-julemandel-no-4kg-rema-1000",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 39.8
+        }
+      ]
+    },
+    {
+      "name": "25755  toalettpapir 3  lags 24pk rema 1000 ",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25755-toalettpapir-3-lags-24pk-rema-1000",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "24989  kyllingkjottboller 600 g solvinge",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 39.3,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/24989-kyllingkjottboller-600g-solvinge",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 39.3
+        }
+      ]
+    },
+    {
+      "name": "25228  kjottkaker med gronnsaker 550 g nordfjord",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 56.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25228-kjottkaker-med-gronnsaker-550g-nordfjord",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 56.9
+        }
+      ]
+    },
+    {
+      "name": "25610  svenske kjottboller 600 g nordfjord",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 39.3,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25610-svenske-kjottboller-600g-nordfjord",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 39.3
+        }
+      ]
+    },
+    {
+      "name": "25721  kjottkaker 550 g nordfjord",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 56.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25721-kjottkaker-550g-nordfjord",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 56.9
+        }
+      ]
+    },
+    {
+      "name": "21405  pinnekjott urokt prima",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 199.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/21405-pinnekjott-urokt-prima",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 199.0
+        }
+      ]
+    },
+    {
+      "name": "25426  tynnribbe med svor rema 1000 ",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 119.0,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25426-tynnribbe-med-svor-rema-1000",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 119.0
+        }
+      ]
+    },
+    {
+      "name": "25546  medisterkaker fersk 800 g nordfjord",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 38.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/25546-medisterkaker-fersk-800g-nordfjord",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 38.9
+        }
+      ]
+    },
+    {
+      "name": "30531  vossakorv krydret og bokerokt 350 g nordfjord",
+      "category": "rema",
+      "stores": [
+        "REMA 1000"
+      ],
+      "price": 15.4,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/30531-vossakorv-krydret-og-bokerokt-350g-nordfjord",
+      "first_seen": "2026-12-26T21:14:25.790551+00:00",
+      "last_seen": "2026-12-26T21:14:25.790551+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:14:25.790551+00:00",
+          "price": 15.4
+        }
+      ]
     }
   ],
   "sweden": [
