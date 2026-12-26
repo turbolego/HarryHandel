@@ -77925,6 +77925,177 @@
           "price": 216.73
         }
       ]
+    },
+    {
+      "name": "Morötter COOP Klass 1 Sverige 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Morötter COOP Klass 1 Sverige 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 8.9
+        }
+      ]
+    },
+    {
+      "name": "Morötter Eko Änglamark Klass 1 Sverige 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 23.9
+        }
+      ]
+    },
+    {
+      "name": "Snackmorötter Eko Änglamark Klass 1 Danmark 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Morot Eko Änglamark Klass 1 Sverige 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Morötter Klass 1 Sverige 11.90",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 11.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Belana Klass 1 Sverige 12.90",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig King Edvard Klass 1 Sverige 15.90",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig King Edvard Klass 1 Sverige 12.90",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:25:23.564020+00:00",
+      "last_seen": "2026-12-26T22:25:23.564020+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:25:23.564020+00:00",
+          "price": 12.9
+        }
+      ]
     }
   ]
 }
