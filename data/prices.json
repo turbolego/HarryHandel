@@ -25122,6 +25122,310 @@
           "price": 8.33
         }
       ]
+    },
+    {
+      "name": "16421  ananas i biter i juice 3x227g eldorado",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 23.73,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16421-ananas-i-biter-i-juice-3x227g-eldorado",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 23.73
+        }
+      ]
+    },
+    {
+      "name": "16426  fersken i sukkerlake 820 g eldorado",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16426-fersken-i-sukkerlake-820g-eldorado",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "16429  fruktcocktail i lake 825 g eldorado boks",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16429-fruktcocktail-i-lake-825g-eldorado-boks",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "16420  ananasringer i juice 3x227g eldorado",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16420-ananasringer-i-juice-3x227g-eldorado",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "10182  toro ertestuing 172 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 29.33,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10182-toro-ertestuing-172g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 29.33
+        }
+      ]
+    },
+    {
+      "name": "10183  toro ertestuing snarkokt 164 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 24.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10183-toro-ertestuing-snarkokt-164g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 24.43
+        }
+      ]
+    },
+    {
+      "name": "18941  eplecider eddik 500ml il torrione",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 44.03,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/18941-eplecider-eddik-500ml-il-torrione",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 44.03
+        }
+      ]
+    },
+    {
+      "name": "10836  idun sennep grov glass 275 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 38.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10836-idun-sennep-grov-glass-275g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 38.43
+        }
+      ]
+    },
+    {
+      "name": "10837  idun sennep sterk glass 250 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 21.63,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10837-idun-sennep-sterk-glass-250g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 21.63
+        }
+      ]
+    },
+    {
+      "name": "10679  chevre ost naturell haukeli 120 g tine",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10679-chevre-ost-naturell-haukeli-120g-tine",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 34.93
+        }
+      ]
+    },
+    {
+      "name": "13544  strandaskinke 135 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 62.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/13544-strandaskinke-135g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 62.93
+        }
+      ]
+    },
+    {
+      "name": "1279  julesylte rund bit ca 350 g gilde",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 69.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/1279-julesylte-rund-bit-ca-350g-gilde",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 69.93
+        }
+      ]
+    },
+    {
+      "name": "10276  stratos salty caramel 185 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10276-stratos-salty-caramel-185g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "10292  nidar favoritter smash 200 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10292-nidar-favoritter-smash-200g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "14693  frostachips chili cheese 150 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/14693-frostachips-chili-cheese-150g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "14692  frostachips grilla paprika 150 g",
+      "category": "joker",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/14692-frostachips-grilla-paprika-150g",
+      "first_seen": "2026-12-26T21:38:04.682716+00:00",
+      "last_seen": "2026-12-26T21:38:04.682716+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:38:04.682716+00:00",
+          "price": 34.9
+        }
+      ]
     }
   ],
   "sweden": [
