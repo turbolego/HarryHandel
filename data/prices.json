@@ -90883,6 +90883,63 @@
           "price": 40.65
         }
       ]
+    },
+    {
+      "name": "Korv Stockholmare Original Alspånsrökt Gudruns 240gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:29:33.033838+00:00",
+      "last_seen": "2026-12-26T23:29:33.033838+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:29:33.033838+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Roslagsgrill Andersson & Tillman 1000gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 107.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:29:33.033838+00:00",
+      "last_seen": "2026-12-26T23:29:33.033838+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:29:33.033838+00:00",
+          "price": 107.89
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd 16-pack Korvbrödsbagarn 432g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:29:33.033838+00:00",
+      "last_seen": "2026-12-26T23:29:33.033838+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:29:33.033838+00:00",
+          "price": 19.5
+        }
+      ]
     }
   ]
 }
