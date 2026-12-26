@@ -91320,6 +91320,177 @@
           "price": 42.54
         }
       ]
+    },
+    {
+      "name": "Räkor Vannamei Kokta & Skalade Poseidon 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 91.8
+        }
+      ]
+    },
+    {
+      "name": "Hummer Vakuumpackad Ullmo 300g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 126.82
+        }
+      ]
+    },
+    {
+      "name": "Räkor med skal L Royal Greenland 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 108.84
+        }
+      ]
+    },
+    {
+      "name": "Kammusslor Ullmo 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 118.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 118.3
+        }
+      ]
+    },
+    {
+      "name": "Räkor Skalade M Royal Greenland 4x100g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 75.0
+        }
+      ]
+    },
+    {
+      "name": "Skaldjursmix Ullmo 200g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 47.81
+        }
+      ]
+    },
+    {
+      "name": "Stenbitsrom Röd Coop 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Räkor L 70/90 Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Surimi Crabsticks Xtra 250g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:32:16.025446+00:00",
+      "last_seen": "2026-12-26T23:32:16.025446+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:32:16.025446+00:00",
+          "price": 38.0
+        }
+      ]
     }
   ]
 }
