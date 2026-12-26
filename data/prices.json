@@ -80148,6 +80148,329 @@
           "price": 44.95
         }
       ]
+    },
+    {
+      "name": "Kebabsås Mild Schysst Käk 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Kebab Schysst käk 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Vitlök Schysst Käk 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingkebab Guldfågeln 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Kebab Görans 1kg Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 144.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 144.8
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Het Schysst Käk 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Kebab Klassisk Schysst käk 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 52.0
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Röd Schysst Käk 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingkebab Kronfågel 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 64.5
+        }
+      ]
+    },
+    {
+      "name": "Kebab Beef Xtra 700g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 98.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 98.0
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Vego Schysst Käk 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Klassisk kebab Schysst käk 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Vitlök Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Kebab Kyckling Schysst käk 520g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 66.95
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Mild Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Kebab nöt Coop 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Het Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:39:43.005066+00:00",
+      "last_seen": "2026-12-26T22:39:43.005066+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:39:43.005066+00:00",
+          "price": 23.61
+        }
+      ]
     }
   ]
 }
