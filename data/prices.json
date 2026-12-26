@@ -84613,6 +84613,272 @@
           "price": 11.83
         }
       ]
+    },
+    {
+      "name": "Ostkaka FRÖDINGE 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Ostkaka Färsk FRÖDINGE 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 30.76
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Lättostkaka FRÖDINGE 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Original 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Original 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Vitlök & örter 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Philadelphia Original 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Light 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Grillad paprika 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Vitlök & Örter 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Light 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Gräslök 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Light Vitlök & örter 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Sweet Chili 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:00:12.993257+00:00",
+      "last_seen": "2026-12-26T23:00:12.993257+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:00:12.993257+00:00",
+          "price": 35.0
+        }
+      ]
     }
   ]
 }
