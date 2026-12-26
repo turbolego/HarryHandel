@@ -99509,6 +99509,348 @@
           "price": 16.5
         }
       ]
+    },
+    {
+      "name": "Chips Cheese & mild jalapeño Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Ostringar Mild jalapeño Estrella 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Linspuffar Cheezy Gurkmeja & Näringsjäst Renée Voltaire 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Mild ost 10-pack Mini Babybel 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Mild ost Protein 6-pack Mini Babybel 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Tuc Salt & peppar TUC 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Paprika LU 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Sweet chili LU 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Ost LU 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Mild ost Cheddar 6-pack Mini Babybel 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Tuc Original LU 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Sourcream & onion LU 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Crackers Ost Finax 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Kex Lätt Dinkel Göteborgs Utvalda 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 46.0
+        }
+      ]
+    },
+    {
+      "name": "Mild ost 6-pack Mini Babybel 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Kex Mini Original TUC 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Kex Mini Sourcream & Onion TUC 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Skivor Mature Cheddar Vegan Violife 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:52:22.523977+00:00",
+      "last_seen": "2026-12-26T23:52:22.523977+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:52:22.523977+00:00",
+          "price": 33.08
+        }
+      ]
     }
   ]
 }
