@@ -76994,6 +76994,158 @@
           "price": 21.9
         }
       ]
+    },
+    {
+      "name": "Broccoli COOP Klass 1 Sverige 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Blomkål Klass 1 Sverige 950g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 33.16
+        }
+      ]
+    },
+    {
+      "name": "Broccoli COOP Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Broccoli Eko Klass 1 Spanien 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Broccolisparris Klass 1 Spanien 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 49.9
+        }
+      ]
+    },
+    {
+      "name": "Blomkål Eko Klass 1 Italien 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 37.43
+        }
+      ]
+    },
+    {
+      "name": "Sockerärtor Klass 1 Sverige 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Bönor Haricot verts Klass 1 Kenya 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:23:01.620374+00:00",
+      "last_seen": "2026-12-26T22:23:01.620374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:23:01.620374+00:00",
+          "price": 24.9
+        }
+      ]
     }
   ]
 }
