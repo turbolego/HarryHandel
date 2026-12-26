@@ -83511,6 +83511,215 @@
           "price": 22.95
         }
       ]
+    },
+    {
+      "name": "Chips Sourcream & onion Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Lättsaltade Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Havssalt Räfflade Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Grill Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Gräddfil & lök Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranch & sourcream Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Dill Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Vitlök, gräslök & chili Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Ranch & gräddfil Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Dill & gräslök Estrella 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Västkustchips Tryffel & havssalt Estrella 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:53:46.125217+00:00",
+      "last_seen": "2026-12-26T22:53:46.125217+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:53:46.125217+00:00",
+          "price": 22.5
+        }
+      ]
     }
   ]
 }
