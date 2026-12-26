@@ -1246,11 +1246,31 @@ class NarbutikkenTilbudScraper(PriceScraper):
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=self.headless)
             page = browser.new_page()
-            page.goto(url, wait_until="networkidle")
-            try:
-                page.wait_for_selector("a.js-offer-link-item", timeout=15000)
-            except Exception:
-                pass
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            ok = False
+            for _ in range(3):
+                try:
+                    page.wait_for_selector("a.js-offer-link-item", timeout=20000)
+                    ok = True
+                    break
+                except Exception:
+                    # Cookie/consent walls often sit in front of the offer grid.
+                    for sel in (
+                        "button:has-text('Godta')",
+                        "button:has-text('Accept')",
+                        "button:has-text('Jeg godtar')",
+                        "[aria-label*='Godta']",
+                    ):
+                        try:
+                            el = page.locator(sel).first
+                            if el.count() and el.is_visible():
+                                el.click()
+                                page.wait_for_timeout(2000)
+                                break
+                        except Exception:
+                            pass
+            if not ok:
+                print(f"  Warning: no offer links loaded for {url}")
             html = page.content()
             browser.close()
             return BeautifulSoup(html, "html.parser")
