@@ -1230,17 +1230,29 @@ class CoopScraper(PriceScraper):
 
 
 
-class NarbutikkenTilbudScraper(PriceScraper):
-    """Scrape Nærbutikken's weekly offer page (kundeavisogtilbud.no).
+class KundeavisTilbudScraper(PriceScraper):
+    """Scrape a store's weekly offer page on kundeavisogtilbud.no.
 
-    Nærbutikken has no online shop; its public product catalog is the weekly
-    offer list.  The page is JS-rendered; each offer link carries
-    data-offer-id / data-offer-name and old/current prices (NOK).  Two pages
-    cover the current 37 offers.
+    The store has no online shop; its public catalog is the weekly offer list.
+    The page is JS-rendered; each offer link carries data-offer-id /
+    data-offer-name and old/current prices (NOK).  Two pages cover the offers.
+    If the headless browser is blocked by the site's consent/bot wall, fall
+    back to a cached snapshot in data/<cache_name>.
     """
 
     BASE = "https://www.kundeavisogtilbud.no"
-    PAGE = f"{BASE}/butikker/naerbutikken/tilbud"
+
+    def __init__(self, headless: bool = True, slug: str = "", store_name: str = "",
+                 market: str = "", cache_name: str = ""):
+        super().__init__(headless=headless)
+        self.slug = slug
+        self.store_name = store_name
+        self.market = market
+        self.cache_path = Path(__file__).resolve().parent.parent.parent / "data" / cache_name
+
+    @property
+    def page_url(self) -> str:
+        return f"{self.BASE}/butikker/{self.slug}/tilbud"
 
     def _fetch(self, url: str):
         with sync_playwright() as p:
@@ -1279,7 +1291,7 @@ class NarbutikkenTilbudScraper(PriceScraper):
         products: List[Dict[str, Any]] = []
         seen: set = set()
         for page_no in (1, 2):
-            url = self.PAGE if page_no == 1 else f"{self.PAGE}?page=2"
+            url = self.page_url if page_no == 1 else f"{self.page_url}?page=2"
             soup = self._fetch(url)
             if not soup:
                 continue
@@ -1303,11 +1315,11 @@ class NarbutikkenTilbudScraper(PriceScraper):
                     item: Dict[str, Any] = {
                         "name": name or f"Offer {oid}".strip(),
                         "category": "kampanje",
-                        "stores": ["Nærbutikken"],
+                        "stores": [self.store_name],
                         "price": price,
                         "currency": "NOK",
                         "unit": "per item",
-                        "market": "narbutikken-no",
+                        "market": self.market,
                         "url": a.get("href") or "",
                     }
                     if old is not None:
@@ -1316,29 +1328,27 @@ class NarbutikkenTilbudScraper(PriceScraper):
                         item["offer_id"] = oid
                     products.append(item)
                 except Exception as e:
-                    print(f"Warning: Failed to parse Nærbutikken offer: {e}")
-        if not products:
-            cache = Path(__file__).resolve().parent.parent.parent / "data/narbutikken-offers.json"
-            if cache.exists():
-                cached = json.loads(cache.read_text(encoding="utf-8"))
-                for o in cached:
-                    item: Dict[str, Any] = {
-                        "name": o.get("name") or f"Offer {o.get('id', '')}",
-                        "category": "kampanje",
-                        "stores": ["Nærbutikken"],
-                        "price": o["price"],
-                        "currency": "NOK",
-                        "unit": "per item",
-                        "market": "narbutikken-no",
-                        "url": o.get("url") or "",
-                    }
-                    if o.get("original_price") is not None:
-                        item["original_price"] = o["original_price"]
-                    if o.get("id"):
-                        item["offer_id"] = o["id"]
-                    products.append(item)
-                print(f"  Playwright returned 0; using {len(products)} cached Nærbutikken offers")
-        print(f"  {len(products)} Nærbutikken offers parsed")
+                    print(f"Warning: Failed to parse {self.store_name} offer: {e}")
+        if not products and self.cache_path.exists():
+            cached = json.loads(self.cache_path.read_text(encoding="utf-8"))
+            for o in cached:
+                item: Dict[str, Any] = {
+                    "name": o.get("name") or f"Offer {o.get('id', '')}",
+                    "category": "kampanje",
+                    "stores": [self.store_name],
+                    "price": o["price"],
+                    "currency": "NOK",
+                    "unit": "per item",
+                    "market": self.market,
+                    "url": o.get("url") or "",
+                }
+                if o.get("original_price") is not None:
+                    item["original_price"] = o["original_price"]
+                if o.get("id"):
+                    item["offer_id"] = o["id"]
+                products.append(item)
+            print(f"  Playwright returned 0; using {len(products)} cached {self.store_name} offers")
+        print(f"  {len(products)} {self.store_name} offers parsed")
         return products
 
 
@@ -2059,10 +2069,20 @@ def main():
     all_products["norway"].extend(coop_extra_products)
     print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
 
-    print("Scraping Nærbutikken weekly offers...")
-    narbutikken_products = NarbutikkenTilbudScraper(headless=True).scrape()
-    all_products["norway"].extend(narbutikken_products)
-    print(f"  Found {len(narbutikken_products)} products from Nærbutikken tilbud")
+    print("Scraping kundeavisogtilbud.no weekly offers...")
+    offer_sources = [
+        ("naerbutikken", "Nærbutikken", "narbutikken-no", "narbutikken-offers.json"),
+        ("coop-prix", "Coop Prix", "coop-prix-no", "coop-prix-offers.json"),
+        ("coop-mega", "Coop Mega", "coop-mega-no", "coop-mega-offers.json"),
+        ("matkroken", "Matkroken", "matkroken-no", "matkroken-offers.json"),
+    ]
+    for slug, store_name, market, cache_name in offer_sources:
+        offer_products = KundeavisTilbudScraper(
+            headless=True, slug=slug, store_name=store_name,
+            market=market, cache_name=cache_name,
+        ).scrape()
+        all_products["norway"].extend(offer_products)
+        print(f"  Found {len(offer_products)} products from {store_name} tilbud")
 
     print("Scraping Kassal API (chain prices)...")
     kassal_products = KassalApiScraper().scrape()
