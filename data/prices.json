@@ -21360,6 +21360,234 @@
           "price": 119.0
         }
       ]
+    },
+    {
+      "name": "Coop Tynnribbe",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 129.0,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 129.0
+        }
+      ]
+    },
+    {
+      "name": "Julestjerne",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 59.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Smak* Juice/Limonade",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 54.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 54.9
+        }
+      ]
+    },
+    {
+      "name": "Henriettes Pinnekjøtt",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 309.0,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 309.0
+        }
+      ]
+    },
+    {
+      "name": "Surkål",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 19.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Coop Grønn Rosenkål",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Maarud potetgull",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Fersk norsk tynnribbe",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 99.0,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=2",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Norsk rosenkål",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=3",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Marinert kalkunbryst",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 179.0,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=3",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 179.0
+        }
+      ]
+    },
+    {
+      "name": "Norske mandelpoteter",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=3",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola Original/Zero 10 pk bokser",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 89.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud?page=3",
+      "first_seen": "2026-12-26T21:03:02.905857+00:00",
+      "last_seen": "2026-12-26T21:03:02.905857+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:03:02.905857+00:00",
+          "price": 89.9
+        }
+      ]
     }
   ],
   "sweden": [
