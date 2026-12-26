@@ -20486,6 +20486,348 @@
       "first_seen": "2026-12-26T16:07:53.669186",
       "last_seen": "2026-12-26T19:52:39.886584",
       "quantity": 1
+    },
+    {
+      "name": "Freia Twist 300 g, FREIA",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 86.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/65713-freia-freia-twist/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 86.9
+        }
+      ]
+    },
+    {
+      "name": "Laksefilet med skinn Naturell 500 g, Norsk Sjømat AS",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 109.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/27247-norsk-sjomat-as-laksefilet-med-skinn-naturell/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 109.9
+        }
+      ]
+    },
+    {
+      "name": "Fun Light Julebrus 0,8 l, Fun Light",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/36826-fun-light-fun-light-julebrus/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Pepsi Max brett 20 x 0,33L, 6,6 l, Pepsi",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 189.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/41014-pepsi-pepsi-max-brett-20-x-033l/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 189.9
+        }
+      ]
+    },
+    {
+      "name": "Skrella mozzarella Ostestenger 100 g, Synnøve",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 37.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/28769-synnove-skrella-mozzarella-ostestenger/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Miniflutes 750 g, Prima Lavpris",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 39.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69038-prima-lavpris-miniflutes/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Brelett 540 g, TINE",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 38.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/8250-tine-brelett/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 38.9
+        }
+      ]
+    },
+    {
+      "name": "Melkesjokolade Eventyr 24 g, FREIA",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 11.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/7336-freia-melkesjokolade-eventyr/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Barnas Brød Oppskåret 1 stk, Korn Bakeri",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 38.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/27545-korn-bakeri-barnas-brod-oppskaret/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 38.9
+        }
+      ]
+    },
+    {
+      "name": "Økologisk filtermalt kaffe 250 g, Kolonihagen",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 64.6,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/66753-kolonihagen-okologisk-filtermalt-kaffe/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 64.6
+        }
+      ]
+    },
+    {
+      "name": "Natron 100 g, Dr Oetker",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/28123-dr-oetker-natron/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Snacksgulrot Norge 200 g",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 29.3,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/65574-snacksgulrot-norge/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 29.3
+        }
+      ]
+    },
+    {
+      "name": "Tyrkisk Lettyoghurt 3,5% 1 kg, Salakis",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 68.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/70259-salakis-salakis-tyrkisk-lettyoghurt-35-1-kg/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 68.9
+        }
+      ]
+    },
+    {
+      "name": "Våtservietter baby 72 stk, Prima",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 12.2,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/8636-prima-vatservietter-baby/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 12.2
+        }
+      ]
+    },
+    {
+      "name": "Fryst Tynnribbe fra Sveen Gård, Rutet svor, ca. 3 kg, Brødr Ringstad",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 534.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/54237-brodr-ringstad-fryst-tynnribbe-fra-sveen-gard-rute/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 534.9
+        }
+      ]
+    },
+    {
+      "name": "Peiskubbe 4 stk, 1 pk, Fibra Flame",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 120.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/23677-fibra-flame-peiskubbe-4-stk/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 120.0
+        }
+      ]
+    },
+    {
+      "name": "Modern House muffinsformer i papir 30 stk, 3 farger, 1 stk, Bayk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 99.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/70300-bayk-modern-house-muffinsformer-i-papir-30-stk-3-f/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 99.9
+        }
+      ]
+    },
+    {
+      "name": "Kålrotstappe 500 g, FERDIG PREPPA",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 56.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/68338-ferdig-preppa-kalrotstappe/",
+      "first_seen": "2026-12-26T20:46:34.753496+00:00",
+      "last_seen": "2026-12-26T20:46:34.753496+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:46:34.753496+00:00",
+          "price": 56.0
+        }
+      ]
     }
   ],
   "sweden": [
