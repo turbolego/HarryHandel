@@ -87197,6 +87197,63 @@
           "price": 25.5
         }
       ]
+    },
+    {
+      "name": "Isbergsallat Eko Klass 1 Danmark ca 550g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:14:21.770796+00:00",
+      "last_seen": "2026-12-26T23:14:21.770796+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:14:21.770796+00:00",
+          "price": 31.9
+        }
+      ]
+    },
+    {
+      "name": "Sallat Sweet Heart Gem 3-pack Klass 1 Sverige 240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:14:21.770796+00:00",
+      "last_seen": "2026-12-26T23:14:21.770796+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:14:21.770796+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Ärtskott Skörda Hemma 75g Klass 1 Danmark",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:14:21.770796+00:00",
+      "last_seen": "2026-12-26T23:14:21.770796+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:14:21.770796+00:00",
+          "price": 26.9
+        }
+      ]
     }
   ]
 }
