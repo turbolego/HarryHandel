@@ -17736,6 +17736,533 @@
       ],
       "unit": "kg",
       "price_per_kg": 179.0
+    },
+    {
+      "name": "Pærer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 33.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/497-paerer-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 33.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 33.0
+    },
+    {
+      "name": "Agurk stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/7264-agurk-stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Tomater pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 60.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/3017-tomater-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 60.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 60.0
+    },
+    {
+      "name": "Brokkoli Stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/3155-brokkoli-stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Gulrot Beger 750g",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Isbergsalat stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/3161-isbergsalat-stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Crispi Salat stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 38.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/11529-crispi-salat-stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 38.9
+        }
+      ]
+    },
+    {
+      "name": "Gul Løk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 22.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/11493-gul-lok-strompe-2stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Rødløk Strømpe 2stk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 28.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/11495-rodlok-strompe-2stk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Bananer pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 30.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/544-bananer-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 30.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 30.0
+    },
+    {
+      "name": "Klementiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 25.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/530-klementiner-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 25.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 25.0
+    },
+    {
+      "name": "Avokado 2pk",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 44.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/3840-avokado-2pk",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Sitron pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 53.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/522-sitron-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 53.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 53.0
+    },
+    {
+      "name": "Lime pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 106.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/2949-lime-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 106.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 106.0
+    },
+    {
+      "name": "Epler Røde pr kg",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 46.0,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/516-epler-rode-pr-kg",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 46.0
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 46.0
+    },
+    {
+      "name": "Druer Grønne Beger 500g Bama",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 45.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/2557-druer-gronne-beger-500g-bama",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 45.9
+        }
+      ]
+    },
+    {
+      "name": "Røde druer 500g",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 47.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/25250-rode-druer-500g",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 47.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 1,0% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 37.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10353-lettmelk-1-0-1-75l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Q",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 32.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/13078-lettmelk-0-5-1-75l-q",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 38.5,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10352-lettmelk-0-5-1-75l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 21.7,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10357-lettmelk-0-5-1l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 21.7
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 1,0% 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 21.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10356-lettmelk-1-0-1l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 26.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10348-helmelk-1l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 26.9
+        }
+      ]
+    },
+    {
+      "name": "Helmelk 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 42.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10519-helmelk-1-75l-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 42.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 21.6,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/13070-lettmelk-0-5-1l-q",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 21.6
+        }
+      ]
+    },
+    {
+      "name": "Sjokomelk 250ml Tine",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 10.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/10483-sjokomelk-250ml-tine",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 10.9
+        }
+      ]
+    },
+    {
+      "name": "Sjokolademelk 1l Q",
+      "category": "sesum",
+      "stores": [
+        "Coop Mega"
+      ],
+      "price": 35.9,
+      "currency": "NOK",
+      "market": "coop-mega-no",
+      "url": "https://www.sesum.no/produkt/13079-sjokolademelk-1l-q",
+      "first_seen": "2026-12-26T20:39:50.769213+00:00",
+      "last_seen": "2026-12-26T20:39:50.769213+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:39:50.769213+00:00",
+          "price": 35.9
+        }
+      ]
     }
   ],
   "sweden": [
