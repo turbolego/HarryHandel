@@ -86076,6 +86076,215 @@
           "price": 47.95
         }
       ]
+    },
+    {
+      "name": "Kräftstjärtar Handskalade Kosterfiskarn 420/240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "Kräftstjärtar Coop 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Västerbottensost 14 Mån 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 178.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 178.5
+        }
+      ]
+    },
+    {
+      "name": "Västerbottenost Gourmetbit 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 63.5
+        }
+      ]
+    },
+    {
+      "name": "Västerbottenost 33% 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 256.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 256.0
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Västerbotten 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Riven Ost Västerbotten 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Dillfrö Santa Maria 37g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Abisko Norrmejerier 470g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 78.95
+        }
+      ]
+    },
+    {
+      "name": "Höga Kusten Norrmejerier 470g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 78.95
+        }
+      ]
+    },
+    {
+      "name": "Dressing Rhode Island Eriks Såser 255ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:01.795345+00:00",
+      "last_seen": "2026-12-26T23:06:01.795345+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:01.795345+00:00",
+          "price": 31.71
+        }
+      ]
     }
   ]
 }
