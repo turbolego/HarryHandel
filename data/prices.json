@@ -67969,6 +67969,462 @@
           "price": 71.95
         }
       ]
+    },
+    {
+      "name": "Mjölkchoklad Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Kexchoklad Mini Cloetta 156g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Bubblig Marabou 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Havssalt Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Kexchoklad Minirutor Cloetta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Drömkrisp Marabou 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Havssalt Eko Änglamark 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Schweizernöt Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Center Rulle Cloetta 78g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Plopp Mini Cloetta 158g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Dukat Marabou 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Plopp Cloetta 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Apelsinkrokant Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Tuc Marabou 87g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Pistage & havssalt Eko Änglamark 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Sportlunch Cloetta 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Oreo Marabou 92g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Polly Blå Cloetta 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Vit Choklad Marabou 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Kexchoklad Cloetta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Daim Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Mörk choklad 85% Eko Änglamark 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Frukt & mandel Marabou 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Choklad Oreo Marabou 37g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:00:07.381250+00:00",
+      "last_seen": "2026-12-26T22:00:07.381250+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:00:07.381250+00:00",
+          "price": 9.95
+        }
+      ]
     }
   ]
 }
