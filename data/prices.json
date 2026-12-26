@@ -13762,20 +13762,24 @@
       "stores": [
         "Rema 1000"
       ],
-      "price": 36.9,
+      "price": 34.9,
       "currency": "NOK",
       "market": "rema-catalog-norway",
       "url": "https://www.sesum.no/produkt/497-paerer-pr-kg",
       "first_seen": "2026-12-26T20:28:33.328606+00:00",
-      "last_seen": "2026-12-26T20:28:33.328606+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
       "history": [
         {
           "date": "2026-12-26T20:28:33.328606+00:00",
           "price": 36.9
+        },
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 34.9
         }
       ],
       "unit": "kg",
-      "price_per_kg": 36.9
+      "price_per_kg": 34.9
     },
     {
       "name": "Helmelk 1l Tine",
@@ -13812,6 +13816,124 @@
         {
           "date": "2026-12-26T20:28:33.328606+00:00",
           "price": 19.3
+        }
+      ]
+    },
+    {
+      "name": "Epler Røde pr kg",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/516-epler-rode-pr-kg",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 34.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 34.9
+    },
+    {
+      "name": "Avokado stk",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 36.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/11380-avokado-stk",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 36.9
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 36.9
+    },
+    {
+      "name": "Lettmelk 1,0% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10353-lettmelk-1-0-1-75l-tine",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Q",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/13078-lettmelk-0-5-1-75l-q",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1,75l Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.2,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10352-lettmelk-0-5-1-75l-tine",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 19.2
+        }
+      ]
+    },
+    {
+      "name": "Lettmelk 0,5% 1l Tine",
+      "category": "sesum",
+      "stores": [
+        "Rema 1000"
+      ],
+      "price": 19.4,
+      "currency": "NOK",
+      "market": "rema-catalog-norway",
+      "url": "https://www.sesum.no/produkt/10357-lettmelk-0-5-1l-tine",
+      "first_seen": "2026-12-26T20:29:14.847248+00:00",
+      "last_seen": "2026-12-26T20:29:14.847248+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:29:14.847248+00:00",
+          "price": 19.4
         }
       ]
     }
