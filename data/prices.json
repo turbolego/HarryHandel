@@ -83359,6 +83359,63 @@
           "price": 32.95
         }
       ]
+    },
+    {
+      "name": "Dressing French Hot Dog Kavli 230g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:51:12.271342+00:00",
+      "last_seen": "2026-12-26T22:51:12.271342+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:51:12.271342+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd French Hot Dog 3-pack Korvbrödsbagarn 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:51:12.271342+00:00",
+      "last_seen": "2026-12-26T22:51:12.271342+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:51:12.271342+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Dressing French Hotdog Caj P 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:51:12.271342+00:00",
+      "last_seen": "2026-12-26T22:51:12.271342+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:51:12.271342+00:00",
+          "price": 26.45
+        }
+      ]
     }
   ]
 }
