@@ -73764,6 +73764,424 @@
           "price": 25.51
         }
       ]
+    },
+    {
+      "name": "Smör Normalsaltat Svenskt Smör från Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Normalsaltat 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat Eko Svenskt Smör från Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 88.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Osaltat Svenskt Smör från Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Smör Extrasaltat Svenskt Smör från Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Extrasaltat 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat Svenskt Smör från Arla 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Bregott Havssalt Smör & raps 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 49.5
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat Eko Svenskt Smör från Arla 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 50.51
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Normalsaltat 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 69.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Osaltat Svenskt Smör från Arla 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Smörstav Normalsaltat Svenskt Smör från Arla 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Normalsaltat Eko 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat VALIO 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Mellan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat VALIO 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Bregott Smör & raps Mellan Eko 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 61.5
+        }
+      ]
+    },
+    {
+      "name": "Smör Normalsaltat Eko Änglamark 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 64.8
+        }
+      ]
+    },
+    {
+      "name": "Smör Osaltat VALIO 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Bregott Mellan 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 65.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Extrasaltat Valio 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Gårdsgoda Normalsaltat Valio 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:13:25.045050+00:00",
+      "last_seen": "2026-12-26T22:13:25.045050+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:13:25.045050+00:00",
+          "price": 45.95
+        }
+      ]
     }
   ]
 }
