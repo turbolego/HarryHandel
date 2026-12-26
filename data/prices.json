@@ -78913,6 +78913,253 @@
           "price": 24.9
         }
       ]
+    },
+    {
+      "name": "Nötfärs 12% Smak av Gotland 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 139.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 139.0
+        }
+      ]
+    },
+    {
+      "name": "Gorgonzola Intenso Galbani 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Gorgonzola Cremoso Galbani 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb 0,8% Coop 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 14.35
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Päron & vanilj 0,8% Coop 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 14.35
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Björnbär & hallon 0,8% Coop 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 14.35
+        }
+      ]
+    },
+    {
+      "name": "Skärgårdstofu Tångcaviar Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Senapstofu Dill Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Tortellini Spenat & ricotta Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Linguini bolognese Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Pasta Mozzarella & körsbärstomat Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Lövbiff av fransyska Coop 950g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 170.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 170.05
+        }
+      ]
+    },
+    {
+      "name": "Melon Galia Klass 1 Brasilien 950g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.91,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:30:37.133998+00:00",
+      "last_seen": "2026-12-26T22:30:37.133998+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:30:37.133998+00:00",
+          "price": 18.91
+        }
+      ]
     }
   ]
 }
