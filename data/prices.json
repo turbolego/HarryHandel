@@ -85810,6 +85810,272 @@
           "price": 65.95
         }
       ]
+    },
+    {
+      "name": "Räkor Handskalade Kosterfiskarn 420/240g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "Räkor Skalade M Royal Greenland 4x100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 75.0
+        }
+      ]
+    },
+    {
+      "name": "Räkor i lake Coop 680/350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 89.7
+        }
+      ]
+    },
+    {
+      "name": "Räkor med skal L Royal Greenland 700g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 108.84
+        }
+      ]
+    },
+    {
+      "name": "Räkor i lake L Coop 350/170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 43.5
+        }
+      ]
+    },
+    {
+      "name": "Räkor L 70/90 Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Räkor i lake Coop 800/400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 67.08
+        }
+      ]
+    },
+    {
+      "name": "Räkor Skalade L Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Räkor Handskalade Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 103.0
+        }
+      ]
+    },
+    {
+      "name": "Räkor Med Skal M 90/120 Royal Greenland 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 50.11
+        }
+      ]
+    },
+    {
+      "name": "Räkor Handskalade Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 75.95
+        }
+      ]
+    },
+    {
+      "name": "Majonnäs Äkta Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Räkor Vannamei Kokta & Skalade Poseidon 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 91.8
+        }
+      ]
+    },
+    {
+      "name": "Räkor i lake Coop 350/170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:05:09.076367+00:00",
+      "last_seen": "2026-12-26T23:05:09.076367+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:05:09.076367+00:00",
+          "price": 47.95
+        }
+      ]
     }
   ]
 }
