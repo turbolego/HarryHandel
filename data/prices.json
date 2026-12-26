@@ -69337,6 +69337,462 @@
           "price": 24.95
         }
       ]
+    },
+    {
+      "name": "Pasta Amorosi Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Gnocchi Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Farfalle Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Pappardelle Zeta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Tagliatelle med ägg Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Tagliatelle Zeta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Fettuccine Zeta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Pappardelle Garofalo 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Pasta Ruote Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Tortellini Ost Barilla 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Pasta Tortellini Ost & skinka Barilla 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Pasta Mezze Maniche Zeta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Pasta Fusilli Tricolore Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Kikärtspasta Eko Kung Markatta 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Pasta Radiatori Zeta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Pasta Penne Rigate Zeta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Rigatoni Mino 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta Fusilli Zeta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Pasta Strozzapreti Zeta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Rigatoni Rummo 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Casarecce Rummo 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Fusilli Rummo 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Risoni Zeta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Mezzi Rigatoni Rummo 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:03:02.899907+00:00",
+      "last_seen": "2026-12-26T22:03:02.899907+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:03:02.899907+00:00",
+          "price": 27.5
+        }
+      ]
     }
   ]
 }
