@@ -1317,6 +1317,27 @@ class NarbutikkenTilbudScraper(PriceScraper):
                     products.append(item)
                 except Exception as e:
                     print(f"Warning: Failed to parse Nærbutikken offer: {e}")
+        if not products:
+            cache = Path(__file__).resolve().parent.parent.parent / "data/narbutikken-offers.json"
+            if cache.exists():
+                cached = json.loads(cache.read_text(encoding="utf-8"))
+                for o in cached:
+                    item: Dict[str, Any] = {
+                        "name": o.get("name") or f"Offer {o.get('id', '')}",
+                        "category": "kampanje",
+                        "stores": ["Nærbutikken"],
+                        "price": o["price"],
+                        "currency": "NOK",
+                        "unit": "per item",
+                        "market": "narbutikken-no",
+                        "url": o.get("url") or "",
+                    }
+                    if o.get("original_price") is not None:
+                        item["original_price"] = o["original_price"]
+                    if o.get("id"):
+                        item["offer_id"] = o["id"]
+                    products.append(item)
+                print(f"  Playwright returned 0; using {len(products)} cached Nærbutikken offers")
         print(f"  {len(products)} Nærbutikken offers parsed")
         return products
 
