@@ -80946,6 +80946,291 @@
           "price": 29.81
         }
       ]
+    },
+    {
+      "name": "Bacon Andersson & Tillman 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 41.45
+        }
+      ]
+    },
+    {
+      "name": "Bacon 3-pack Scan 3x140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk Skivat TULIP 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 126.82
+        }
+      ]
+    },
+    {
+      "name": "Bacon Tärnat Majesty 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 62.42
+        }
+      ]
+    },
+    {
+      "name": "Bacon Extrarökt Scan 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Bacon Tärnat Scan 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Bacon Miniskivat Scan 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk Skivat TULIP 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Bacon Scan 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Bacon Eko Scan 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Bacon Eko TULIP 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Bacon Björk & alspånsrökt Scan 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Bacon 3-pack Xtra 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Pancetta Rökt Tärnad TULIP 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Bacontärningar Ojämna Pärsons 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:43:22.487472+00:00",
+      "last_seen": "2026-12-26T22:43:22.487472+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:43:22.487472+00:00",
+          "price": 30.24
+        }
+      ]
     }
   ]
 }
