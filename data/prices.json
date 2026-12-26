@@ -94664,6 +94664,443 @@
           "price": 37.95
         }
       ]
+    },
+    {
+      "name": "Skinkost Kavli 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Ädelost Päron Kavli 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Baconost Kavli 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Ostkuber Naturell 24-pack La Vache qui rit 24st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Skinka Lyckans Ost 320g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Räkor Lyckans Ost 320g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Bacon Lyckans Ost 320g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Mjukost The Laughing Cow 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Ostkuber Tomat, grönpeppar & skinka 24-pack La Vache qui rit 24st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Hushåll Fjällbrynt 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 35.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Räkor Fjällbrynt 330g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 35.5
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Plantbaserad Philadelphia 145g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Saint Agur Creme St Agur 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Creamy Garlic & Herbs Violife 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Cheez Dippers 5-pack Den skrattande kon 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Smältost 8-pack Kir 144g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Spicy Tuna Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukost Spicy Pepper Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Baconost Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Räkost Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Salamiost Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Rökt Renost Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Skinkost Fjällbrynt 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:43:04.637541+00:00",
+      "last_seen": "2026-12-26T23:43:04.637541+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:43:04.637541+00:00",
+          "price": 31.5
+        }
+      ]
     }
   ]
 }
