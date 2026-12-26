@@ -67095,6 +67095,443 @@
           "price": 18.88
         }
       ]
+    },
+    {
+      "name": "Torskryggfilé 3-pack Royal Greenland 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 159.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 159.95
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé 4-pack Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 115.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 115.0
+        }
+      ]
+    },
+    {
+      "name": "Fiskgratäng Räksås Coop 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 28.78
+        }
+      ]
+    },
+    {
+      "name": "Crispy Fish Coop 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Fusilli Lax & spenat Coop 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Torsk Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 78.51
+        }
+      ]
+    },
+    {
+      "name": "Alaska Pollock 4-pack Xtra 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Fiskpinnar Findus 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 40.22
+        }
+      ]
+    },
+    {
+      "name": "Fiskgratäng Dillsås Coop 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 28.78
+        }
+      ]
+    },
+    {
+      "name": "Fish & Crisp Gourmetfiléer Findus 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Fiskpinnar Findus 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Fisk Nuggets Findus 490g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 59.58
+        }
+      ]
+    },
+    {
+      "name": "Fiskbullar Hummersås Abba 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Fish & Chips Dagens 340g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Stillahavspättafilé Sprödbakad Compass 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 71.88
+        }
+      ]
+    },
+    {
+      "name": "Torskfiléer i bitar Royal Greenland 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Fisk nuggets Coop 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé Eko Änglamark 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 80.87
+        }
+      ]
+    },
+    {
+      "name": "Torskrygg 4-pack Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 165.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 165.62
+        }
+      ]
+    },
+    {
+      "name": "Laxbullar Hummersås Abba 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Torskfilé Sprödbakad Coop 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 63.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Frasiga Fiskfiléer Findus 340g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 54.42
+        }
+      ]
+    },
+    {
+      "name": "Ansjovis Filéer Grebbestads 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:58:17.320305+00:00",
+      "last_seen": "2026-12-26T21:58:17.320305+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:58:17.320305+00:00",
+          "price": 34.97
+        }
+      ]
     }
   ]
 }
