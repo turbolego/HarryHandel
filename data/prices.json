@@ -97951,6 +97951,424 @@
           "price": 54.4
         }
       ]
+    },
+    {
+      "name": "Ädelost Special 45% Kvibille 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Danablu Extra Creamy Castello 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Bavaria Blu Classic Blue Bergader 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 31.98
+        }
+      ]
+    },
+    {
+      "name": "Gorgonzola Select Dolce Falbygdens 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 47.8
+        }
+      ]
+    },
+    {
+      "name": "Ost Saint Agur Engelmanns 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 71.05
+        }
+      ]
+    },
+    {
+      "name": "Ostbricka Våra Favoriter Falbygdens 340g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 125.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 125.0
+        }
+      ]
+    },
+    {
+      "name": "Blåmögelost Organic blue Eko Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Blåmögelost Blue Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Saint Agur St Agur 115g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Blåmögelost Ädel 30% Kvibille 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Blåmögelost Ädel grädd 36% Kvibille 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Danablu Grädd 60% ST. CLEMENS 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Ädelost Danablu ST. CLEMENS 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Bavaria Blu Tasty Blue Bergader 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Bavaria Blu Rich & creamy Bergader 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Kaltbach Creamy Caseus Deli Ca 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 63.74
+        }
+      ]
+    },
+    {
+      "name": "Delice De Bourgogne CASEUS DELI Ca 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 48.13
+        }
+      ]
+    },
+    {
+      "name": "Brie PACKERS BRAND 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Saint Agur St Agur 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 69.85
+        }
+      ]
+    },
+    {
+      "name": "Getost Soignon 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Getost Bredbar Naturell Soignon 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Getost Bredbar Honung Soignon 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:49:10.343846+00:00",
+      "last_seen": "2026-12-26T23:49:10.343846+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:49:10.343846+00:00",
+          "price": 31.71
+        }
+      ]
     }
   ]
 }
