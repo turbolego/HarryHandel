@@ -91852,6 +91852,386 @@
           "price": 104.3
         }
       ]
+    },
+    {
+      "name": "Herrgård Mager 12 mån Allerum 675g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 89.0
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost Mild Coop 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 107.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 107.23
+        }
+      ]
+    },
+    {
+      "name": "Gouda Medium Mature 30% Castello 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 71.58
+        }
+      ]
+    },
+    {
+      "name": "Präst 31% Mellanlagrad Norrmejerier 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Präst 35% Allerum 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 75.5
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Mild Norrmejerier 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Gouda Skivor Goda Ostar 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Präst 35% Lagrad Skivad Allerum 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 44.5
+        }
+      ]
+    },
+    {
+      "name": "Ost Familjefavoriter Edamer Arla 500g Medlemspris",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Mild Skivad Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Präst Mager Mellanlagrad Skånemejerier 675g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 89.5
+        }
+      ]
+    },
+    {
+      "name": "Sture Gräddost Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Ost Familjefavoriter Jämtgård Arla 1200g Medlemspris",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 94.8
+        }
+      ]
+    },
+    {
+      "name": "Präst 18 Mån Allerum 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 80.5
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Allerum 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 75.5
+        }
+      ]
+    },
+    {
+      "name": "Edamer 24% Skivad Xtra 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 72.95
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost Skivad COOP 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Skivad ost Familjefavoriter Port Salut Arla 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 45.5
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Skivad Allerum 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 44.5
+        }
+      ]
+    },
+    {
+      "name": "Skivad ost Familjefavoriter Gräddis Arla 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:37:47.548432+00:00",
+      "last_seen": "2026-12-26T23:37:47.548432+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:37:47.548432+00:00",
+          "price": 45.5
+        }
+      ]
     }
   ]
 }
