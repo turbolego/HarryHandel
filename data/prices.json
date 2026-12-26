@@ -86722,6 +86722,120 @@
           "price": 15.9
         }
       ]
+    },
+    {
+      "name": "Morötter Klass 1 Sverige ca 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 11.9
+        }
+      ]
+    },
+    {
+      "name": "Juice Morot Kung Markatta 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 58.1
+        }
+      ]
+    },
+    {
+      "name": "Carrot wheels 9 Mån Eko SEMPER 15g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Soppa Kyckling morot Felix 475g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Legymsallad RYDBERGS 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Majonnäs Smörgåspickles Kavli 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:10:50.392176+00:00",
+      "last_seen": "2026-12-26T23:10:50.392176+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:10:50.392176+00:00",
+          "price": 33.08
+        }
+      ]
     }
   ]
 }
