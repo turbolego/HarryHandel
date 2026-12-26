@@ -82656,6 +82656,215 @@
           "price": 255.48
         }
       ]
+    },
+    {
+      "name": "Pulled Pork COOP 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Hamburgare Hot Pork Sibylla 540g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 53.95
+        }
+      ]
+    },
+    {
+      "name": "Coleslaw Vitkål & morötter Rydbergs 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Grillolja Vitlök Santa Maria 270ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Grillolja Chili Santa Maria 270ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Five Spices Chinese Style Santa Maria 37g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Senap Mango & habanero Johnny's 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Smokey Cornslaw Rydbergs 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Gyoza Dumplings Kimchi & pork Coop 320g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Barbecuesås Roasted garlic Santa Maria 325g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Chinese BBQ Pork NOM 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:06.437044+00:00",
+      "last_seen": "2026-12-26T22:49:06.437044+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:06.437044+00:00",
+          "price": 78.95
+        }
+      ]
     }
   ]
 }
