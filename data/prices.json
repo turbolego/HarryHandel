@@ -88071,6 +88071,329 @@
           "price": 41.6
         }
       ]
+    },
+    {
+      "name": "Linfrön Eko Änglamark 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön Risenta 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Eko Änglamark 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Vallmofrön Risenta 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 60.5
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön Kung Markatta 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 63.66
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Oskalade Risenta 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 34.42
+        }
+      ]
+    },
+    {
+      "name": "Knäckebröd 100 Frön & havssalt Wasa 490g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Skalade Risenta 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Linfrön Hela Risenta 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Solrosbröd Eko Kung Markatta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Pumpafrön Eko Chelsie's 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Svarta Risenta 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Hampafrön Eko Chelsie's 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 63.95
+        }
+      ]
+    },
+    {
+      "name": "Trekantsknäcke Frön & Havssalt Leksands Knäckebröd 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön Eko Chelsie's 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 42.95
+        }
+      ]
+    },
+    {
+      "name": "Bröd Chia God Hatting 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Linfrön Kung Markatta 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:18:55.295146+00:00",
+      "last_seen": "2026-12-26T23:18:55.295146+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:18:55.295146+00:00",
+          "price": 66.2
+        }
+      ]
     }
   ]
 }
