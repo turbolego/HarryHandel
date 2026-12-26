@@ -80471,6 +80471,234 @@
           "price": 23.61
         }
       ]
+    },
+    {
+      "name": "Falukorv I Bit Andersson & Tillman 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 56.22
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Andersson & Tillman 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 75.67
+        }
+      ]
+    },
+    {
+      "name": "Lantkorv Scan 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Ring Lithells 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Gustafsring Gustafskorv 650g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 97.89
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Gourmet Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Extrarökt Scan 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Stekkorv Kyckling Coop 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 36.98
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Coop 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Middagskorv Xtra 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Middagskorv Kyckling Kronfågel 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:40:36.528893+00:00",
+      "last_seen": "2026-12-26T22:40:36.528893+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:40:36.528893+00:00",
+          "price": 47.43
+        }
+      ]
     }
   ]
 }
