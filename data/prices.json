@@ -74524,6 +74524,462 @@
           "price": 29.9
         }
       ]
+    },
+    {
+      "name": "Oregano Santa Maria 30g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Grillkrydda Santa Maria 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Salladskrydda Santa Maria 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Pizzakrydda Santa Maria 57g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 56.5
+        }
+      ]
+    },
+    {
+      "name": "Allroundkrydda Santa Maria 394g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Kanel Malen Santa Maria 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Chili Flakes Red Hot Santa Maria 28g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Paprikapulver Santa Maria 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 74.5
+        }
+      ]
+    },
+    {
+      "name": "Citronjuice Coop 200ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Svartpeppar Grovmalen Santa Maria 217g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 79.95
+        }
+      ]
+    },
+    {
+      "name": "Gräslök Santa Maria 3g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Persillade Santa Maria 51g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Köttbuljong 12-pack Knorr 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Oregano Santa Maria 9g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Citronpeppar Santa Maria 55g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlökspulver Santa Maria 49g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Cajun Santa Maria 34g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Kardemumma Malen Santa Maria 28g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Limejuice Coop 200ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Vitlökspeppar Santa Maria 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Curry Santa Maria 34g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Muskotnöt Malen Santa Maria 35g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Vitlök Finhackad Santa Maria 44g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkrydda Vitlök & Örter Santa Maria 87g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:16:49.527604+00:00",
+      "last_seen": "2026-12-26T22:16:49.527604+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:16:49.527604+00:00",
+          "price": 31.5
+        }
+      ]
     }
   ]
 }
