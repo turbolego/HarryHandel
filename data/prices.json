@@ -20828,6 +20828,291 @@
           "price": 56.0
         }
       ]
+    },
+    {
+      "name": "Medisterdeig 400 g, Strøm-Larsen",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 66.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/68388-strom-larsen-medisterdeig/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 66.9
+        }
+      ]
+    },
+    {
+      "name": "Tofu naturell Økologisk 270 g, Helios",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 50.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/17254-helios-tofu-naturell-okologisk/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 50.9
+        }
+      ]
+    },
+    {
+      "name": "Knuste tomater Polpa 400 g, Mutti",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 25.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/9860-mutti-knuste-tomater-polpa/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 25.9
+        }
+      ]
+    },
+    {
+      "name": "Grovhakkede tomater 400 g, R",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 9.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/8474-r-grovhakkede-tomater/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Riskrem med jordbærsaus 135 g, KOS",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 17.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/30339-kos-riskrem-med-jordbaersaus/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Stratos Storplate 150 g, Nidar",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 32.2,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/281-nidar-stratos-storplate/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 32.2
+        }
+      ]
+    },
+    {
+      "name": "Karve 20 g, Toro",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 11.39,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/6112-toro-karve/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 11.39
+        }
+      ]
+    },
+    {
+      "name": "Frisider eple 75 cl, Gardsbrenneriet",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 75.12,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/68138-gardsbrenneriet-frisider-eple/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 75.12
+        }
+      ]
+    },
+    {
+      "name": "Familiens fiskegrateng MSC 1 kg, FINDUS",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 80.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/16188-findus-familiens-fiskegrateng-msc/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 80.5
+        }
+      ]
+    },
+    {
+      "name": "Liten Agurk Vår laveste pris Klasse 2, Norge, 1 stk",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 28.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/26941-liten-agurk-var-laveste-pris-klasse-2-norge/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Parmigiano Reggiano Sticks Maks 10 per kunde, Lagret 12 mnd, 125 g, Delivida",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 62.5,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/63604-delivida-parmigiano-reggiano-sticks-lagret-12-mnd/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Ingefær Malt 15 g, Toro",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 12.07,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/6160-toro-ingefaer-malt/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 12.07
+        }
+      ]
+    },
+    {
+      "name": "Avfallspose med håndtak 15 l, 25 stk, R",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 18.9,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/69967-r-avfallspose-med-handtak-15-l/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Olden Frisk Eple Med Kullsyre 1,25 l, Olden",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 37.8,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/21814-olden-olden-frisk-eple-med-kullsyre/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 37.8
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt vanilje, skogsbær, jordbær og melon Partivare 1 kg, TINE Partivare",
+      "category": "oda",
+      "stores": [
+        "Oda"
+      ],
+      "price": 37.0,
+      "currency": "NOK",
+      "market": "kassal-oda_no",
+      "url": "https://oda.com/no/products/38498-tine-yoghurt-vanilje-skogsbaer-jordbaer-og-melon-p/",
+      "first_seen": "2026-12-26T20:48:14.136023+00:00",
+      "last_seen": "2026-12-26T20:48:14.136023+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:48:14.136023+00:00",
+          "price": 37.0
+        }
+      ]
     }
   ],
   "sweden": [
