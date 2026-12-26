@@ -21854,6 +21854,424 @@
           "price": 249.0
         }
       ]
+    },
+    {
+      "name": "Samyang Buldak Carbonara 5-pack 650g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 139.9,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/samyang-carbonara-5-pack-650g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 139.9
+        }
+      ]
+    },
+    {
+      "name": "Samyang Buldak Cheese 5-pack 700g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 139.9,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/samyang-cheese-5-pack-700g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 139.9
+        }
+      ]
+    },
+    {
+      "name": "Kewpie Majones 500ml",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 89.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/kewpie-mayonnaise-500ml",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 89.91
+        }
+      ]
+    },
+    {
+      "name": "Samyang Buldak Saus 200g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/samyang-buldak-sauce-165ml",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Oreo Wafer Roll Chocolate 54g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 29.61,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/oreo-wafer-roll-chocolate-54g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 29.61
+        }
+      ]
+    },
+    {
+      "name": "Samyang 2X-Spicy Buldak Saus 200g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 69.9,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/samyang-x-spicy-buldak-sauce-165ml",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 69.9
+        }
+      ]
+    },
+    {
+      "name": "Nongshim Tomyum 5-pack 615g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 107.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/nongshim-tomyum-5-pack-615g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 107.91
+        }
+      ]
+    },
+    {
+      "name": "Glico Collon Strawberry 46g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 20.61,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/glico-collon-strawberry-flavour-46g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Glico Collon Chocolate 46g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 20.61,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/glico-collon-chocolate-flavour-46g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Surasang Spicy Cabbage Kimchi 215g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 44.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/surasang-spicy-cabbage-kimchi-215g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 44.91
+        }
+      ]
+    },
+    {
+      "name": "Sweet Story Dubai Chocolate Spread 100g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 62.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/sweet-story-dubai-chococolate-spread-100g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 62.91
+        }
+      ]
+    },
+    {
+      "name": "Lee Kum Kee Black Pepper Sauce 350g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 49.41,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/lkk-black-pepper-sauce-350g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 49.41
+        }
+      ]
+    },
+    {
+      "name": "Mama Risnudler Tom Yam Vermicelli 55g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 8.01,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/mama-rice-vermicelli-tom-yam-55g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 8.01
+        }
+      ]
+    },
+    {
+      "name": "Mama Chand Nudler Klar Suppe 55g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 8.01,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/mama-inst-chand-noodles-clear-soup-55g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 8.01
+        }
+      ]
+    },
+    {
+      "name": "Kasugai Frutia Peach Gummy 107g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 40.41,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/kasugai-frutia-peach-gummy-candy-107g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 40.41
+        }
+      ]
+    },
+    {
+      "name": "Youniyimian Wide Sliced Noodles 410g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 53.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/youniyimian-wide-sliced-noodles-410g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 53.91
+        }
+      ]
+    },
+    {
+      "name": "The Han Kitchen Flaming Chicken Ramen 4-pack 552g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 89.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/the-han-kitchen-flaming-chicken-4-pack-552g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 89.91
+        }
+      ]
+    },
+    {
+      "name": "Garak Katsuo Udon Bowl 215g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 44.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/garak-katsuo-udon-bowl-215g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 44.91
+        }
+      ]
+    },
+    {
+      "name": "Kimbo Dumplingsaus Hvitløk 190ml",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 38.61,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/kimbo-dumpling-sauce-garlic-190ml",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 38.61
+        }
+      ]
+    },
+    {
+      "name": "Yuki & Love Taro Mochi 180g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 26.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/yuki-and-love-taro-mochi-180g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 26.91
+        }
+      ]
+    },
+    {
+      "name": "Garak Ramen Sjømat 4-pack 488g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 98.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/garak-seafood-ramen-4-pack-488g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 98.91
+        }
+      ]
+    },
+    {
+      "name": "Bibigo Tteokbokki Hot & Spicy 360g",
+      "category": "fudi",
+      "stores": [
+        "Fudi"
+      ],
+      "price": 53.91,
+      "currency": "NOK",
+      "market": "kassal-fudi",
+      "url": "https://fudi.no/products/bibigo-tteokbokki-hot-spicy-360g",
+      "first_seen": "2026-12-26T21:06:15.937966+00:00",
+      "last_seen": "2026-12-26T21:06:15.937966+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:06:15.937966+00:00",
+          "price": 53.91
+        }
+      ]
     }
   ],
   "sweden": [
