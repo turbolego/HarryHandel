@@ -80015,6 +80015,139 @@
           "price": 10.36
         }
       ]
+    },
+    {
+      "name": "Sardiner i tomatsås Coop 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Sardeller Zeta 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Sardellcrème Zeta 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Sardiner Delikatessrökta i rapsolja SARDINMÄSTARENS 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 20.78
+        }
+      ]
+    },
+    {
+      "name": "Makrill Strimlad i Tomatsås Xtra 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Makrill i Tomatsås Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Makrillfilé i Tomatsås Coop 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:38:46.414268+00:00",
+      "last_seen": "2026-12-26T22:38:46.414268+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:38:46.414268+00:00",
+          "price": 44.95
+        }
+      ]
     }
   ]
 }
