@@ -82865,6 +82865,272 @@
           "price": 78.95
         }
       ]
+    },
+    {
+      "name": "Torskryggfilé 3-pack Royal Greenland 375g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 159.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 159.95
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé 4-pack Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 115.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 115.0
+        }
+      ]
+    },
+    {
+      "name": "Fiskgratäng Räksås Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 53.0
+        }
+      ]
+    },
+    {
+      "name": "Crispy Fish Coop 480g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 91.0
+        }
+      ]
+    },
+    {
+      "name": "Fusilli Lax & spenat Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 59.0
+        }
+      ]
+    },
+    {
+      "name": "Torsk Coop 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 78.51
+        }
+      ]
+    },
+    {
+      "name": "Alaska Pollock 4-pack Xtra 400g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Fiskpinnar Findus 360g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 40.22
+        }
+      ]
+    },
+    {
+      "name": "Fiskgratäng Dillsås Coop 350g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 53.0
+        }
+      ]
+    },
+    {
+      "name": "Fish & Crisp Gourmetfiléer Findus 480g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Fiskpinnar Findus 750g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Fisk Nuggets Findus 490g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 59.58
+        }
+      ]
+    },
+    {
+      "name": "Fish & Chips Dagens 340g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Stillahavspättafilé Sprödbakad Compass 600g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:49:46.076883+00:00",
+      "last_seen": "2026-12-26T22:49:46.076883+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:49:46.076883+00:00",
+          "price": 71.88
+        }
+      ]
     }
   ]
 }
