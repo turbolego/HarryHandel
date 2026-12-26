@@ -1229,6 +1229,78 @@ class CoopScraper(PriceScraper):
         return products
 
 
+
+class NarbutikkenTilbudScraper(PriceScraper):
+    """Scrape Nærbutikken's weekly offer page (kundeavisogtilbud.no).
+
+    Nærbutikken has no online shop; its public product catalog is the weekly
+    offer list.  The page is JS-rendered; each offer link carries
+    data-offer-id / data-offer-name and old/current prices (NOK).  Two pages
+    cover the current 37 offers.
+    """
+
+    BASE = "https://www.kundeavisogtilbud.no"
+    PAGE = f"{BASE}/butikker/naerbutikken/tilbud"
+
+    def _fetch(self, url: str):
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=self.headless)
+            page = browser.new_page()
+            page.goto(url, wait_until="networkidle")
+            try:
+                page.wait_for_selector("a.js-offer-link-item", timeout=15000)
+            except Exception:
+                pass
+            html = page.content()
+            browser.close()
+            return BeautifulSoup(html, "html.parser")
+
+    def scrape(self) -> List[Dict[str, Any]]:
+        products: List[Dict[str, Any]] = []
+        seen: set = set()
+        for page_no in (1, 2):
+            url = self.PAGE if page_no == 1 else f"{self.PAGE}?page=2"
+            soup = self._fetch(url)
+            if not soup:
+                continue
+            for a in soup.select("a.js-offer-link-item"):
+                try:
+                    oid = (a.get("data-offer-id") or "").strip()
+                    name = (a.get("data-offer-name") or "").strip()
+                    text = a.get_text(" ", strip=True)
+                    prices = [
+                        float(x.replace(",", "."))
+                        for x in re.findall(r"(\d+[.,]\d{2})\s*kr", text, re.I)
+                    ]
+                    if not prices:
+                        continue
+                    price = prices[-1]
+                    old = prices[-2] if len(prices) >= 2 else None
+                    key = oid or (name, price)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    item: Dict[str, Any] = {
+                        "name": name or f"Offer {oid}".strip(),
+                        "category": "kampanje",
+                        "stores": ["Nærbutikken"],
+                        "price": price,
+                        "currency": "NOK",
+                        "unit": "per item",
+                        "market": "narbutikken-no",
+                        "url": a.get("href") or "",
+                    }
+                    if old is not None:
+                        item["original_price"] = old
+                    if oid:
+                        item["offer_id"] = oid
+                    products.append(item)
+                except Exception as e:
+                    print(f"Warning: Failed to parse Nærbutikken offer: {e}")
+        print(f"  {len(products)} Nærbutikken offers parsed")
+        return products
+
+
 def load_existing_data(output_path: Path) -> Dict[str, Any]:
     """Load existing price data from file."""
     if output_path.exists():
@@ -1945,6 +2017,11 @@ def main():
     coop_extra_products = coop_extra_scraper.scrape(catalog_id="2080")
     all_products["norway"].extend(coop_extra_products)
     print(f"  Found {len(coop_extra_products)} products from Coop Extra kundeavis")
+
+    print("Scraping Nærbutikken weekly offers...")
+    narbutikken_products = NarbutikkenTilbudScraper(headless=True).scrape()
+    all_products["norway"].extend(narbutikken_products)
+    print(f"  Found {len(narbutikken_products)} products from Nærbutikken tilbud")
 
     print("Scraping Kassal API (chain prices)...")
     kassal_products = KassalApiScraper().scrape()
