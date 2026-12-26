@@ -60502,6 +60502,139 @@
       "first_seen": "2026-12-26T16:07:53.676145",
       "last_seen": "2026-12-26T19:52:39.898022",
       "quantity": 1
+    },
+    {
+      "name": "Biffstrimlar, Danish Crown, färsk",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 149.95,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/biffstrimlar-danish-crown-farsk-14",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 149.95
+        }
+      ]
+    },
+    {
+      "name": "Malaco Påsar",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 33.0,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/malaco-pasar-2",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 33.0
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé, Guldfågeln, 2 kg, fryst",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 169.95,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/kycklingbrostfile-guldfageln-2-kg-fryst-8",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 169.95
+        }
+      ]
+    },
+    {
+      "name": "Estrella Snacks",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 23.98,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/estrella-snacks-4",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 23.98
+        }
+      ]
+    },
+    {
+      "name": "Brynild Supermix",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/brynild-supermix",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Konfiterade anklår, Dencon, 1350 g",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 179.95,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/konfiterade-anklar-dencon-1350-g-3",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 179.95
+        }
+      ]
+    },
+    {
+      "name": "Anthon Berg Fruit in Marzipan",
+      "category": "nordby",
+      "stores": [
+        "Nordby Supermarket"
+      ],
+      "price": 39.98,
+      "currency": "SEK",
+      "market": "nordby-sweden",
+      "url": "https://nordby.se/deal/anthon-berg-fruit-in-marzipan-2",
+      "first_seen": "2026-12-26T21:10:42.561186+00:00",
+      "last_seen": "2026-12-26T21:10:42.561186+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:10:42.561186+00:00",
+          "price": 39.98
+        }
+      ]
     }
   ]
 }
