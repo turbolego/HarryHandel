@@ -26186,6 +26186,63 @@
           "price": 32.8
         }
       ]
+    },
+    {
+      "name": "Nordisk rosenkål",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud",
+      "first_seen": "2026-12-26T21:42:01.874888+00:00",
+      "last_seen": "2026-12-26T21:42:01.874888+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:42:01.874888+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Maeldspoteter",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 29.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud",
+      "first_seen": "2026-12-26T21:42:01.874888+00:00",
+      "last_seen": "2026-12-26T21:42:01.874888+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:42:01.874888+00:00",
+          "price": 29.9
+        }
+      ]
+    },
+    {
+      "name": "Maarud potetgull",
+      "category": "matkroken",
+      "stores": [
+        "Matkroken"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "matkroken-no",
+      "url": "https://www.kundeavisogtilbud.no/butikker/matkroken/tilbud",
+      "first_seen": "2026-12-26T21:42:01.874888+00:00",
+      "last_seen": "2026-12-26T21:42:01.874888+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:42:01.874888+00:00",
+          "price": 34.9
+        }
+      ]
     }
   ],
   "sweden": [
