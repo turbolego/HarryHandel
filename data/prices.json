@@ -67532,6 +67532,443 @@
           "price": 34.97
         }
       ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanmörk Gran Dia Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanmörk Svea Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Extra Mörk Franskrost Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Brazil Single Origin Löfbergs 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 74.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Extra Mörkrost Festivita Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mörkrost Wanyama Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Presskaffe Mörkrost Pressiado Arvid Nordquist 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Löfbergs 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 68.95
+        }
+      ]
+    },
+    {
+      "name": "Kaffe Presso Mellanrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Ebony Mörkrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Kraft Extra mörkrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Qualita Rossa Lavazza 340g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 67.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mörkrost Fika Lovers Löfbergs 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 74.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Fair Eko Löfbergs 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 85.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe El-brygg Mellanrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mörkrost Lindvalls Kaffe 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 84.18
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Eko Löfbergs 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 74.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Mellanrost Eko Gevalia 425g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 81.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Lätt Mörkrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Karaktär Mörkrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
+    },
+    {
+      "name": "Bryggkaffe Milea Ljusrost Gevalia 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:59:13.557390+00:00",
+      "last_seen": "2026-12-26T21:59:13.557390+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:59:13.557390+00:00",
+          "price": 71.95
+        }
+      ]
     }
   ]
 }
