@@ -84271,6 +84271,25 @@
           "price": 29.0
         }
       ]
+    },
+    {
+      "name": "Grekiskt Bröd Bonjour 600g Butikspackad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:57.461725+00:00",
+      "last_seen": "2026-12-26T22:57:57.461725+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:57.461725+00:00",
+          "price": 28.35
+        }
+      ]
     }
   ]
 }
