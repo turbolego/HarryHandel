@@ -15258,6 +15258,863 @@
           "price": 34.9
         }
       ]
+    },
+    {
+      "name": "11335 freia gele sitron 125 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 18.13,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11335-freia-gele-sitron-125g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 18.13
+        }
+      ]
+    },
+    {
+      "name": "11332 freia gele appelsin 125 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 20.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11332-freia-gele-appelsin-125g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 20.93
+        }
+      ]
+    },
+    {
+      "name": "18361 freia sjokoladepudding 113 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 20.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/18361-freia-sjokoladepudding-113g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 20.93
+        }
+      ]
+    },
+    {
+      "name": "18321 freia sjokolademousse daimbiter 100 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 24.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/18321-freia-sjokolademousse-daimbiter-100g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 24.43
+        }
+      ]
+    },
+    {
+      "name": "18338 freia sjokolademousse sjokobiter 100 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 25.83,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/18338-freia-sjokolademousse-sjokobiter-100g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 25.83
+        }
+      ]
+    },
+    {
+      "name": "10534 vaniljesaus uten 500ml piano",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 23.73,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10534-vaniljesaus-uten-500ml-piano",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 23.73
+        }
+      ]
+    },
+    {
+      "name": "10489 mandelpudding 500ml piano",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 25.13,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10489-mandelpudding-500ml-piano",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 25.13
+        }
+      ]
+    },
+    {
+      "name": "7861 riskrem med molte 135 g kos",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 18.83,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7861-riskrem-med-molte-135g-kos",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 18.83
+        }
+      ]
+    },
+    {
+      "name": "7785 karamellpudding med saus 2pk 300 g kos",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 23.73,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7785-karamellpudding-med-saus-2pk-300g-kos",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 23.73
+        }
+      ]
+    },
+    {
+      "name": "16421 ananas i biter i juice 3x227g eldorado",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16421-ananas-i-biter-i-juice-3x227g-eldorado",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "16426 fersken i sukkerlake 820 g eldorado",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16426-fersken-i-sukkerlake-820g-eldorado",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "16429 fruktcocktail i lake 825 g eldorado boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16429-fruktcocktail-i-lake-825g-eldorado-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "16420 ananasringer i juice 3x227g eldorado",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/16420-ananasringer-i-juice-3x227g-eldorado",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 34.93
+        }
+      ]
+    },
+    {
+      "name": "12383 munkholm radler sitron 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/12383-munkholm-radler-sitron-330ml-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 13.93
+        }
+      ]
+    },
+    {
+      "name": "12469 munkholm radler br baer sitron 0 33lx6 boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/12469-munkholm-radler-br-baer-sitron-0-33lx6-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 13.93
+        }
+      ]
+    },
+    {
+      "name": "12472 munkholm radler sitron 0 33lx6 boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/12472-munkholm-radler-sitron-0-33lx6-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 13.93
+        }
+      ]
+    },
+    {
+      "name": "7079 clausthaler original 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 9.73,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7079-clausthaler-original-330ml-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 9.73
+        }
+      ]
+    },
+    {
+      "name": "7095 clausthaler radler lemon 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7095-clausthaler-radler-lemon-330ml-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 13.93
+        }
+      ]
+    },
+    {
+      "name": "7096 clausthaler radler lemon 0 33lx4 boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 13.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7096-clausthaler-radler-lemon-0-33lx4-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 13.93
+        }
+      ]
+    },
+    {
+      "name": "7090 santa clausthaler 330ml bx",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 70.98,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7090-santa-clausthaler-330ml-bx",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 70.98
+        }
+      ]
+    },
+    {
+      "name": "15698 ginger beer 330ml klokk co boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 15.33,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/15698-ginger-beer-330ml-klokk-co-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 15.33
+        }
+      ]
+    },
+    {
+      "name": "15702 ginger lemon 330ml klokk co boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 16.03,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/15702-ginger-lemon-330ml-klokk-co-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 16.03
+        }
+      ]
+    },
+    {
+      "name": "15696 fripa mango ipa 330ml klokk co boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 17.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/15696-fripa-mango-ipa-330ml-klokk-co-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 17.43
+        }
+      ]
+    },
+    {
+      "name": "15710 fripa jul kanel 330ml klokk co boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 17.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/15710-fripa-jul-kanel-330ml-klokk-co-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 17.43
+        }
+      ]
+    },
+    {
+      "name": "30821 aass uten original 330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 8.33,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/30821-aass-uten-original-330ml-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 8.33
+        }
+      ]
+    },
+    {
+      "name": "40971 aass uten original 6x330ml boks",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 49.98,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/40971-aass-uten-original-6x330ml-boks",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 49.98
+        }
+      ]
+    },
+    {
+      "name": "11404 potet asterix 2kg gartner",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 41.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11404-potet-asterix-2kg-gartner",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 41.93
+        }
+      ]
+    },
+    {
+      "name": "6320 potet mandel 2kg gartner",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 45.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/6320-potet-mandel-2kg-gartner",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 45.43
+        }
+      ]
+    },
+    {
+      "name": "11476 gulrot beger 750 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 27.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/11476-gulrot-beger-750g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 27.93
+        }
+      ]
+    },
+    {
+      "name": "547 appelsiner pr kg",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 30.03,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/547-appelsiner-pr-kg",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "9985 tunge kokt skivet 100 g gilde",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 32.83,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/9985-tunge-kokt-skivet-100g-gilde",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 32.83
+        }
+      ]
+    },
+    {
+      "name": "7837 fjordland medisterkaker med surkal 540 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7837-fjordland-medisterkaker-med-surkal-540g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "39427 fjordland asiatisk ribbe med gronnsaker og ris 430 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/39427-fjordland-asiatisk-ribbe-med-gronnsaker-og-ris-430g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "7829 fjl torsk med purreloksaus 550 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7829-fjl-torsk-med-purreloksaus-550g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "7827 fjordland ribbe med medisterkake 425 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 79.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/7827-fjordland-ribbe-med-medisterkake-425g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 79.9
+        }
+      ]
+    },
+    {
+      "name": "10182 toro ertestuing 172 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 24.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10182-toro-ertestuing-172g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 24.43
+        }
+      ]
+    },
+    {
+      "name": "10183 toro ertestuing snarkokt 164 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 24.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10183-toro-ertestuing-snarkokt-164g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 24.43
+        }
+      ]
+    },
+    {
+      "name": "18941 eplecider eddik 500ml il torrione",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 38.43,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/18941-eplecider-eddik-500ml-il-torrione",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 38.43
+        }
+      ]
+    },
+    {
+      "name": "10836 idun sennep grov glass 275 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 21.63,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10836-idun-sennep-grov-glass-275g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 21.63
+        }
+      ]
+    },
+    {
+      "name": "10837 idun sennep sterk glass 250 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 26.53,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10837-idun-sennep-sterk-glass-250g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 26.53
+        }
+      ]
+    },
+    {
+      "name": "10679 chevre ost naturell haukeli 120 g tine",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/10679-chevre-ost-naturell-haukeli-120g-tine",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 34.93
+        }
+      ]
+    },
+    {
+      "name": "13544 strandaskinke 135 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 62.93,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/13544-strandaskinke-135g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 62.93
+        }
+      ]
+    },
+    {
+      "name": "1279 julesylte rund bit ca 350 g gilde",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 230.3,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/1279-julesylte-rund-bit-ca-350g-gilde",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 230.3
+        }
+      ],
+      "unit": "kg",
+      "price_per_kg": 230.3
+    },
+    {
+      "name": "14693 frostachips chili cheese 150 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/14693-frostachips-chili-cheese-150g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "14692 frostachips grilla paprika 150 g",
+      "category": "sesum",
+      "stores": [
+        "Joker"
+      ],
+      "price": 34.9,
+      "currency": "NOK",
+      "market": "kassal-joker_no",
+      "url": "https://www.sesum.no/produkt/14692-frostachips-grilla-paprika-150g",
+      "first_seen": "2026-12-26T20:34:20.555385+00:00",
+      "last_seen": "2026-12-26T20:34:20.555385+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T20:34:20.555385+00:00",
+          "price": 34.9
+        }
+      ]
     }
   ],
   "sweden": [
