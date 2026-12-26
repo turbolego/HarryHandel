@@ -84157,6 +84157,25 @@
           "price": 44.9
         }
       ]
+    },
+    {
+      "name": "Gouda Xtra ca 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:56:25.825436+00:00",
+      "last_seen": "2026-12-26T22:56:25.825436+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:56:25.825436+00:00",
+          "price": 89.4
+        }
+      ]
     }
   ]
 }
