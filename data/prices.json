@@ -98749,6 +98749,386 @@
           "price": 93.0
         }
       ]
+    },
+    {
+      "name": "Ost Beemster Royal Grand Cru Engelmanns 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 67.41
+        }
+      ]
+    },
+    {
+      "name": "Ost Grottlagrad Gruyére 12-14 Mån Engelmanns 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 78.62
+        }
+      ]
+    },
+    {
+      "name": "Ost Chaumes Engelmanns 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 69.02
+        }
+      ]
+    },
+    {
+      "name": "Ost Raclette Engelmanns 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 69.36
+        }
+      ]
+    },
+    {
+      "name": "Rock Star Snowdonia 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Ost Morbier Aoc Engelmanns 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 55.52
+        }
+      ]
+    },
+    {
+      "name": "Ost Gruyére Reserva Engelmanns 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 78.04
+        }
+      ]
+    },
+    {
+      "name": "Ost Taleggio Dop Engelmanns 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.32,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 51.32
+        }
+      ]
+    },
+    {
+      "name": "Ost Brillat Savarin Affiné DELIN 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 106.95
+        }
+      ]
+    },
+    {
+      "name": "Färsk getost Chèvre Soignon 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Brie Kolibrie Kolibrie 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 70.5
+        }
+      ]
+    },
+    {
+      "name": "Ost Brie Engelmanns 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 49.76
+        }
+      ]
+    },
+    {
+      "name": "Danablu Eko Änglamark 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Ost Chèvre Engelmanns 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 50.92
+        }
+      ]
+    },
+    {
+      "name": "Brie Petit Mon Ami 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Hårdost Havarti Aged Castello 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 57.17
+        }
+      ]
+    },
+    {
+      "name": "Vitmögelost White tryffel Castello 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Panerad Camembert Alpenhain 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.06,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 51.06
+        }
+      ]
+    },
+    {
+      "name": "Ost Montagnolo Affine Engelmanns Ca 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 52.38
+        }
+      ]
+    },
+    {
+      "name": "Ost Manchego Dop 6 Mån Engelmanns 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:50:38.448608+00:00",
+      "last_seen": "2026-12-26T23:50:38.448608+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:50:38.448608+00:00",
+          "price": 64.59
+        }
+      ]
     }
   ]
 }
