@@ -90636,6 +90636,25 @@
           "price": 14.9
         }
       ]
+    },
+    {
+      "name": "Matcha Ceremonial Grade A Renée Voltaire 30g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:27:05.953542+00:00",
+      "last_seen": "2026-12-26T23:27:05.953542+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:27:05.953542+00:00",
+          "price": 250.68
+        }
+      ]
     }
   ]
 }
