@@ -88394,6 +88394,329 @@
           "price": 66.2
         }
       ]
+    },
+    {
+      "name": "Drömmar Choklad Gille 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Havrekakor Chokladglasyr Gille 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Havreflarn Coop 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Havreflarn Dubbla Gille 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Punschrullar Gille 630g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Kolasnittar Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Hallonkransar Gille 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Drömmar Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Cookies Vit Choklad & Tranbär 8-pack Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Syltkakor Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kex Temptations Caramel Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Bondkakor Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Cantuccini Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Finska pinnar Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Cookies Mörka Chokladlinser 8-pack Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Vaniljdrömmar Gille 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Chokladsnittar Coop 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:19:55.960094+00:00",
+      "last_seen": "2026-12-26T23:19:55.960094+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:19:55.960094+00:00",
+          "price": 19.5
+        }
+      ]
     }
   ]
 }
