@@ -68881,6 +68881,462 @@
           "price": 24.0
         }
       ]
+    },
+    {
+      "name": "Kalkon Rökt Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Rökt Skinka Coop 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Antipasto Salame Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Kalkon Rökt Tunna Skivor Coop 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Coop 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Cognacsmedwurst Pärsons 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 23.19
+        }
+      ]
+    },
+    {
+      "name": "Skinka Kokt Coop 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Hushållsmedwurst Pärsons 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 23.19
+        }
+      ]
+    },
+    {
+      "name": "Kyckling Grillad Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Bog Rökt Coop 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Tryffelsalami Coop 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Kokt Coop 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Gallerrökt Coop 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Pepparsalami Pärsons 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Salame Milano Coop 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Extrarökt Coop 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Cognacsmedwurst Pärsons 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Griljerad & Skivad Coop 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Bror Jakobs Jakobsdals 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 66.2
+        }
+      ]
+    },
+    {
+      "name": "Gotler Atria 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Kalkonsalami Pärsons 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Pancetta Vedrökt Boncena 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 74.95
+        }
+      ]
+    },
+    {
+      "name": "Salame Napoli Coop 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:02:09.419587+00:00",
+      "last_seen": "2026-12-26T22:02:09.419587+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:02:09.419587+00:00",
+          "price": 24.95
+        }
+      ]
     }
   ]
 }
