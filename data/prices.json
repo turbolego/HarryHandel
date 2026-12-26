@@ -84176,6 +84176,101 @@
           "price": 89.4
         }
       ]
+    },
+    {
+      "name": "Mellanmjölk Längre Hållbarhet Coop 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:08.415955+00:00",
+      "last_seen": "2026-12-26T22:57:08.415955+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:08.415955+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Längre Hållbarhet Coop 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:08.415955+00:00",
+      "last_seen": "2026-12-26T22:57:08.415955+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:08.415955+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Eko Arla Ko Ekologisk 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:08.415955+00:00",
+      "last_seen": "2026-12-26T22:57:08.415955+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:08.415955+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko Änglamark 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:08.415955+00:00",
+      "last_seen": "2026-12-26T22:57:08.415955+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:08.415955+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Längre Hållbarhet 0,5% Coop 1.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:57:08.415955+00:00",
+      "last_seen": "2026-12-26T22:57:08.415955+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:57:08.415955+00:00",
+          "price": 29.0
+        }
+      ]
     }
   ]
 }
