@@ -88717,6 +88717,139 @@
           "price": 19.5
         }
       ]
+    },
+    {
+      "name": "Kex Utvalda Göteborgs Utvalda 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 67.67
+        }
+      ]
+    },
+    {
+      "name": "Kex Havssalt Göteborgs Utvalda 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 46.0
+        }
+      ]
+    },
+    {
+      "name": "Kex Salinas Göteborgs Utvalda 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 46.0
+        }
+      ]
+    },
+    {
+      "name": "Rågsnacks Sea Salt Eko Coop 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Smörgåskex Original Dare 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Tunnbrödchips Havssalt Eko Mjälloms 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Surdegskex Havssalt Göteborgs Utvalda 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:20:52.729554+00:00",
+      "last_seen": "2026-12-26T23:20:52.729554+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:20:52.729554+00:00",
+          "price": 46.0
+        }
+      ]
     }
   ]
 }
