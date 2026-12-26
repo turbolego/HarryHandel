@@ -101086,6 +101086,196 @@
           "price": 17.51
         }
       ]
+    },
+    {
+      "name": "Dillskruvar Estrella 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Extra stora Cheddar Estrella 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Vickning Estrella 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Fläsksvålar Chicharrico APERITIVOS TAPA 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 26.02
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Cheez Doodles OLW 35g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Daim Bites Marabou 145g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Pommes Pinnes Original OLW 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Ostbågar Cheez Ballz OLW 35g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Juleskum Cloetta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Rostad majs Saltad Xtra 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:55:15.026096+00:00",
+      "last_seen": "2026-12-26T23:55:15.026096+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:55:15.026096+00:00",
+          "price": 40.65
+        }
+      ]
     }
   ]
 }
