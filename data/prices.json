@@ -74182,6 +74182,348 @@
           "price": 45.95
         }
       ]
+    },
+    {
+      "name": "Yoghurt Vanilj & Sommarbär 2,1% Valio 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Granatäpple Coop 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Vanilj & päron 2,1% VALIO 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Risdryck Alpro 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Vanilj & hallon 2,1% VALIO 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Vattenmelon TROPIC DREAM 1000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck White Peach LOWCALY 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Vanilj 2,1% VALIO 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "iKaffe Vanilla Oatly 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Sommarbär 2,1% Valio 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Nektar Multifrukt Xtra 1500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Vanilj 2,1% Valio 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche Naturell 32% Eko Änglamark 5dl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Äppeljuice Nektar Xtra 1500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild Yoghurt Mango & vanilj 2,1% Valio 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Hazelnut Oddlygood 1l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Päron & vanilj 2,1% VALIO 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Antioxidant Innocent 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:15:59.583420+00:00",
+      "last_seen": "2026-12-26T22:15:59.583420+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:15:59.583420+00:00",
+          "price": 29.9
+        }
+      ]
     }
   ]
 }
