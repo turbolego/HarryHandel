@@ -75816,6 +75816,443 @@
           "price": 18.95
         }
       ]
+    },
+    {
+      "name": "Bönmix Eko Änglamark 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Bönor Cannellini Eko Änglamark 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor Stora Zeta 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Kikärtor Eko Änglamark 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor Zeta 480g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Borlottibönor Eko Änglamark 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor chili Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Bönsalsa Chili GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Vaxbönor Hela Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Svarta bönor Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Kikärtor Coop 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Svarta Bönor GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Edamamebönor skalade Coop 300g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Haricots Verts Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Bönmix Coop 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Röda Kidneybönor Coop 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Bean Salsa Original GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor Små GoGreen 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Limabönor Änglamark 380g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Edamamebönor Coop 500g Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Bönor Baked Chili Heinz 390g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor I Tomatsås Heinz 415g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:18:53.976852+00:00",
+      "last_seen": "2026-12-26T22:18:53.976852+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:18:53.976852+00:00",
+          "price": 9.95
+        }
+      ]
     }
   ]
 }
