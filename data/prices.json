@@ -66639,6 +66639,462 @@
           "price": 19.95
         }
       ]
+    },
+    {
+      "name": "Pågenlimpan Pågen 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Danskt Rågbröd Pågen 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Kavring Skogaholm 650g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Himla Go Pågen 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Grekiskt Bröd Bonjour 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Roast n toast Pågen 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Bröd Varsågod Skivad Skogaholm 715g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Norrlands-Leväjn Polarbröd 440g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Rågbröd 6-pack Coop 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Skogaholmslimpa Skogaholm 775g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 21.9
+        }
+      ]
+    },
+    {
+      "name": "Digestive Coop 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Jättefranska Pågen 1.1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Mjuka Råghalvor Fazer 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Jubileumskakor Polarbröd 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Källarfranska Bonjour 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 6.15
+        }
+      ]
+    },
+    {
+      "name": "Polarpärlan Fullkorn Polarbröd 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Rågkusar Fazer 675g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Rosta Pågen 450g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Rasker Fullkorn Pågen 1.1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Fröglädje Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Polarpärlan Vete Polarbröd 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Baguette Vete Bonjour 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Lantbröd Havssalt Fazer 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Danskt rågbröd Coop 320g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:57:22.183208+00:00",
+      "last_seen": "2026-12-26T21:57:22.183208+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:57:22.183208+00:00",
+          "price": 18.88
+        }
+      ]
     }
   ]
 }
