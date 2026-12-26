@@ -80699,6 +80699,82 @@
           "price": 47.43
         }
       ]
+    },
+    {
+      "name": "Grillkorv Lithells 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:41:32.599715+00:00",
+      "last_seen": "2026-12-26T22:41:32.599715+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:41:32.599715+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Hots Lithells 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:41:32.599715+00:00",
+      "last_seen": "2026-12-26T22:41:32.599715+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:41:32.599715+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Hiillos Atria 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:41:32.599715+00:00",
+      "last_seen": "2026-12-26T22:41:32.599715+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:41:32.599715+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Lindvalls 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:41:32.599715+00:00",
+      "last_seen": "2026-12-26T22:41:32.599715+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:41:32.599715+00:00",
+          "price": 32.13
+        }
+      ]
     }
   ]
 }
