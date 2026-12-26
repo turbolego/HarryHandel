@@ -65746,6 +65746,443 @@
           "price": 26.45
         }
       ]
+    },
+    {
+      "name": "Potatis Fast Belana Klass 1 Sverige 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Sötpotatis Klass 1 Egypten 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 7.47
+        }
+      ]
+    },
+    {
+      "name": "Sötpotatis Eko Spanien 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig King Edvard Klass 1 Sverige 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Små Fina COOP Klass 1 Sverige 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Andreas Uppgård Klass 1 Sverige 5kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 56.74
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Eko Änglamark Klass 1 Sverige 2kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Amandine COOP Klass 1 Sverige 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mandel COOP Klass 1 Sverige 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Bakpotatis Klass 1 Nederländerna 375g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 11.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig Eko Änglamark Klass 1 Sverige 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Coop Klass 1 Sverige 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig Coop Klass 1 Sverige 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mos Klass 1 Sverige 2kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Eko Änglamark Klass 1 Sverige 1kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast I Påse 2 Kg Klass 1 Sverige 2kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Supercrunch Aviko 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Pommes Strips Felix 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Pommes Criss Cut Felix 850g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Felix 900g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Pommes Chips Felix 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Crinkle Fries Aviko 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Potatis Xtra 680g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T21:55:24.741726+00:00",
+      "last_seen": "2026-12-26T21:55:24.741726+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T21:55:24.741726+00:00",
+          "price": 14.5
+        }
+      ]
     }
   ]
 }
