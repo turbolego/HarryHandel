@@ -101504,6 +101504,253 @@
           "price": 45.0
         }
       ]
+    },
+    {
+      "name": "Chips Original Pringles 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Non Stop Marabou 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Hot Crackers Exotic Snacks 120",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Chips Paprika Pringles 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Twist Marabou 145g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 45.5
+        }
+      ]
+    },
+    {
+      "name": "Frystorkad jordgubb Vit choklad Exotic Snacks 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Chips Stack & snack Sour cream & onion Coop 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 54.0
+        }
+      ]
+    },
+    {
+      "name": "Fem bästisar Exotic Snacks 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Mandel Salted caramel Exotic Snacks 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Chips Cream cheese & herbs Pringles 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Rings Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Choklad doppade majskrokar Redhead 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Chips Hot & Spicy Pringles 165g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:56:29.540517+00:00",
+      "last_seen": "2026-12-26T23:56:29.540517+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:56:29.540517+00:00",
+          "price": 29.95
+        }
+      ]
     }
   ]
 }
