@@ -72453,6 +72453,424 @@
           "price": 45.38
         }
       ]
+    },
+    {
+      "name": "Lax Kallrökt Skivad Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Laxportioner 4-pack Vinga Seafood 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 109.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 109.0
+        }
+      ]
+    },
+    {
+      "name": "Pinklax Ullmo 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Lax Kallrökt Bit Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 92.0
+        }
+      ]
+    },
+    {
+      "name": "Laxportioner skinnfri vardagslax Compass 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 73.77
+        }
+      ]
+    },
+    {
+      "name": "Gravad Lax Skivad Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 72.83
+        }
+      ]
+    },
+    {
+      "name": "Regnbågslax Varmrökt ASC Korshags 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 154.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 154.95
+        }
+      ]
+    },
+    {
+      "name": "Laxfilé 4-pack Korshags 4x125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 129.0
+        }
+      ]
+    },
+    {
+      "name": "Varmrökt Lax Naturell Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 50.95
+        }
+      ]
+    },
+    {
+      "name": "Laxburgare 6-pack Compass 600g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 93.0
+        }
+      ]
+    },
+    {
+      "name": "Gravad Lax Skivad Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Fisktärningar Sej & lax Compass 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Varmrökt Lax Peppar Coop 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 50.95
+        }
+      ]
+    },
+    {
+      "name": "Lax Kallrökt Skivad Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Citron- & Dillsås För Lax Abba 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Kallrökt laxfilé skivad eko Korshags 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 62.22
+        }
+      ]
+    },
+    {
+      "name": "Laxbitar Xtra 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 82.29
+        }
+      ]
+    },
+    {
+      "name": "Gravad laxfilé skivad Eko Korshags 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 62.22
+        }
+      ]
+    },
+    {
+      "name": "Rökt lax Xtra 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Lax Kallrökt Skivad MOWI 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 67.45
+        }
+      ]
+    },
+    {
+      "name": "Gravad Lax Bit Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:10:23.391321+00:00",
+      "last_seen": "2026-12-26T22:10:23.391321+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:10:23.391321+00:00",
+          "price": 92.0
+        }
+      ]
     }
   ]
 }
