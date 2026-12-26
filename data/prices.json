@@ -72871,6 +72871,462 @@
           "price": 92.0
         }
       ]
+    },
+    {
+      "name": "Hushållsost Arla 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 119.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 119.9
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost Arla 2200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 235.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 235.4
+        }
+      ]
+    },
+    {
+      "name": "Gouda Skivad Xtra 1000g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 72.95
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Arla Ko 730g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 81.76
+        }
+      ]
+    },
+    {
+      "name": "Götene Hushållsost Skivad Arla 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 116.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 116.0
+        }
+      ]
+    },
+    {
+      "name": "Gouda Skivad Xtra 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Präst Ost Arla Ko 720g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.64,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 80.64
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Långlagrad Coop 670g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 90.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 90.45
+        }
+      ]
+    },
+    {
+      "name": "Götene Hushållsost Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 65.29
+        }
+      ]
+    },
+    {
+      "name": "Gouda Xtra 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 89.4
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost 17% Arla 1100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 119.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 119.9
+        }
+      ]
+    },
+    {
+      "name": "Ost Billinge Arla 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 77.14
+        }
+      ]
+    },
+    {
+      "name": "Hushållsost 17% Arla 2200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 235.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 235.4
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Lagrad Falbygdens 540g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 107.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 107.46
+        }
+      ]
+    },
+    {
+      "name": "Gouda Xtra 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Götene Hushållsost Arla 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 130.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 130.8
+        }
+      ]
+    },
+    {
+      "name": "Präst Lagrad Falbygdens 530g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 105.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 105.47
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Mild Arla Ko 1500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 165.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 165.56
+        }
+      ]
+    },
+    {
+      "name": "Götene Hushållsost Skivad Arla 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 56.08
+        }
+      ]
+    },
+    {
+      "name": "Ost Familjefavoriter Gouda Arla 1200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 94.8
+        }
+      ]
+    },
+    {
+      "name": "Präst Långlagrad Coop 670g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 90.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 90.45
+        }
+      ]
+    },
+    {
+      "name": "Herrgård Coop 670g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.32,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 64.32
+        }
+      ]
+    },
+    {
+      "name": "Präst 31% Mellanlagrad Arla Ko 1500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 165.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 165.56
+        }
+      ]
+    },
+    {
+      "name": "Skivad ost Familjefavoriter Gouda Arla 750g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T22:11:25.851374+00:00",
+      "last_seen": "2026-12-26T22:11:25.851374+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T22:11:25.851374+00:00",
+          "price": 89.95
+        }
+      ]
     }
   ]
 }
