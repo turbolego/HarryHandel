@@ -89135,6 +89135,272 @@
           "price": 40.0
         }
       ]
+    },
+    {
+      "name": "Marianne Fazer 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Butikens bästa lösgodis Candy Collection 800g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 94.6
+        }
+      ]
+    },
+    {
+      "name": "Bridge Original Cloetta 360g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Snacks Kina Hallon Fazer 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Dumle Mix Fazer 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Dumle Snacks Fazer 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Original Malaco 400g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Vingummi Xtra 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Polly Röd Cloetta 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Goodie mix Xtra 350g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Passion Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Bridge Original Cloetta 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Polly Bilar Cloetta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Remix Salty Fazer 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:22:52.111498+00:00",
+      "last_seen": "2026-12-26T23:22:52.111498+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:22:52.111498+00:00",
+          "price": 17.5
+        }
+      ]
     }
   ]
 }
