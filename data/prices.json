@@ -86285,6 +86285,158 @@
           "price": 31.71
         }
       ]
+    },
+    {
+      "name": "Skinka Basturökt Lönneberga 105g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Gourmetskinka Basturökt Pärsons 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Skinka Extrarökt Lönneberga 105g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Basturökt Emilskinka Pärsons 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Skinka Ugnsrostad Lönneberga 105g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökigaste Lönneberga 105g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Rökt Emilskinka Pärsons 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Skinka Bokvedsrökt Pärsons 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-26T23:06:50.906341+00:00",
+      "last_seen": "2026-12-26T23:06:50.906341+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T23:06:50.906341+00:00",
+          "price": 29.29
+        }
+      ]
     }
   ]
 }
