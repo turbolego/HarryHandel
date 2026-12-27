@@ -104392,6 +104392,386 @@
           "price": 20.0
         }
       ]
+    },
+    {
+      "name": "Dipmix Ranch Coop 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Skumgodis Fluffy clouds PÄNDY 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Fresh Island OLW 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Gelégodis Strawberry liquorice PÄNDY 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Dill & Gräslök OLW 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Japp Peanut Marabou 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Hallon Toms 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Vitlök OLW 21g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Salt Hallon Toms 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Sweet Chili OLW 26g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Kitkat Nestlé 41.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Sur Citron & lime Toms 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Dippmix cheez original OLW 23g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Popcornkrydda Butter Sundlings 26gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Cola Toms 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Punchpokal Toms 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 6.52
+        }
+      ]
+    },
+    {
+      "name": "Dippmix chili cheez OLW 23g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Sur Hallon Toms 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Popcornkrydda Sourcr. & Onion Sundlings 26gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Sura skallar PÄNDY 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:47.978751+00:00",
+      "last_seen": "2026-12-27T00:01:47.978751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:47.978751+00:00",
+          "price": 19.83
+        }
+      ]
     }
   ]
 }
