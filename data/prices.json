@@ -107926,6 +107926,367 @@
           "price": 52.95
         }
       ]
+    },
+    {
+      "name": "Peelerz Mango Amos 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Godis Cola Crush TWEEK 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Chokladägg Paw Patrol 3-pack Zaini 3-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Ginger Chews Cola Renée Voltaire 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Sour Patch Tropical KENT 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 23.19
+        }
+      ]
+    },
+    {
+      "name": "Chokladägg Smurfs 3-pack Zaini 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Gummy candy Watermelon Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Lovely fruits Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Dunderklump Svenska Klassiker 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Marshmallows Syrlig Tuggummismak Nordthy 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Rischoklad WAWI 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Dracula Teeth Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Violblommor Svenska Klassiker 170gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Kastanjer Bubble gum MAOAM 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Jordgubbsstänger Sura Vidal 265gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Engelsk konfekt Svenska Klassiker 165gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Mix Gummy Candy Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Mattor Sura Jordgubb & Citron Vidal 265gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Gräddkarameller Golden Mix Werther's Original 340gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:51.280236+00:00",
+      "last_seen": "2026-12-27T00:07:51.280236+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:51.280236+00:00",
+          "price": 69.5
+        }
+      ]
     }
   ]
 }
