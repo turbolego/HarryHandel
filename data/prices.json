@@ -116856,6 +116856,348 @@
           "price": 28.35
         }
       ]
+    },
+    {
+      "name": "Glasspinne Mint Magnum 100ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne White Chocolate Strawberry Magnum 100ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "Lakrits Citron Finsk Lakrits 215gram",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Lakrits Fruktblandning Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Lakrits Mint Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Saltlakrits Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Lakrits Saltmix Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Sötlakrits Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Peanut Crunch NICKS 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Nogger Heartbrand 87ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 19.0
+        }
+      ]
+    },
+    {
+      "name": "Cashews Osaltade Coop 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Chili Härryda Karlsson 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Vitlök Härryda Karlsson 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Glassbägare Rån Choklad 4-pack Stenger 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Klassisk Härryda Karlsson 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Gudfadern Härryda Karlsson 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Salta Estrella 275gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Marabou 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:58.761144+00:00",
+      "last_seen": "2026-12-27T00:25:58.761144+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:58.761144+00:00",
+          "price": 30.95
+        }
+      ]
     }
   ]
 }
