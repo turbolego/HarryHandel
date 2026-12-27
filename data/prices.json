@@ -115583,6 +115583,291 @@
           "price": 16.5
         }
       ]
+    },
+    {
+      "name": "Dentastix Large PEDIGREE 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 119.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 119.0
+        }
+      ]
+    },
+    {
+      "name": "Dentastix Medium PEDIGREE 28st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 119.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 119.0
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar Tip Top Mini 6-pack GB Glace 6-pack Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Bon Bons Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Vanilj GB Glace 2l Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Tresmak GB Glace 2000ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Vit Choklad Marabou 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Sandwich 6-pack GB Glace 6st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Marängswiss SIA Glass 750ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Classic, almond, white chocolate 10-pack Magnum 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 85.13
+        }
+      ]
+    },
+    {
+      "name": "Glass Peanuts & caramel 4-pack NICKS 4p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 52.27
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Mini Double caramel 6-pack Magnum 6st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Ferrero Collection Ferrero 359gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 151.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 151.0
+        }
+      ]
+    },
+    {
+      "name": "Tjurmuskel 3-pack Naturligt Hundtugg 3p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 86.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 86.95
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Popcorn Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:11.185084+00:00",
+      "last_seen": "2026-12-27T00:23:11.185084+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:11.185084+00:00",
+          "price": 16.95
+        }
+      ]
     }
   ]
 }
