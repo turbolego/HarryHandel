@@ -108610,6 +108610,367 @@
           "price": 5.5
         }
       ]
+    },
+    {
+      "name": "Söta Björnar Cloetta 32g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 6.58
+        }
+      ]
+    },
+    {
+      "name": "Pim Pim Malaco 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 5.5
+        }
+      ]
+    },
+    {
+      "name": "Läkerol Strawberry sockerfri Läkerol 25g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Vingummin Mega-Roulette Fruit HARIBO 45g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 6.5
+        }
+      ]
+    },
+    {
+      "name": "Nöt-Crème Nöt-Crème 18gram",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 1.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 1.95
+        }
+      ]
+    },
+    {
+      "name": "Favoritmix Hulten 147g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 22.24
+        }
+      ]
+    },
+    {
+      "name": "Punschpraliner Svenska Klassiker 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktkola Bloxx 5-pack MAOAM 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Konfektyr Marmeladkulor Finsk Lakrits 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Crush Raspberry Dent 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Lion White NESTLÉ 42g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Gottes fruktisar Hulten 3p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 9.46
+        }
+      ]
+    },
+    {
+      "name": "Sockervadd Strawberry/Blueberry Sundlings 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Crush Raspberry Licorice Dent 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Crush Salty Licorice Dent 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Pez Figur PEZ 25.5gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Fruktkola Bloxx Sour 5-pack MAOAM 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Crush Sour Cherry Dent 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Kex Hasselnöt & Choklad KNOPPERS 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:04.759409+00:00",
+      "last_seen": "2026-12-27T00:09:04.759409+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:04.759409+00:00",
+          "price": 5.8
+        }
+      ]
     }
   ]
 }
