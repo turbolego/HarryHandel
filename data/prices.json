@@ -106501,6 +106501,367 @@
           "price": 15.5
         }
       ]
+    },
+    {
+      "name": "Diamond Sour Tutti Frutti BUBS 155g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Party Mix HARIBO 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Kinder Bueno Ferrero 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Jul & Skum HARIBO 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Happy Cherries Sour HARIBO 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Kitkat Hasselnöt NESTLE 41.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Bilar Trocadero Sodakombi Ahlgrens Bilar 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Skalle Sour Cool Cola BUBS 155g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Hasselnötter Ritter Sport 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Nappar Blå Hallon & citron HARIBO 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Skumbananer Choklad Aroma 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Lindor Mjölkchoklad Stick Lindt 38g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Skumtomtar Aroma 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Salt Persika Toms 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Nougat Pralin Ritter Sport 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktmix Tropisk Candy Collection 270g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Mini Salt hallon Toms 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Snickers Creamy 2-pack SNICKERS 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Ferrari Mini Original Toms 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:20.122298+00:00",
+      "last_seen": "2026-12-27T00:05:20.122298+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:20.122298+00:00",
+          "price": 10.88
+        }
+      ]
     }
   ]
 }
