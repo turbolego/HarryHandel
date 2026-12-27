@@ -110966,6 +110966,348 @@
           "price": 16.99
         }
       ]
+    },
+    {
+      "name": "Müslibar havre & banan CORNY 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter rostade & saltade Coop 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 31.0
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Salted Caramel CORNY 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Majskakor Popcorn Friggs 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Creamy snack Beef & chicken 10-pack Sjöbogårdens 10x15gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Jordnötter & choklad Corny 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Choklad CORNY 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Choklad, kex & marshmallow Corny 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Partypuffar Kyckling Mjau 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Abisko® Norrmejerier 470gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 78.95
+        }
+      ]
+    },
+    {
+      "name": "Höga Kusten® Norrmejerier 470gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 78.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Strawberry White Chocolate Corny 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Choco cookies Corny 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Choklad & banan Corny 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Kokos Corny 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Mini Stars 1-3 År Hipp 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Creamy snack Salmon & tuna 10-pack Sjöbogårdens 10x15gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Snack Pot Carbonara Knorr 63gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:13:32.676794+00:00",
+      "last_seen": "2026-12-27T00:13:32.676794+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:13:32.676794+00:00",
+          "price": 17.5
+        }
+      ]
     }
   ]
 }
