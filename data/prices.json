@@ -120333,6 +120333,272 @@
           "price": 59.58
         }
       ]
+    },
+    {
+      "name": "Smoothie Äpple, banan & jordgubb 6 Mån Eko Hipp 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Isglass Cola Hallon & Päron 15-pack Coop 15st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Min Frukt Smoothie Äpple & hallon 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Mango 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Min Frukt Smoothie Äpple & mango 6 Mån Nestlé 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Päron, banan & jordgubb 6 Mån Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, persika, blåbär & hallon 6 Mån Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Blåbär med havre 6 Mån SEMPER 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Veggie Mums Mango & aprikos 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktyoghurt Havre & banan 6 Mån Eko Ella's Kitchen 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Fruktyoghurt Havre & mango 6 Mån Eko Ella's Kitchen 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Persikapuré 6 Mån Naturens Skafferi 0.5l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, banan & mango 6 Mån Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, banan, jordgubb, hallon & svartvinbär 6 Mån Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:54.271252+00:00",
+      "last_seen": "2026-12-27T00:33:54.271252+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:54.271252+00:00",
+          "price": 34.0
+        }
+      ]
     }
   ]
 }
