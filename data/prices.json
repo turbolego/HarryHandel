@@ -112334,6 +112334,348 @@
           "price": 23.61
         }
       ]
+    },
+    {
+      "name": "Chokladkaka Salmiakki Fazer 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Pumpakärnor Rostade & saltade Risenta 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Strössel Sweetheart Dr Oetker 78gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 42.72
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Xtra 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Taco Tubs Mini 10-pack Santa Maria 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Mandel & Salt Lindt 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Les Grandes Hasselnöt Lindt 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Les Grandes Mjölk Hasselnöt Lindt 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Punsch Russin SIA Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Bakmix Chocolate Chip Cookies Kungsörnen 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 30.76
+        }
+      ]
+    },
+    {
+      "name": "Strössel Svart & guld Dr. Oetker 78gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 43.17
+        }
+      ]
+    },
+    {
+      "name": "Strössel Silver Dr. Oetker 76gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 42.61
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Saltlakrits DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Kick Sea Salt Malaco 19gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 4.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Extra Starka Cloetta 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Lakritskola Kick Seasalt & Caramel Malaco 19gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 4.5
+        }
+      ]
+    },
+    {
+      "name": "Hundgodis Beef-Stick Lamm Vitakraft 12gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Biffstick Well done Oxe 3-pack Best Friend 36gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:07.770389+00:00",
+      "last_seen": "2026-12-27T00:16:07.770389+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:07.770389+00:00",
+          "price": 22.95
+        }
+      ]
     }
   ]
 }
