@@ -268057,6 +268057,206 @@
           "price": 29.29
         }
       ]
+    },
+    {
+      "name": "Tomatketchup , Heinz, 1 kg, Erbjudande 29 kronor styck, Jämförpris 29 kronor per kilo, Ordinarie pris 32 kronor och 95 öre styck, Tidigare lägsta pris 32 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-8715700016504",
+      "ean": "8715700016504",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "name": "Mini Stars 1-3 År, Hipp, 30 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/snacks/mini-stars-1-3-ar-4062300345751",
+      "ean": "4062300345751",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Fina Havregryn, Saltå Kvarn, 650g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/gryn/fina-havregryn-7317731714803",
+      "ean": "7317731714803",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Hallon 12 Mån, Hipp, 23 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/fruktstang-hallon-12-man-4062300472617",
+      "ean": "4062300472617",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Vuxen Meat & biscuit, Magnusson, 4,5 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 209,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-vuxen-meat-biscuit-7350033852125",
+      "ean": "7350033852125",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 209
+        }
+      ]
+    },
+    {
+      "name": "Havrekross Eko, Saltå Kvarn, 550 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/gryn/havrekross-eko-7317731418398",
+      "ean": "7317731418398",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Mini Dinos Tranbär & Svartvinbär 1-3 År Eko, Hipp, 30 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/snacks/mini-dinos-tranbar-svartvinbar-1-3-ar-eko-4062300480957",
+      "ean": "4062300480957",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Junior Meat & biscuit , Magnusson, 4,5 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 244,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-junior-meat-biscuit-7350033852422",
+      "ean": "7350033852422",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 244
+        }
+      ]
+    },
+    {
+      "name": "Fyrkornskross Eko, Saltå Kvarn, 550g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/gryn/fyrkornskross-eko-7317731418381",
+      "ean": "7317731418381",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Vuxen Meat & biscuit, Magnusson, 14 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 564,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-vuxen-meat-biscuit-7350033852156",
+      "ean": "7350033852156",
+      "first_seen": "2026-12-27T04:22:48.518067+00:00",
+      "last_seen": "2026-12-27T04:22:48.518067+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:22:48.518067+00:00",
+          "price": 564
+        }
+      ]
     }
   ]
 }
