@@ -124437,6 +124437,329 @@
           "price": 89.0
         }
       ]
+    },
+    {
+      "name": "Majspuffar Jordgubb & Banan 7 Mån Eko Ella's Kitchen 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Mini Dinos Tranbär & Svartvinbär 1-3 År Eko Hipp 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Crunchy Flowers Päron & Morot NESTLÉ 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Vanilla & Cocoa Fudge Fazer 145gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Duo Dough Coop 500mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Brownie Coop 500mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Cookie Dough Coop 500mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Caramel Core Coop 500mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 46.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Classic Choco 4-pack Coop 400mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Knäckebröd Crispies 1-3 år SEMPER 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Klämmis Strawberry & Blackbear 1-3år SEMPER 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Majspuffar Hearts Banan & Jordgubb GOODIES 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Klämmis Yogo Mums Päron 10 mån SEMPER 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Lakritspinnar Svenska Klassiker 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Karameller Zebror Svenska Klassiker 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Hallon / Dadlar 3 år GOODIES 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 6.73
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glass Smooth Vanilla Choice 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:20.943196+00:00",
+      "last_seen": "2026-12-27T00:41:20.943196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:20.943196+00:00",
+          "price": 34.54
+        }
+      ]
     }
   ]
 }
