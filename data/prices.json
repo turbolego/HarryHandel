@@ -119079,6 +119079,348 @@
           "price": 55.95
         }
       ]
+    },
+    {
+      "name": "Marianne Mix Fazer 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Fazer 228gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Kina Rispuffar Fazer 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Vit- & mjölkchoklad Fazer 131gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Eko Chelsie's 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 79.95
+        }
+      ]
+    },
+    {
+      "name": "Torkad Passionsfrukt DAVE & JON'S 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Havrebites Banan Eko Castus 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Lindor Strawberries & Cream Lindt 137gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Stora Cashewnötter Rostade & saltade Exotic Snacks 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Mango Torkad Coop 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Isglass Vattenmelon 6-pack Coop 330mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Pistagenötter Rostade & saltade Coop 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Nötter Enjoy Mix Nutisal 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Nötter Festival Mix Nutisal 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Nötter Gourmé Mix Salted Nutisal 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Mandlar Rostade & saltade Coop 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Salt Coop 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Partypuffar Ost Mjau 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:30:58.095202+00:00",
+      "last_seen": "2026-12-27T00:30:58.095202+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:30:58.095202+00:00",
+          "price": 17.5
+        }
+      ]
     }
   ]
 }
