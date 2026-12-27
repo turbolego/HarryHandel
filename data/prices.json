@@ -106140,6 +106140,367 @@
           "price": 23.95
         }
       ]
+    },
+    {
+      "name": "Mars MARS 51g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Marshmallows Coop 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Foamy Monkey Sour Malaco 115g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Twix White TWIX 46g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Fruity Bites Malaco 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Twist Marabou 300g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Twix Xtra TWIX 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Kalaspatrullen Malaco 138g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Butterflies Malaco 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Sprinkled Foamies Sour Bubblegum Malaco 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Dumle Crunchy Salted Caramel Fazer 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Sprinkled Foamies Strawberry Malaco 110g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Chewy Foam Skulls Sour Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Marsipanchoklad Ritter Sport 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Chewy Foam Lips Sour Coop 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Ovals Banana & Toffee BUBS 155g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Kitkat White Nestlé 41.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Diamond Sour Strawberry Vanilla BUBS 155g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Skalle Sour Lemon Raspberry BUBS 155g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:44.782965+00:00",
+      "last_seen": "2026-12-27T00:04:44.782965+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:44.782965+00:00",
+          "price": 15.5
+        }
+      ]
     }
   ]
 }
