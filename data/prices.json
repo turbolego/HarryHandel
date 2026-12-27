@@ -108287,6 +108287,329 @@
           "price": 69.5
         }
       ]
+    },
+    {
+      "name": "Ginger Chews Granatäpple Renée Voltaire 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 48.81
+        }
+      ]
+    },
+    {
+      "name": "Hallon & Blåbär i Vit Bärchoklad Eko Renée Voltaire 45g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Mandlar i Vit Citronchoklad Eko Renée Voltaire 45g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Hårda Pasteller Svenska Klassiker 170gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Popcorn Caramel WERTHER'S ORIGINAL 140gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Gräddkarameller Choklad Sockerfria WERTHER'S ORIGINAL 42gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Gräddkarameller Sockerfria WERTHER'S ORIGINAL 42gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Banana Skids Swizzels 18gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 5.63
+        }
+      ]
+    },
+    {
+      "name": "Fruktkola Mix Mamba 24st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Mentos Frukt Mentos 38gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Pingvinstång Mint Toms 27gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 3.74
+        }
+      ]
+    },
+    {
+      "name": "Mentos Mint Mentos 38gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Pingvinstång Sur smultron Toms 27gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 3.74
+        }
+      ]
+    },
+    {
+      "name": "Pingvinstång Jordgubb Toms 27gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 3.74
+        }
+      ]
+    },
+    {
+      "name": "Mentos Fresh Cola Mentos 37.5gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Kick Original Malaco 19gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 4.5
+        }
+      ]
+    },
+    {
+      "name": "Fruxo Tablettask Malaco 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:08:29.550396+00:00",
+      "last_seen": "2026-12-27T00:08:29.550396+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:08:29.550396+00:00",
+          "price": 5.5
+        }
+      ]
     }
   ]
 }
