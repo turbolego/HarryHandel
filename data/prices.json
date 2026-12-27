@@ -116514,6 +116514,348 @@
           "price": 106.95
         }
       ]
+    },
+    {
+      "name": "Alkoholfri cider Sparkling Rosé Somersby 33cl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Katrinplommon & päron 6 Mån SEMPER 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Eucalyptus EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Glass Salmiakki 4-pack Fazer 4st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Hårdost Kata Castello 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 57.17
+        }
+      ]
+    },
+    {
+      "name": "Tablettask Viol Fazer 38gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Grisöron 10-pack Naturligt Hundtugg 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 168.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 168.0
+        }
+      ]
+    },
+    {
+      "name": "Choklad Salt karamell Vegan Green Star 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne 88:an Heartbrand 95ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 18.92
+        }
+      ]
+    },
+    {
+      "name": "Dentastix Large PEDIGREE 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Isbollar Ice Balls Mr. Iceman 24st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Creation Creme Brulee Lindt 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ranch Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Eko Earth Control 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Hjärta Anthon Berg 155gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 80.4
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Wafers Al Limone Schär 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Skorpor Petit Crisp Schär 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Rån Nötkräm & choklad Schär 105gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:25:13.074348+00:00",
+      "last_seen": "2026-12-27T00:25:13.074348+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:25:13.074348+00:00",
+          "price": 28.35
+        }
+      ]
     }
   ]
 }
