@@ -115279,6 +115279,310 @@
           "price": 11.95
         }
       ]
+    },
+    {
+      "name": "Tuggummi Refreshers Bubblemint EXTRA 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Extra Tropical EXTRA 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Salt Lakrits 6-pack SIA Glass 6st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Glassbåt Hallon 6-pack SIA Glass 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Kladdkaka SIA Glass 1500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Spearmint EXTRA 30st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Bubblemint EXTRA 30st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Matkex Sourcream & onion Göteborgs Kex 74gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Matkex Ranch Göteborgs Kex 74gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Triple Treat Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Isbitar Coop 2kg",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 43.0
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Blåbär SIA Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Torrostade Coop 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Mintpastill Zip Mint Mynthon 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Zip Menthol Salmiac Mynthon 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Päronbris SIA Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:22:29.490136+00:00",
+      "last_seen": "2026-12-27T00:22:29.490136+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:22:29.490136+00:00",
+          "price": 16.5
+        }
+      ]
     }
   ]
 }
