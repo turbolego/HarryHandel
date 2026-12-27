@@ -118433,6 +118433,329 @@
           "price": 177.0
         }
       ]
+    },
+    {
+      "name": "Glasspinne Vattenmelon Nestlé 73ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 18.0
+        }
+      ]
+    },
+    {
+      "name": "Olika Lakrits Svenska Klassiker 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Knäck Grenna Polkagriskokeri 170gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Chocolate Fudge Brownie Ben & Jerry's 465ml Fryst Medlemspris 2 för 89",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 89.0
+        }
+      ]
+    },
+    {
+      "name": "Pistagenötter Earth Control 35gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Mango Torkad Earth Control 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Pinjenötter Earth Control 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Äpplechips Earth Control 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Pinjenötter Rostade Earth Control 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Fruktmix Torkad Earth Control 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Citrus Fisherman's Friend 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 12.94
+        }
+      ]
+    },
+    {
+      "name": "Fikon Soltorkade Saltå Kvarn 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Noblesse Original Marabou 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 69.0
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Hallon Fisherman's Friend 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 12.94
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Original Fisherman's Friend 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 12.94
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Havssalt Friggs 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Sweet Salmiak Soft Pingvin 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:29:33.304655+00:00",
+      "last_seen": "2026-12-27T00:29:33.304655+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:29:33.304655+00:00",
+          "price": 19.83
+        }
+      ]
     }
   ]
 }
