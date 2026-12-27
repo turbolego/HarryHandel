@@ -123487,6 +123487,348 @@
           "price": 24.13
         }
       ]
+    },
+    {
+      "name": "Tuggummi Strawberry EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Peppermint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Skumpakulor Fazer 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Sour Apple ZINQ 31.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Sour Strawberry ZINQ 31.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Russin Coop 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Bubblemint EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Bubblemint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Strong Mint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Strong Mint EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Raspberry & pommegranate EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Xtra 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 69.5
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Chili Den Lille Nøttefabrikken 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix med Chilinötter Den Lille Nøttefabrikken 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Choklad Swebar 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Kolaklubba Swebar 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Kladdkaka Swebar 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Pepparkaksdeg Swebar 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:39:34.647829+00:00",
+      "last_seen": "2026-12-27T00:39:34.647829+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:39:34.647829+00:00",
+          "price": 36.0
+        }
+      ]
     }
   ]
 }
