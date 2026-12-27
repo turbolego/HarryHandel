@@ -114956,6 +114956,329 @@
           "price": 97.0
         }
       ]
+    },
+    {
+      "name": "Mörk Choklad Premium Dark Marabou 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Gräddnougat Marabou 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Tuc Marabou 87gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Mango Chokladdoppad Dippies Fruit Dips 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Gräddglass Krossad choklad SIA Glass 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Glassås Kola Coop 250mlt",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Havreglass Vanilj Coop 900mlt Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Toblerone Toblerone 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Sesamfrö & havssalt Friggs 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv klassisk 3-pack Coop 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Glass Vanilj & jordgubbssås Heartbrand 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Shake Caffe Latte Naturdiet 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Shake Choklad Naturdiet 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Almond Magnum 100ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 28.0
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Original HUBBA BUBBA 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Kolasås ODENSE 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Marsipantomte Lyx konfektyr 25gram",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:46.926231+00:00",
+      "last_seen": "2026-12-27T00:21:46.926231+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:46.926231+00:00",
+          "price": 11.95
+        }
+      ]
     }
   ]
 }
