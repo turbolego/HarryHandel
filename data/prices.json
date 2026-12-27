@@ -110263,6 +110263,348 @@
           "price": 27.4
         }
       ]
+    },
+    {
+      "name": "Fruktrullar Hallon BEAR 5x20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktrullar Hallon BEAR 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktrullar Jordgubb BEAR 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktrullar Mango BEAR 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Blåbär & Vanilj 6 Mån Eko Alex&Phil 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Havrebar Jordgubb & äpple 6-pack GOODIES 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 52.0
+        }
+      ]
+    },
+    {
+      "name": "Havrebar Hallon & äpple 6-pack GOODIES 6pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 52.0
+        }
+      ]
+    },
+    {
+      "name": "Havrebar Mandarin & äpple GOODIES 23gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Havrebar Jordgubb & äpple GOODIES 23gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Majspuffar Choco & Hazelnut GOODIES 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Fläsksvålar Crispy 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Russin 9-pack Bamse 9pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Fruktmix 12-pack Bamse 12-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Kakor Homestyle Soft Inside 6-pack Marabou 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Kakor Home Style Chocolate Filled 6-pack Marabou 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Körsbär Bärry 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Choco Brookie Marabou 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Choco Brownie Marabou 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:14.514920+00:00",
+      "last_seen": "2026-12-27T00:12:14.514920+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:14.514920+00:00",
+          "price": 33.08
+        }
+      ]
     }
   ]
 }
