@@ -147297,6 +147297,1706 @@
           "price": 35.49
         }
       ]
+    },
+    {
+      "name": "Standardmjölk Längre Hållbarhet, Coop, 1.5 l, Lågt pris varje dag, 2 för 30 kronor, Jämförpris 10 kronor per liter, Ordinarie pris 15 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-langre-hallbarhet-7300156581006",
+      "ean": "7300156581006",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Längre Hållbarhet, Coop, 1.5 l, Lågt pris varje dag, 2 för 30 kronor, Jämförpris 10 kronor per liter, Ordinarie pris 15 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-langre-hallbarhet-7300156573186",
+      "ean": "7300156573186",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk, Coop, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-7300156486325",
+      "ean": "7300156486325",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Längre Hållbarhet, Coop, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-langre-hallbarhet-7300156593528",
+      "ean": "7300156593528",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk ESL, Coop, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-esl-7300156596451",
+      "ean": "7300156596451",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk, Coop, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-7300156486318",
+      "ean": "7300156486318",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-7310865067883",
+      "ean": "7310865067883",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-farsk-7310865000194",
+      "ean": "7310865000194",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-farsk-7310865001825",
+      "ean": "7310865001825",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk, Arla Ko®, 1.5 lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-farsk-7310865000361",
+      "ean": "7310865000361",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko, Änglamark, 1.5 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-eko-7300156596482",
+      "ean": "7300156596482",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Eko, Änglamark, 1 l, Erbjudande 2 för 28 kronor, Jämförpris 14 kronor per liter, Ordinarie pris 14 kronor och 95 öre styck, Märkt med Producerad i Sverige EU Lövet KRAV",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-eko-7300170062659",
+      "ean": "7300170062659",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-7310865078216",
+      "ean": "7310865078216",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko, Änglamark, 1 l, Erbjudande 2 för 27 kronor, Jämförpris 13 kronor och 50 öre per liter, Ordinarie pris 13 kronor och 95 öre styck, Märkt med Producerad i Sverige EU Lövet KRAV",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-eko-7300170062642",
+      "ean": "7300170062642",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk, Coop, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-7300156596833",
+      "ean": "7300156596833",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Lång hållbarhet, Arla®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-lang-hallbarhet-5760466821995",
+      "ean": "5760466821995",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 21.88
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Längre Hållbarhet 0,5%, Coop, 1.5 l, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 9 kronor och 66 öre per liter, Ordinarie pris 15 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-langre-hallbarhet-05-7300156595188",
+      "ean": "7300156595188",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 9.66
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-lattmjolk-7310865067944",
+      "ean": "7310865067944",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.38
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk, Coop, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-7300156486301",
+      "ean": "7300156486301",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Eko, Arla Ko® Ekologisk, 1.5 lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-farsk-eko-7310865062024",
+      "ean": "7310865062024",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Eko, Arla Ko® Ekologisk, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-farsk-eko-7310865071705",
+      "ean": "7310865071705",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko, Änglamark, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-eko-7300156585004",
+      "ean": "7300156585004",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk Eko, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-eko-7310865875020",
+      "ean": "7310865875020",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Mjölk Lång hållbarhet, Arla®, 0.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/mjolk-lang-hallbarhet-5760466821971",
+      "ean": "5760466821971",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk, Arla Ko®, 1.5 lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-farsk-7310865001818",
+      "ean": "7310865001818",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Eko, Arla Ko® Ekologisk, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-eko-7310865066206",
+      "ean": "7310865066206",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 7.3
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Färsk Eko, Arla Ko® Ekologisk, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-farsk-eko-7310865071804",
+      "ean": "7310865071804",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Standardmjölk Färsk Eko, Arla Ko® Ekologisk, 1.5 lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/standardmjolk-farsk-eko-7310865872999",
+      "ean": "7310865872999",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk 0,5%, Valio, 1.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-lattmjolk-05-6408432202544",
+      "ean": "6408432202544",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Roslagsmjölk Mellanmjölk 1,5% Eko, Roslagsmjölk, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/roslagsmjolk-mellanmjolk-15-eko-7350003111023",
+      "ean": "7350003111023",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Roslagsmjölk Standardmjölk 3%, Roslagsmjölk, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/standardmjolk/roslagsmjolk-standardmjolk-3-7350003111016",
+      "ean": "7350003111016",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk Eko, Arla Ko® Ekologisk, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-eko-7310865058058",
+      "ean": "7310865058058",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 7.3
+        }
+      ]
+    },
+    {
+      "name": "Mjölk Latte Art Eko, Arla®, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/kaffemjolk-baristamjolk/mjolk-latte-art-eko-7310865094629",
+      "ean": "7310865094629",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 21.23
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk, Arla Ko®, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-7310865093530",
+      "ean": "7310865093530",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk 100-pack, Arla®, 100 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 122.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-100-pack-7310865000545",
+      "ean": "7310865000545",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 122.08
+        }
+      ]
+    },
+    {
+      "name": "Humlan Mjölk 1% Eko, Arla®, 1.5 lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/humlan-mjolk-1-eko-7311870011595",
+      "ean": "7311870011595",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.17
+        }
+      ]
+    },
+    {
+      "name": "iKaffe Light, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/ikaffe-light-7394376621994",
+      "ean": "7394376621994",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Mellanmjölk 1.5%, Arla Ko®, 2 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/mellanmjolk/mellanmjolk-15-7311870011458",
+      "ean": "7311870011458",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 27.94
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk, Arla Ko®, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-7310865085733",
+      "ean": "7310865085733",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck iKaffe Churros, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-ikaffe-churros-7394376623912",
+      "ean": "7394376623912",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Eko, Änglamark, 1 l, Erbjudande 2 för 24 kronor, Jämförpris 12 kronor per liter, Ordinarie pris 12 kronor och 95 öre styck, Märkt med Producerad i Sverige EU Lövet KRAV",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-eko-7300170062635",
+      "ean": "7300170062635",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk 1,5%, Valio, 1.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-15-6408432087851",
+      "ean": "6408432087851",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "iKaffe Eko, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/ikaffe-eko-7394376621666",
+      "ean": "7394376621666",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Färsk, Arla Ko®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-farsk-7310865001191",
+      "ean": "7310865001191",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk, Arla Ko®, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-lattmjolk-7310865093523",
+      "ean": "7310865093523",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "iKaffe Vanilla, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/ikaffe-vanilla-7394376622809",
+      "ean": "7394376622809",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Matcha, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-matcha-7394376623769",
+      "ean": "7394376623769",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk, Coop, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-7300156601766",
+      "ean": "7300156601766",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Lättmjölk Eko, Arla Ko® Ekologisk, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/lattmjolk/lattmjolk-eko-7310865057792",
+      "ean": "7310865057792",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 7.3
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk Eko, Arla Ko® Ekologisk, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-eko-7310865075192",
+      "ean": "7310865075192",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk Lång Hållbarhet, Arla®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-lang-hallbarhet-5760466805162",
+      "ean": "5760466805162",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.16
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Matcha Strawberry, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-matcha-strawberry-7394376624094",
+      "ean": "7394376624094",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Havredryck, Oddlygood®, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/glutenfri-havredryck-6430081490928",
+      "ean": "6430081490928",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Delight, Oddlygood®, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-barista-delight-6430081490584",
+      "ean": "6430081490584",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Nutty vanilla, Oddlygood®, 1000ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-barista-nutty-vanilla-6430081491291",
+      "ean": "6430081491291",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Hazelnut, Oddlygood®, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-barista-hazelnut-6430081491277",
+      "ean": "6430081491277",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Risdryck, Alpro, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/risdryck-5411188112549",
+      "ean": "5411188112549",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Matcha Strawberry, Oatly, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-matcha-strawberry-7394376624582",
+      "ean": "7394376624582",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Matcha, Oatly, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/vaxtbaserad-dryck/havredryck-matcha-7394376624551",
+      "ean": "7394376624551",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Kanel, Oddlygood®, 1000 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/kaffemjolk-baristamjolk/havredryck-barista-kanel-6430081491642",
+      "ean": "6430081491642",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista Caramel Waffle, Oddlygood®, 0.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/kaffemjolk-baristamjolk/havredryck-barista-caramel-waffle-6430081491727",
+      "ean": "6430081491727",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk, Coop, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-7300156601803",
+      "ean": "7300156601803",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mjölk, Coop, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mjolk-7300156601759",
+      "ean": "7300156601759",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.33
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mellanmjölk, Coop, 1 l, Lågt pris varje dag, 2 för 28 kronor, Jämförpris 14 kronor per liter, Ordinarie pris 14 kronor och 50 öre styck, Märkt med Producerad i Sverige Svenskt ursprung FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-mellanmjolk-7300156500915",
+      "ean": "7300156500915",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk, Coop, 1 l, Lågt pris varje dag, 2 för 28 kronor, Jämförpris 14 kronor per liter, Ordinarie pris 14 kronor och 50 öre styck, Märkt med Producerad i Sverige Svenskt ursprung FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-7300156500922",
+      "ean": "7300156500922",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk, Coop, 1 liter, Lågt pris varje dag, 2 för 28 kronor, Jämförpris 14 kronor per liter, Ordinarie pris 14 kronor och 50 öre styck, Märkt med Producerad i Sverige FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-lattmjolk-7300156500908",
+      "ean": "7300156500908",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 14
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Standardmjölk 3%, Valio, 1.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-standardmjolk-3-6408432087868",
+      "ean": "6408432087868",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Nocco Electrolyte Blood orange, NOCCO, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-nocco-electrolyte-blood-orange-7340131605891",
+      "ean": "7340131605891",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Joluca Pomegranate Blood Orange, Joluca, 330 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-joluca-pomegranate-blood-orange-7350144680150",
+      "ean": "7350144680150",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Mixed Berries, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-mixed-berries-7350058337188",
+      "ean": "7350058337188",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Mango Lemonad, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-mango-lemonad-7350058336884",
+      "ean": "7350058336884",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin Röd Grape, God Morgon®, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/ovrig-juice/juice-apelsin-rod-grape-7310860007259",
+      "ean": "7310860007259",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 29.81
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange, Fanta, 1.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/fanta-orange-5000112689983",
+      "ean": "5000112689983",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Strawberry Lemonade, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-strawberry-lemonade-7350058336907",
+      "ean": "7350058336907",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Lemon Lime, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-lemon-lime-7350058336938",
+      "ean": "7350058336938",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Nocco Cola, NOCCO, 330 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-nocco-cola-7340131606645",
+      "ean": "7340131606645",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Läsk Orange Zero, Coop, 1.5 l, Lågt pris varje dag, 2 för 27 kronor, Plus 3 kronor pant, Jämförpris 9 kronor per liter, Ordinarie pris 14 kronor och 67 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/lask-orange-zero-7300156600844",
+      "ean": "7300156600844",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 9
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Jordgubb & passionsfrukt, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-jordgubb-passionsfrukt-7350058336891",
+      "ean": "7350058336891",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Pear Limeade, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-pear-limeade-7350058337157",
+      "ean": "7350058337157",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin & mandarin , Bravo, 2 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/ovrig-juice/juice-apelsin-mandarin-7310867561037",
+      "ean": "7310867561037",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Nocco Ramonade, NOCCO, 330ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-nocco-ramonade-7340131606768",
+      "ean": "7340131606768",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Fanta Zero Orange, Fanta, 1.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/fanta-zero-orange-5000112690002",
+      "ean": "5000112690002",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Nocco Grand Sour, NOCCO, 330 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-nocco-grand-sour-7340131606805",
+      "ean": "7340131606805",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Energidryck Celsius Peach Vibe, Celsius, 355 ml, 15-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/energidryck/energidryck-celsius-peach-vibe-7350058336983",
+      "ean": "7350058336983",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Zingo Apelsin Zero, Zingo, 150cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/zingo-apelsin-zero-7310070008909",
+      "ean": "7310070008909",
+      "first_seen": "2026-12-27T00:50:45.317196+00:00",
+      "last_seen": "2026-12-27T00:50:45.317196+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:50:45.317196+00:00",
+          "price": 17.95
+        }
+      ]
     }
   ]
 }
