@@ -230617,6 +230617,5926 @@
           "price": 44.95
         }
       ]
+    },
+    {
+      "name": "Dino Puffs Ost & lök 3 År, GOODIES, 30g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/snacks/dino-puffs-ost-lok-3-ar-7310100778260",
+      "ean": "7310100778260",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Sås Cheese & Chili, Santa Maria, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/tex-mex/sas-salsa/sas-cheese-chili-7311312011268",
+      "ean": "7311312011268",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Ost, Coop, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/riskakor-ost-7340191158146",
+      "ean": "7340191158146",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Smördegsstänger Ost, Coop, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/grissini-krustader/smordegsstanger-ost-7300156592804",
+      "ean": "7300156592804",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Brödpinnar French Twists Ost, Fine Foods, 125 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/ostkex-tilltugg/brodpinnar-french-twists-ost-7350083250322",
+      "ean": "7350083250322",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ost, Friggs, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/majskakor-ost-7350028545094",
+      "ean": "7350028545094",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Mini Ost, Coop, 50 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/majskakor-mini-ost-7340191114401",
+      "ean": "7340191114401",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Snackpack Cheese 10-pack, Friggs, 25 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/glutenfritt-brod/glutenfritt-fikabrod/majskakor-snackpack-cheese-10-pack-7350028546206",
+      "ean": "7350028546206",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Ost, Friggs, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/riskakor-ost-7310186055804",
+      "ean": "7310186055804",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Proteinkakor Ost, Friggs, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/proteinkakor-ost-7350028549061",
+      "ean": "7350028549061",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ost 4-pack, Friggs, 123.2 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/majskakor-riskakor/majskakor-ost-4-pack-7350028549160",
+      "ean": "7350028549160",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Kattgodis Mix Lax & ost, DREAMIES, 60 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/kattmat/kattgodis/kattgodis-mix-lax-ost-5998749123621",
+      "ean": "5998749123621",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Ost, DREAMIES, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/kattmat/kattgodis/kattgodbitar-ost-5998749142783",
+      "ean": "5998749142783",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Ost, DREAMIES, 60 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/kattmat/kattgodis/kattgodbitar-ost-4008429037986",
+      "ean": "4008429037986",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Pizza Ost & Skinka, Coop, 340 g, Fryst, Lågt pris varje dag, 2 för 56 kronor, Jämförpris 82 kronor och 36 öre per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 86 kronor och 15 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-ost-skinka-7340011445463",
+      "ean": "7340011445463",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 82.36
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Ost & Skinka, Coop, 150 g, Fryst, Lågt pris varje dag, 3 för 30 kronor, Jämförpris 66 kronor och 67 öre per kilo, Ordinarie pris 11 kronor och 31 öre styck, Ordinarie jämförpris 75 kronor och 40 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-ost-skinka-7340191147768",
+      "ean": "7340191147768",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 66.67
+        }
+      ]
+    },
+    {
+      "name": "Soppa Ost & broccoli, Blå Band, 7.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-ost-broccoli-7322550033394",
+      "ean": "7322550033394",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Tillskottsfoder Kyckling & ost, Coop, 60 g, Lågt pris varje dag, 2 för 26 kronor, Jämförpris 216 kronor och 67 öre per kilo, Ordinarie pris 14 kronor och 50 öre styck, Ordinarie jämförpris 241 kronor och 67 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 216.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/kattmat/torrfoder/tillskottsfoder-kyckling-ost-7340011488255",
+      "ean": "7340011488255",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 216.67
+        }
+      ]
+    },
+    {
+      "name": "Rödlökscumberland, Tante Juliette, 220g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/pickles-marinerat/rodlokscumberland-5410951900055",
+      "ean": "5410951900055",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Ost, Coop, 200 g, Lågt pris varje dag, 2 för 23 kronor, Jämförpris 57 kronor och 50 öre per kilo, Ordinarie pris 11 kronor och 53 öre styck, Ordinarie jämförpris 57 kronor och 65 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/tex-mex/nachos/tortillachips-ost-7340191168817",
+      "ean": "7340191168817",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 57.5
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Cheese, Santa Maria, 475 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/tex-mex/nachos/tortillachips-cheese-7311312008138",
+      "ean": "7311312008138",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Ost & bacon, Coop, 240 g, Lågt pris varje dag, 2 för 49 kronor, Jämförpris 102 kronor och 09 öre per kilo, Ordinarie pris 26 kronor och 50 öre styck, Ordinarie jämförpris 110 kronor och 42 öre per kilo, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 102.09,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-ost-bacon-7300156599094",
+      "ean": "7300156599094",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 102.09
+        }
+      ]
+    },
+    {
+      "name": "Burkskinka, Tulip, 340g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/kott-fiskkonserver/kott/burkskinka-5762385078979",
+      "ean": "5762385078979",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Classic, Grandiosa, 575g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-classic-7039010547307",
+      "ean": "7039010547307",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Filékorv Ost & bacon, Slaktarkorv, 255g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/filekorv-ost-bacon-7350068854026",
+      "ean": "7350068854026",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Partypuffar Ost, Mjau, 60 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/kattmat/kattgodis/partypuffar-ost-7311030712034",
+      "ean": "7311030712034",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Ost-och Chiaruta, Bonjour, 90 g, Erbjudande 6 för 30 kronor, Erbjudande jämförpris 55 kronor och 55 öre per kilo, Ordinarie pris 6 kronor och 15 öre styck, Ordinarie jämförpris 68 kronor och 33 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/bageri/butiksbakat-brod/ost-och-chiaruta-6416577028073",
+      "ean": "6416577028073",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 55.55
+        }
+      ]
+    },
+    {
+      "name": "Dressing Rhode Island, Eriks Såser, 255 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/dressing/dressing-rhode-island-7350042721276",
+      "ean": "7350042721276",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Ost & Bacongrill , Andersson & Tillman, 300 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/ost-bacongrill-7340063014853",
+      "ean": "7340063014853",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Snack Strings Cheddar, GÖL, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/olkorv/snack-strings-cheddar-5707196354386",
+      "ean": "5707196354386",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Cheddar & Jalapeño , Ridderheims, 50g, Erbjudande 15 kronor styck, Erbjudande jämförpris 300 kronor per kilo, Ordinarie pris 17 kronor och 95 öre styck, Ordinarie jämförpris 359 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 300,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/olkorv/olkorv-cheddar-jalapeo-7392555005702",
+      "ean": "7392555005702",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "name": "Paj Ost & Skinka, Coop, 220 g, Lågt pris varje dag, 3 för 78 kronor, Jämförpris 118 kronor och 19 öre per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 133 kronor och 14 öre per kilo, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 118.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/pajer/paj-ost-skinka-7340191177598",
+      "ean": "7340191177598",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 118.19
+        }
+      ]
+    },
+    {
+      "name": "Paj Ost & Broccoli, Coop, 220 g, Lågt pris varje dag, 3 för 78 kronor, Jämförpris 118 kronor och 19 öre per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 133 kronor och 14 öre per kilo, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 118.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/paj/paj-ost-broccoli-7340191177581",
+      "ean": "7340191177581",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 118.19
+        }
+      ]
+    },
+    {
+      "name": "Korvchips Cheddar Jalapeño, Ridderheims, 80g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/delikatesser/delikatesschark/ovriga-deliprodukter/korvchips-cheddar-jalapeo-7392555002312",
+      "ean": "7392555002312",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Pear Zero, Vitamin Well, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-pear-zero-7340222801034",
+      "ean": "7340222801034",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Sportdryck Cool Blue, Gatorade, 50cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/sportdryck-cool-blue-73165682",
+      "ean": "",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Sportdryck Fruit Punch Zero, Gatorade, 50cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/sportdryck-fruit-punch-zero-73204503",
+      "ean": "",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Sportdryck Lemon, Gatorade, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/sportdryck-lemon-73165699",
+      "ean": "",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Focus Svartvinbär & fläder, Brämhults, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-focus-svartvinbar-flader-7313619003076",
+      "ean": "7313619003076",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Funktionsdryck Ananas & kaktus, Gowell, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/funktionsdryck-ananas-kaktus-7350139071307",
+      "ean": "7350139071307",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Funktionsdryck Jordgubb & lime, Gowell, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/funktionsdryck-jordgubb-lime-7350139071208",
+      "ean": "7350139071208",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Funktionsdryck Tropisk, Gowell, 330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/funktionsdryck-tropisk-7350139071611",
+      "ean": "7350139071611",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Sportdryck Isotonic, WOLVERINE, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/sportdryck-isotonic-7350021426789",
+      "ean": "7350021426789",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck All day Lemonad, Vitamin Well, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-all-day-lemonad-7340222801669",
+      "ean": "7340222801669",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Rehydrate Citron, HYD, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-rehydrate-citron-7311180781188",
+      "ean": "7311180781188",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Rehydrate Jordgubb, HYD, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-rehydrate-jordgubb-7311180781058",
+      "ean": "7311180781058",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Rehydrate Mango, HYD, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-rehydrate-mango-7311180782505",
+      "ean": "7311180782505",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Rehydrate Päron, HYD, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-rehydrate-paron-7311180782383",
+      "ean": "7311180782383",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Wild Berries Zero, Vitamin Well, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-wild-berries-zero-7340222801751",
+      "ean": "7340222801751",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Awake Hallon, Vitamin Well, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-awake-hallon-7340222802109",
+      "ean": "7340222802109",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Antioxidant Persika, Vitamin Well, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-antioxidant-persika-7340222802093",
+      "ean": "7340222802093",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Sportdryck Cool Blue, Gatorade, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/sportdryck-cool-blue-73206590",
+      "ean": "",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Antioxidant Strawberry & Raspberry, Brämhults, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-antioxidant-strawberry-raspberry-7313619002932",
+      "ean": "7313619002932",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Refresh Lemon & Lime, Brämhults, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-refresh-lemon-lime-7313619002949",
+      "ean": "7313619002949",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Funktionsdryck Noccp Peachango, NOCCO, 330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/funktionsdryck-noccp-peachango-7340131606881",
+      "ean": "7340131606881",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Electrolytes Citron & Lime, Vitamin Well, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-electrolytes-citron-lime-7340222802161",
+      "ean": "7340222802161",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Reload Citron & Lime, Vitamin Well, 1.15l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-reload-citron-lime-7340222802239",
+      "ean": "7340222802239",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Hydrate Rabarber & Jordgubb, Vitamin Well, 1.15l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-hydrate-rabarber-jordgubb-7340222802246",
+      "ean": "7340222802246",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Vitamindryck Peach Zero, Vitamin Well, 1.15l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/vitamindryck/vitamindryck-peach-zero-7340222803137",
+      "ean": "7340222803137",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Original , ALOES, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-original-7350021423917",
+      "ean": "7350021423917",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Mountain Dew, Mountain Dew, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/mountain-dew-7310070008374",
+      "ean": "7310070008374",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Mountain Dew, Mountain Dew, 50cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/mountain-dew-7310070008381",
+      "ean": "7310070008381",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Jordgubb, ALOES, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-jordgubb-7350021427090",
+      "ean": "7350021427090",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Original, ALOES, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-original-7350021427076",
+      "ean": "7350021427076",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Original, Aloes, 1500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-original-7350021427083",
+      "ean": "7350021427083",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Cool Piña, NÅBE, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-cool-pia-7340131607123",
+      "ean": "7340131607123",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Original, NÅBE, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-original-7340131607062",
+      "ean": "7340131607062",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Sunny Mango, NÅBE, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-sunny-mango-7340131607031",
+      "ean": "7340131607031",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Aloe Vera Sweet Lemon, NÅBE, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/energidryck-vitaminer/aloe-vera/aloe-vera-sweet-lemon-7340131607116",
+      "ean": "7340131607116",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära, RÅ, 7 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-7391603140440",
+      "ean": "7391603140440",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära & gurkmeja, RÅ, 65 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-gurkmeja-7350088711781",
+      "ean": "7350088711781",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Koncentrat Tranbär, Jokk, 0.25 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juicekoncentrat/bardryck-koncentrat-tranbar-7310861008699",
+      "ean": "7310861008699",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära, RÅ, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-7350088711682",
+      "ean": "7350088711682",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Juice Katrinplommon, Friggs, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/juice-katrinplommon-7310186010278",
+      "ean": "7310186010278",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "RÅ Rödbeta , RÅ, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/ra-rodbeta-7391603140129",
+      "ean": "7391603140129",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "RÅ Frisk Shot, RÅ, 65 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/ra-frisk-shot-7350088710470",
+      "ean": "7350088710470",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Juice Ananas, Fontana, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/juice-ananas-5290074002238",
+      "ean": "5290074002238",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Ingefära Shot Med Gurkmeja, RÅ, 50 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/ingefara-shot-med-gurkmeja-7350088711774",
+      "ean": "7350088711774",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära & Gurkmeja, Rynkeby, 0,5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-gurkmeja-5705001432113",
+      "ean": "5705001432113",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Koncentrat Melon Päron, Kiviks, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juicekoncentrat/fruktdryck-koncentrat-melon-paron-7314720721316",
+      "ean": "7314720721316",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära, Rynkeby, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-5705001432052",
+      "ean": "5705001432052",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Kolsyrad fruktdryck Crush Skogsbär, Loka, 140cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/kolsyrad-fruktdryck-crush-skogsbar-7310401056166",
+      "ean": "7310401056166",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Blåbär Eko, Finnerödja, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/bardryck-blabar-eko-7392128810016",
+      "ean": "7392128810016",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple Koncentrat Eko, Änglamark, 200 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juicekoncentrat/juice-apple-koncentrat-eko-7340191141254",
+      "ean": "7340191141254",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Bärdryck Havtorn Eko, Finnerödja, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/bardryck-havtorn-eko-7392128810054",
+      "ean": "7392128810054",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 38.33
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Strawberry, Coop, 200 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 4.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/fruktdryck-strawberry-7340191151000",
+      "ean": "7340191151000",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 4.68
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära & chili Eko, RÅ, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-chili-eko-7350088711576",
+      "ean": "7350088711576",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Juicekoncentrat Apelsin Eko, Änglamark, 200 mlt, Erbjudande 3 för 65 kronor, Erbjudande jämförpris 108 kronor och 35 öre per liter, Ordinarie pris 25 kronor och 50 öre styck, Ordinarie jämförpris 127 kronor och 50 öre per liter, Märkt med FSC för hållbart skogsbruk EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 108.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juicekoncentrat/juicekoncentrat-apelsin-eko-7340191141247",
+      "ean": "7340191141247",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 108.35
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Mango, Kiviks, 1.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/fruktdryck-mango-7314720734132",
+      "ean": "7314720734132",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple, Kiviks, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/appeljuice/juice-apple-7314720719856",
+      "ean": "7314720719856",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Juice Äpple, Kiviks Musteri, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/appeljuice/juice-apple-7314720719603",
+      "ean": "7314720719603",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Juice Apelsin, Kiviks Musteri, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/apelsinjuice/juice-apelsin-7314720710501",
+      "ean": "7314720710501",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.19
+        }
+      ]
+    },
+    {
+      "name": "Juice Rödbeta Eko, Kung Markatta, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/gronsaksjuice/juice-rodbeta-eko-7391835917803",
+      "ean": "7391835917803",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Päron, LOWCALY, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/fruktdryck-paron-7350068291968",
+      "ean": "7350068291968",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Juice Strawberry, LOWCALY, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/juice-strawberry-7350068292965",
+      "ean": "7350068292965",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Nektar apelsin, Xtra, 1500 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/apelsinjuice/nektar-apelsin-7340191159891",
+      "ean": "7340191159891",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära & citron, Herrljunga Musteri, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-citron-7312720080303",
+      "ean": "7312720080303",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära & gurkmeja, Herrljunga Musteri, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-gurkmeja-7312720080327",
+      "ean": "7312720080327",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Shot Äpple, ingefära & citron, Herrljunga Musteri, 2 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 156.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-apple-ingefara-citron-7312720080150",
+      "ean": "7312720080150",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 156.16
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Koncentrat Fläderblom, Kiviks, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juicekoncentrat/fruktdryck-koncentrat-fladerblom-7314720723310",
+      "ean": "7314720723310",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Juice röd grapefrukt & apelsin, Coop, 1000 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/juice-rod-grapefrukt-apelsin-7340191150829",
+      "ean": "7340191150829",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Körsbärsdryck, LAVI, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/korsbarsdryck-8684862901075",
+      "ean": "8684862901075",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Granatäppeljuice, LAVI, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/granatappeljuice-8684862900085",
+      "ean": "8684862900085",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära, granatäpple & vinbär, RÅ, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-granatapple-vinbar-7350088712009",
+      "ean": "7350088712009",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Rödbetsjuice Eko, HEALTHYCO, 1000 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/rodbetsjuice-eko-7350021427168",
+      "ean": "7350021427168",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Citron Shot med Ingefära Eko, RÅ, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/citron-shot-med-ingefara-eko-7350088711866",
+      "ean": "7350088711866",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Guava, Fontana, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/fruktdryck-guava-5290074003716",
+      "ean": "5290074003716",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära Granatäpple & vinbär, RÅ, 65 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-granatapple-vinbar-7350088712030",
+      "ean": "7350088712030",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Läsk Limonata 6-pack, SanPellegrino, 6x330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/lask-limonata-6-pack-8002270286964",
+      "ean": "8002270286964",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 68.1
+        }
+      ]
+    },
+    {
+      "name": "Läsk Aranciata 6-pack, San Pellegrino, 6x330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/lask-aranciata-6-pack-8002270236952",
+      "ean": "8002270236952",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 68.1
+        }
+      ]
+    },
+    {
+      "name": "Kolsyrad fruktdryck Tasty Päron, Smakis, 33 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/kolsyrad-fruktdryck-tasty-paron-7311678200337",
+      "ean": "7311678200337",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Kolsyrad fruktdryck Tasty Apelsin, Smakis, 33 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/kolsyrad-fruktdryck-tasty-apelsin-7311678100330",
+      "ean": "7311678100330",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Kolsyrad fruktdryck Tasty Äpple, Smakis, 33 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/fruktdryck/kolsyrad-fruktdryck-tasty-apple-7311678300334",
+      "ean": "7311678300334",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Berry Energise, Innocent, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/smoothie/smoothie-berry-energise-5038862019620",
+      "ean": "5038862019620",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Green Antioxidant, Innocent, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/smoothie/smoothie-green-antioxidant-5038862021371",
+      "ean": "5038862021371",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Shot Ingefära, RÅ, 1500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/juiceshots/shot-ingefara-7350088712160",
+      "ean": "7350088712160",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 93
+        }
+      ]
+    },
+    {
+      "name": "Juice Morot, Kung Markatta, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/gronsaksjuice/juice-morot-7391835920629",
+      "ean": "7391835920629",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 58.1
+        }
+      ]
+    },
+    {
+      "name": "Chokladmjölk Pucko Original, Cocio, 600 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/dryck-smamal/chokladmjolk-pucko-original-5711953023620",
+      "ean": "5711953023620",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.93
+        }
+      ]
+    },
+    {
+      "name": "Baguette Pepperoni 2-pack, Dr. Oetker, 2 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/baguette-pepperoni-2-pack-4001724056249",
+      "ean": "4001724056249",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Baguette Bolognaise 2-pack, Dr. Oetker, 2 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/baguette-bolognaise-2-pack-4001724056348",
+      "ean": "4001724056348",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Vårrullar Vegetariska, Julles, 300 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/varrullar-vegetariska-7350004665389",
+      "ean": "7350004665389",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Paj Köttfärs, Dafgårds, 240 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/paj/paj-kottfars-7310960056065",
+      "ean": "7310960056065",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Paj Taco, Dafgårds, 240 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/paj/paj-taco-7310960056072",
+      "ean": "7310960056072",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Pizza Mozzarella, Tony's Pizza, 500 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-mozzarella-7350076363251",
+      "ean": "7350076363251",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Kebab Kyckling, Schysst käk, 520 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kebab-kyckling-7350090452467",
+      "ean": "7350090452467",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 66.95
+        }
+      ]
+    },
+    {
+      "name": "Medaljong Cordon Bleu, Scan, 450 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/medaljong-cordon-bleu-7300298737002",
+      "ean": "7300298737002",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 61.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilé Skivad Citron, Vitlök & Chili, Guldfågeln, 425 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklingfile-skivad-citron-vitlok-chili-7313940268014",
+      "ean": "7313940268014",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Grov Lantfralla 4-pack, Fria, 4 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfri-grov-lantfralla-4-pack-7330242260218",
+      "ean": "7330242260218",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Cookie dough, MixWell, 240 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfri-cookie-dough-7331787004596",
+      "ean": "7331787004596",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Snackpizza Meat Feast, Moilas Gluten-Free, 100 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/glutenfri-snackpizza-meat-feast-6431903740689",
+      "ean": "6431903740689",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Schnitzel Cheese & Broccoli, Quorn, 240g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/vegetariskt/fars-file-bitar/schnitzel-cheese-broccoli-5019503011678",
+      "ean": "5019503011678",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 41.95
+        }
+      ]
+    },
+    {
+      "name": "Crispy Nuggets, Quorn, 396g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/vegetariskt/fars-file-bitar/crispy-nuggets-5019503049404",
+      "ean": "5019503049404",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Hjortskav, Gårdsvilt, 240g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/ovriga-bar/hjortskav-7350113352378",
+      "ean": "7350113352378",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 61.95
+        }
+      ]
+    },
+    {
+      "name": "Blomkålsris, Änglamark, 350 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/blomkalsris-7340191136199",
+      "ean": "7340191136199",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Bao Bröd 6-pack, Planets Pride, 270g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/brod/bao-brod-6-pack-5710881383950",
+      "ean": "5710881383950",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Oxpytt, Coop, 1000 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/oxpytt-7340191177918",
+      "ean": "7340191177918",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Kebab Beef, Xtra, 700 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/kebab-beef-7340191188563",
+      "ean": "7340191188563",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 98
+        }
+      ]
+    },
+    {
+      "name": "Sugar Snaps, Coop, 250 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/sugar-snaps-7340191190795",
+      "ean": "7340191190795",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Pizza Capricciosa, Coop, 355 g, Fryst, Lågt pris varje dag, 2 för 56 kronor, Jämförpris 78 kronor och 88 öre per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 82 kronor och 51 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-capricciosa-7340191190849",
+      "ean": "7340191190849",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 78.88
+        }
+      ]
+    },
+    {
+      "name": "Tryffel Pistage, Con Amore, 150 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/tarta-paj-dessert/tryffel-pistage-7350164231998",
+      "ean": "7350164231998",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Pizza Maggan, Deglabbet, 400 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-maggan-7350156060100",
+      "ean": "7350156060100",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 93
+        }
+      ]
+    },
+    {
+      "name": "Pizza Pepe , Deglabbet, 450 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-pepe-7350156060070",
+      "ean": "7350156060070",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 93
+        }
+      ]
+    },
+    {
+      "name": "Kebab Kyckling, Xtra, 700 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kebab-kyckling-7340191188570",
+      "ean": "7340191188570",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 78.5
+        }
+      ]
+    },
+    {
+      "name": "Jordgubbar, Coop, 300 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/jordgubbar/jordgubbar-7340191190825",
+      "ean": "7340191190825",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Smördeg, Coop, 400 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/matlagning-bakning/smordeg-7300156578723",
+      "ean": "7300156578723",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Wienerbröd 10-pack, Findus, 400g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/fikabrod/wienerbrod-10-pack-7310500000350",
+      "ean": "7310500000350",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Hjortstek Benfri, Åke P Fågel & Vilt, 1000 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 354,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/hjortstek-benfri-2376245800001",
+      "ean": "2376245800001",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 354
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Vallmofralla, Fria, 4 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfri-vallmofralla-7330242200863",
+      "ean": "7330242200863",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Pizza Hawaii, Coop, 350 g, Fryst, Lågt pris varje dag, 2 för 56 kronor, Jämförpris 80 kronor per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 83 kronor och 69 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-hawaii-7340011445487",
+      "ean": "7340011445487",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "Vårrulle Nötkött 6-pack, Daloon, 600 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/varrulle-notkott-6-pack-5741200318735",
+      "ean": "5741200318735",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Vårrulle Grönsaker 6-pack, Daloon, 600 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/varrulle-gronsaker-6-pack-5741200318728",
+      "ean": "5741200318728",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Nötfärs Halal, Qibbla Halal, 750 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/kott/notfars-halal-7330989000962",
+      "ean": "7330989000962",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 103
+        }
+      ]
+    },
+    {
+      "name": "Avokado Tärnad, Coop, 250 grm, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/avokado-tarnad-7300156505897",
+      "ean": "7300156505897",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Lökringar, Lindströms Bites, 450g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/ovrig-fardigmat/lokringar-7350004661473",
+      "ean": "7350004661473",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Älgfärs, Åke P Fågel & Vilt, 500 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 114.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/algfars-2376265200003",
+      "ean": "2376265200003",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 114.5
+        }
+      ]
+    },
+    {
+      "name": "Älggrytkött , Åke P Fågel &Vilt, 700 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 171.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/alggrytkott-2376265000009",
+      "ean": "2376265000009",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 171.58
+        }
+      ]
+    },
+    {
+      "name": "Rådjursstek Benfri, Åke P Fågel & Vilt, 800 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 299.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/radjursstek-benfri-2376240600002",
+      "ean": "2376240600002",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 299.2
+        }
+      ]
+    },
+    {
+      "name": "Älginnerfilé, Åke P Fågel & Vilt, 1200 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 934.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/alginnerfile-2376263000001",
+      "ean": "2376263000001",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 934.8
+        }
+      ]
+    },
+    {
+      "name": "Vildsvinsskav, åke P Fågel & Vilt, 400 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/vildsvinsskav-7393670000047",
+      "ean": "7393670000047",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 97.48
+        }
+      ]
+    },
+    {
+      "name": "Renskav , åke P Fågel & Vilt, 400gr, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 155.21,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/vilt/renskav-7393670000023",
+      "ean": "7393670000023",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 155.21
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Toblerone, ALMONDY, 400g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/tarta-paj-dessert/mandeltarta-toblerone-7312930002201",
+      "ean": "7312930002201",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Original 9-pack, Billys, 9 pack, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-original-9-pack-7310960024415",
+      "ean": "7310960024415",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Capricciosa, Billys, 170 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-capricciosa-7310960039884",
+      "ean": "7310960039884",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Pizza Mozzarella, Coop, 350 g, Fryst, Lågt pris varje dag, 2 för 56 kronor, Jämförpris 80 kronor per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 83 kronor och 69 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-mozzarella-7340011445470",
+      "ean": "7340011445470",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "Kycklingnuggets, Xtra, 1 kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklingnuggets-7300156578693",
+      "ean": "7300156578693",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Daim, ALMONDY, 400g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/tarta-paj-dessert/mandeltarta-daim-7312930000382",
+      "ean": "7312930000382",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Ärter Små, Findus, 250g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/arter-sma-7310500031316",
+      "ean": "7310500031316",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Pizza Salami, Coop, 350 g, Fryst, Lågt pris varje dag, 2 för 56 kronor, Jämförpris 80 kronor per kilo, Ordinarie pris 29 kronor och 29 öre styck, Ordinarie jämförpris 83 kronor och 69 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-salami-7340011445494",
+      "ean": "7340011445494",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Släta Bullar, Fria, 4 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfria-slata-bullar-7330242200665",
+      "ean": "7330242200665",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Småbröd Morot 4-pack, Elovena, 400g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfria-smabrod-morot-4-pack-6411200107446",
+      "ean": "6411200107446",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Mandeltårta Salted Caramel, ALMONDY, 420g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/tarta-paj-dessert/mandeltarta-salted-caramel-7312930008975",
+      "ean": "7312930008975",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Avokado Ätmogen 3-pack, COOP. Chile, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/avokado/avokado-atmogen-3-pack-7300156589538",
+      "ean": "7300156589538",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Pinjenötter Naturella, Exotic Snacks, 50g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/pinjenotter-naturella-7391814009819",
+      "ean": "7391814009819",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 52.3
+        }
+      ]
+    },
+    {
+      "name": "Nötter Enjoy Mix, Nutisal, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notter-enjoy-mix-7310350121243",
+      "ean": "7310350121243",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Nötter Festival Mix, Nutisal, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notter-festival-mix-7350040162637",
+      "ean": "7350040162637",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Nötter Gourmé Mix Salted, Nutisal, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notter-gourme-mix-salted-7350040162651",
+      "ean": "7350040162651",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Mandlar Rostade & saltade, Coop, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/mandlar-rostade-saltade-7340191145054",
+      "ean": "7340191145054",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Salt, Coop, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-honung-salt-7340191102354",
+      "ean": "7340191102354",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Hallon Eko, Änglamark, 225 g, Fryst, Erbjudande 2 för 68 kronor, Erbjudande jämförpris 151 kronor och 11 öre per kilo, Ordinarie pris 34 kronor och 95 öre styck, Ordinarie jämförpris 155 kronor och 33 öre per kilo, Märkt med Nyckelhålet EU Lövet KRAV",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 151.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/hallon/hallon-eko-7340191174313",
+      "ean": "7340191174313",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 151.11
+        }
+      ]
+    },
+    {
+      "name": "Blåbär, Coop, 250 g, Fryst, Lågt pris varje dag, 2 för 41 kronor, Jämförpris 82 kronor per kilo, Ordinarie pris 22 kronor och 50 öre styck, Ordinarie jämförpris 90 kronor per kilo, Märkt med Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/blabar-7340011345855",
+      "ean": "7340011345855",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 82
+        }
+      ]
+    },
+    {
+      "name": "Bärmix, Coop, 250 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/ovriga-bar/barmix-7340191153783",
+      "ean": "7340191153783",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Broccoli Eko,  Klass 1. Spanien, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/blomkal-broccoli/broccoli-eko-8437012715837",
+      "ean": "8437012715837",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Persiljerot Eko,  Klass 1. Sverige, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/persiljerot-eko-7313301106566",
+      "ean": "7313301106566",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Palsternacka,  Klass 1. Sverige, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/palsternacka-7340007910548",
+      "ean": "7340007910548",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Rödbetor Förkokta, Steglinge. Klass 1, 500 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/rodbetor-forkokta-7331353900710",
+      "ean": "7331353900710",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.9
+        }
+      ]
+    },
+    {
+      "name": "Svartrot Eko,  Klass 1. Nederländerna, 375 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/svartrot-eko-7340007905476",
+      "ean": "7340007905476",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Rotselleri,  Klass 1. Sverige, 1750 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/rotselleri-2317458500005",
+      "ean": "2317458500005",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Kålrot Hel,  Klass 1. Sverige, 1450 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/kalrot-hel-2317474700007",
+      "ean": "2317474700007",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Palsternacka,  Klass 1. Sverige, 200 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-rotfrukter/palsternacka-2317305300000",
+      "ean": "2317305300000",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Tropisk Mango 6 Mån, SEMPER, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/smoothie-tropisk-mango-6-man-7310100701367",
+      "ean": "7310100701367",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Yogo Jordgubb 6 Mån, SEMPER, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/smoothie-yogo-jordgubb-6-man-7310100701855",
+      "ean": "7310100701855",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Russin, Xtra, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-7340191179448",
+      "ean": "7340191179448",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Babyspenat, COOP. Sverige, 65 g, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 223 kronor och 08 öre per kilo, Ordinarie pris 16 kronor och 90 öre styck, Ordinarie jämförpris 260 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 223.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/babyspenat-7300156598806",
+      "ean": "7300156598806",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 223.08
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Svarta, Risenta, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/sesamfron-svarta-7311311024719",
+      "ean": "7311311024719",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Vallmofrön, Risenta, 250g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/vallmofron-7311311024726",
+      "ean": "7311311024726",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 60.5
+        }
+      ]
+    },
+    {
+      "name": "Russin Soltorkade Eko, Saltå Kvarn, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-soltorkade-eko-7317731501205",
+      "ean": "7317731501205",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Rostade & Saltade, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-rostade-saltade-7340191102408",
+      "ean": "7340191102408",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Knatter Frukt, Brynild, 80g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/godis/godispasar/knatter-frukt-7041111138445",
+      "ean": "7041111138445",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Spesial, Den Lille Nøttefabrikken, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-spesial-7041111130890",
+      "ean": "7041111130890",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Smoked Red Pepper, Den Lille Nöttefabrikken, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-smoked-red-pepper-7041111145818",
+      "ean": "7041111145818",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor Rostade & saltade, Risenta, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/solroskarnor-rostade-saltade-7312631211322",
+      "ean": "7312631211322",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter, Den Lille Nöttefabrikken, 250g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-7041111153981",
+      "ean": "7041111153981",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 59.58
+        }
+      ]
+    },
+    {
+      "name": "Isbergsallat,  Klass 1. Spanien, 725 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/sallad-groddar/isbergsallat-2317406100004",
+      "ean": "2317406100004",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Stjälkselleri ,  Klass 1. Sverige, 200 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-gronsaker/stjalkselleri-7394048880155",
+      "ean": "7394048880155",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Frukt Äpple & banan 6 Mån, SEMPER, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/smoothie-frukt-apple-banan-6-man-7310100701282",
+      "ean": "7310100701282",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Yogo Aprikos 6 Mån, Semper, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/smoothie-yogo-aprikos-6-man-7310100701930",
+      "ean": "7310100701930",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Rädisor Strut,  Klass 1. Nederländerna, 125 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-gronsaker/radisor-strut-8717524140014",
+      "ean": "8717524140014",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 9.9
+        }
+      ]
+    },
+    {
+      "name": "Min Frukt Smoothie Äpple & mango 6 Mån, Nestlé, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/min-frukt-smoothie-apple-mango-6-man-7613034381385",
+      "ean": "7613034381385",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Gräslök, COOP. Marocko, 20 g, Erbjudande 2 för 20 kronor, Erbjudande jämförpris 500 kronor per kilo, Ordinarie pris 11 kronor och 90 öre styck, Ordinarie jämförpris 595 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 500,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/graslok-7300156599872",
+      "ean": "7300156599872",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "name": "Säsongsmix Eko, Änglamark. Sverige, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/sasongsmix-eko-7300156597533",
+      "ean": "7300156597533",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Babyspenat Eko, Änglamark. Sverige, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/babyspenat-eko-7300156598769",
+      "ean": "7300156598769",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Krispig Kålmix, COOP. Sverige, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/krispig-kalmix-7300156598783",
+      "ean": "7300156598783",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.9
+        }
+      ]
+    },
+    {
+      "name": "Rucola Eko, Änglamark. Sverige, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/rucola-eko-7300156598776",
+      "ean": "7300156598776",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Säsongsmix, COOP. Sverige, 65 g, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 223 kronor och 08 öre per kilo, Ordinarie pris 16 kronor och 90 öre styck, Ordinarie jämförpris 260 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 223.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/sasongsmix-7300156598820",
+      "ean": "7300156598820",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 223.08
+        }
+      ]
+    },
+    {
+      "name": "Rucola, COOP. Sverige, 65 g, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 223 kronor och 08 öre per kilo, Ordinarie pris 16 kronor och 90 öre styck, Ordinarie jämförpris 260 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 223.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/rucola-7300156598790",
+      "ean": "7300156598790",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 223.08
+        }
+      ]
+    },
+    {
+      "name": "Mâche, COOP. Sverige, 65 g, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 223 kronor och 08 öre per kilo, Ordinarie pris 16 kronor och 90 öre styck, Ordinarie jämförpris 260 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 223.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/mache-7300156598813",
+      "ean": "7300156598813",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 223.08
+        }
+      ]
+    },
+    {
+      "name": "Småbladsmix, COOP. Sverige, 65 g, Lågt pris varje dag, 2 för 29 kronor, Jämförpris 223 kronor och 08 öre per kilo, Ordinarie pris 16 kronor och 90 öre styck, Ordinarie jämförpris 260 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 223.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/smabladsmix-7300156598837",
+      "ean": "7300156598837",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 223.08
+        }
+      ]
+    },
+    {
+      "name": "Linfrön Hela, Risenta, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/linfron-hela-7311311024641",
+      "ean": "7311311024641",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Pumpakärnor, Risenta, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/pumpakarnor-7311311024672",
+      "ean": "7311311024672",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Skalade, Risenta, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/sesamfron-skalade-7311311024658",
+      "ean": "7311311024658",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor, Risenta, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/solroskarnor-7311311025105",
+      "ean": "7311311025105",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 53.95
+        }
+      ]
+    },
+    {
+      "name": "Cashewkärnor, Risenta, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/mellanmal/notter/cashewkarnor-7312630801043",
+      "ean": "7312630801043",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 69.04
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Oskalade, Risenta, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/sesamfron-oskalade-7311311024665",
+      "ean": "7311311024665",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 34.42
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön, Risenta, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/chiafron-7311311024702",
+      "ean": "7311311024702",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor, Risenta, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/solroskarnor-7311311024689",
+      "ean": "7311311024689",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor Rostade, Risenta, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/solroskarnor-rostade-7312631211308",
+      "ean": "7312631211308",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Ingefära,  Klass 1. Kina, Ca 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-gronsaker/ingefara-2317461200008",
+      "ean": "2317461200008",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "name": "Pumpa Butternut,  Klass 1. Spanien, 1100 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-gronsaker/pumpa-butternut-2317475900000",
+      "ean": "2317475900000",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Stjälkselleri Eko,  Klass 1. Sverige, 200 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/ovriga-gronsaker/stjalkselleri-eko-7330606040302",
+      "ean": "7330606040302",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Sommar Jordgubb 6 Mån, SEMPER, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/mellanmal/smoothie-sommar-jordgubb-6-man-7310100701442",
+      "ean": "7310100701442",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Nappar Frukt, HARIBO, 80g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/godis/godispasar/nappar-frukt-5996379193724",
+      "ean": "5996379193724",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Snacks nötblandning ChocoCrunch, Den Lille Nøttefabrikken, 160g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/snacks-notblandning-chococrunch-7041111157347",
+      "ean": "7041111157347",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Trippel, Den Lille Nøttefabrikken, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-trippel-7041111153462",
+      "ean": "7041111153462",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Müsli Guld Original, AXA, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/musli/musli-guld-original-5701029160823",
+      "ean": "5701029160823",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Jordgubbar, Coop, 300 g, Fryst, Lågt pris varje dag, 2 för 48 kronor, Jämförpris 80 kronor per kilo, Ordinarie pris 26 kronor och 45 öre styck, Ordinarie jämförpris 88 kronor och 17 öre per kilo, Märkt med Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/jordgubbar/jordgubbar-7340191172159",
+      "ean": "7340191172159",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "Sköljmedel Frukt, trädgård & värme, COOP, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/stad-tvatt/skoljmedel/skoljmedel-frukt-tradgard-varme-7300156584588",
+      "ean": "7300156584588",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Blåbär, Coop, 250 g, Fryst, Lågt pris varje dag, 2 för 60 kronor, Jämförpris 120 kronor per kilo, Ordinarie pris 35 kronor och 95 öre styck, Ordinarie jämförpris 143 kronor och 80 öre per kilo, Märkt med Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 120,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/blabar-7340191174320",
+      "ean": "7340191174320",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Kanelbulle, DAVE & JON'S, 125g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/dadlar-kanelbulle-7350054797474",
+      "ean": "7350054797474",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Koriander, COOP. Klass 1. Spanien, 25 g, Erbjudande 2 för 20 kronor, Erbjudande jämförpris 400 kronor per kilo, Ordinarie pris 13 kronor och 90 öre styck, Ordinarie jämförpris 556 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 400,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/koriander-7300156599728",
+      "ean": "7300156599728",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "name": "Kruspersilja, COOP. Spanien, 20 g, Erbjudande 2 för 20 kronor, Erbjudande jämförpris 500 kronor per kilo, Ordinarie pris 12 kronor och 26 öre styck, Ordinarie jämförpris 613 kronor per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 500,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/kruspersilja-7300156599858",
+      "ean": "7300156599858",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "name": "Bladpersilja, COOP. Spanien, 50 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/bladpersilja-7300156599841",
+      "ean": "7300156599841",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Krispig Mix, Coop. Klass 1. Sverige, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/krispig-mix-7300156583819",
+      "ean": "7300156583819",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Sallad Underbar Mix, Coop. Sverige, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/sallad-underbar-mix-7300156583802",
+      "ean": "7300156583802",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Basilika Eko, Änglamark. Sverige, 225 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/basilika-eko-7340011406976",
+      "ean": "7340011406976",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Avokado Mogen, Coop. Klass 1. Chile, 170 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/avokado/avokado-mogen-8718403470208",
+      "ean": "8718403470208",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Russin 6-pack, Sun Maid, 6x42,5 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-6-pack-41143020173",
+      "ean": "41143020173",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Russin, Sun Maid, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-41143028919",
+      "ean": "41143028919",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Russin, Sun Maid, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-41143024324",
+      "ean": "41143024324",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Melon Galia,  Klass 1. Brasilien, 950 gram ungefärlig vikt, Erbjudande 19 kronor och 90 öre per kilo, Erbjudande 18 kronor och 91 öre styck, Ordinarie pris 33 kronor och 16 öre styck, Ordinarie jämförpris 34 kronor och 90 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/melon/melon-galia-2317432600004",
+      "ean": "2317432600004",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 33.16
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter rostade & saltade, Coop, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-rostade-saltade-7340191145023",
+      "ean": "7340191145023",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Mixer Citrus Fruits Zero, Schweppes, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/drinkmix/mixer-citrus-fruits-zero-7310070006851",
+      "ean": "7310070006851",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.2
+        }
+      ]
+    },
+    {
+      "name": "Morötter, COOP. Klass 1. Sverige, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/morotter/morotter-7300156476319",
+      "ean": "7300156476319",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 13.9
+        }
+      ]
+    },
+    {
+      "name": "Crispsallat,  Klass 1. Danmark, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/sallad-groddar/crispsallat-7323130118593",
+      "ean": "7323130118593",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 34.9
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Eko, Änglamark, 80 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/valnotter/valnotter-eko-7340191162365",
+      "ean": "7340191162365",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön, Kung Markatta, 275 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/chiafron-7391835921190",
+      "ean": "7391835921190",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 63.66
+        }
+      ]
+    },
+    {
+      "name": "Mandelsplitter, Dr.Oetker, 50g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/ovriga-notter/mandelsplitter-5701073065099",
+      "ean": "5701073065099",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18
+        }
+      ]
+    },
+    {
+      "name": "Pak Choi 2-pack,  Klass 1. Spanien, Ca 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/kal/pak-choi-2-pack-7340007911392",
+      "ean": "7340007911392",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Broccoli, COOP. Klass 1. Sverige, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/blomkal-broccoli/broccoli-7300156591463",
+      "ean": "7300156591463",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Broccoli, COOP. Klass 1. Spanien, 250 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/blomkal-broccoli/broccoli-7340007900570",
+      "ean": "7340007900570",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 14.9
+        }
+      ]
+    },
+    {
+      "name": "Vardagsmix, COOP. Sverige, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/vardagsmix-7300150031514",
+      "ean": "7300150031514",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Spenat, COOP. Sverige, 200 g ,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/spenat-7300156462954",
+      "ean": "7300156462954",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 17.9
+        }
+      ]
+    },
+    {
+      "name": "Babyspenat Eko, Änglamark. Sverige, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/fardigskuret/babyspenat-eko-7300156593511",
+      "ean": "7300156593511",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Frukt-snacks russin sura blå hallon, Sun Maid, 28g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/frukt-snacks-russin-sura-bla-hallon-41143050538",
+      "ean": "41143050538",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Frukt-snacks sur vattenmelon, Sun Maid, 28g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/frukt-snacks-sur-vattenmelon-41143050576",
+      "ean": "41143050576",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Cashew Extra Stora, Exotic Snacks, 120g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashew-extra-stora-7391814009673",
+      "ean": "7391814009673",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Chili flakes, Nutisal, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/jordnotter/jordnotter-chili-flakes-4740085315052",
+      "ean": "4740085315052",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Peacemärke Jordgubb & Lakrits, DAVE & JON'S, 125g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/dadlar-peacemarke-jordgubb-lakrits-7350054797504",
+      "ean": "7350054797504",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Dadlar S-Märke Supersur Ananas & Citron, DAVE & JON'S, 125g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/dadlar-s-marke-supersur-ananas-citron-7350054797511",
+      "ean": "7350054797511",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Torkad Mango Ginger & Lime, DAVE & JON'S, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/torkad-mango-ginger-lime-7350054797337",
+      "ean": "7350054797337",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Mandlar Skållade, Coop, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/ovriga-notter/mandlar-skallade-7340191177895",
+      "ean": "7340191177895",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Torkad Mango, Exotic Snacks, 180g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.37,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/torkad-mango-7391814009468",
+      "ean": "7391814009468",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 34.37
+        }
+      ]
+    },
+    {
+      "name": "Apelsinmarmelad, St. Dalfour, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/sylt-marmelad-ovrigt/marmelad/apelsinmarmelad-5014271006581",
+      "ean": "5014271006581",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Nøtti Frutti Tropicana, Den Lille Nøttefabrikken, 160g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/notti-frutti-tropicana-7041111158412",
+      "ean": "7041111158412",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Russin 9-pack, Bamse, 9-pack,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/snacks/russin-9-pack-5708413039208",
+      "ean": "5708413039208",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Russin, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-7340191178564",
+      "ean": "7340191178564",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Böngroddar Eko, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/sallad-groddar/bongroddar-eko-7394048008580",
+      "ean": "7394048008580",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 18.9
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Saltade, Exotic Snacks, 275 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/jordnotter/jordnotter-saltade-7391814010563",
+      "ean": "7391814010563",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Torkad mango, Exotic Snacks, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/torkad-mango-7391814009598",
+      "ean": "7391814009598",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Torkad Papaya, Exotic Snacks, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/torkad-papaya-7391814010570",
+      "ean": "7391814010570",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter, Xtra, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-7340191180581",
+      "ean": "7340191180581",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 69.5
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & havssalt, Exotic Snacks, 150g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.06,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-honung-havssalt-7391814007365",
+      "ean": "7391814007365",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 39.06
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Chili, Den Lille Nøttefabrikken, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-honung-chili-7041111159648",
+      "ean": "7041111159648",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix med Chilinötter, Den Lille Nøttefabrikken, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-med-chilinotter-7041111159655",
+      "ean": "7041111159655",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Hallon,  Klass 1. Spanien, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/bar/hallon-7340007901713",
+      "ean": "7340007901713",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 59
+        }
+      ]
+    },
+    {
+      "name": "Crisp corn, Exotic Snacks, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/notter-torkad-frukt/karnor-froer/crisp-corn-7391814010693",
+      "ean": "7391814010693",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Russin minipack 6-pack, Saltå Kvarn, 6x14g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/russin-minipack-6-pack-7317731504701",
+      "ean": "7317731504701",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Nötblandning Eldig, Gårdsnötter, 140g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notblandning-eldig-7391814010761",
+      "ean": "7391814010761",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Svamp Kastanjechampinjon,  Klass 1. Sverige, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/svamp/svamp-kastanjechampinjon-7350024632019",
+      "ean": "7350024632019",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.9
+        }
+      ]
+    },
+    {
+      "name": "Sköljmedel Raspberry & Jasmin, Softlan, 850 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/stad-tvatt/skoljmedel/skoljmedel-raspberry-jasmin-8718951810235",
+      "ean": "8718951810235",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Mango Med Mjölkchoklad, DAVE & JON'S, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/mango-med-mjolkchoklad-7350054797603",
+      "ean": "7350054797603",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Koladadlar i Mjölkchoklad, DAVE & JON'S, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/koladadlar-i-mjolkchoklad-7350054797634",
+      "ean": "7350054797634",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Nøtti Frutti, Den Lille Nøttefabrikken, 230 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/torkad-frukt/notti-frutti-7041111159662",
+      "ean": "7041111159662",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Svamp Shimeji Brun,  Kina, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/svamp/svamp-shimeji-brun-8719324855754",
+      "ean": "8719324855754",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Svamp Champinjon,  Sverige, 250 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/svamp/svamp-champinjon-7350024632002",
+      "ean": "7350024632002",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 27.9
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Torrostade Sour Cream & Onion, Nutisal, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/jordnotter-torrostade-sour-cream-onion-4740085315069",
+      "ean": "4740085315069",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Aprikoser Torkade, Coop, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/desserter/torkad-frukt/aprikoser-torkade-7340191186149",
+      "ean": "7340191186149",
+      "first_seen": "2026-12-27T01:10:58.750362+00:00",
+      "last_seen": "2026-12-27T01:10:58.750362+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:58.750362+00:00",
+          "price": 35.5
+        }
+      ]
     }
   ]
 }
