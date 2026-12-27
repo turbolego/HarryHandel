@@ -110605,6 +110605,367 @@
           "price": 33.08
         }
       ]
+    },
+    {
+      "name": "Tuggummi White Cool Mint V6 62st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Tuc Salt & peppar TUC 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Paprika LU 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Air rush Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi White Peppermint V6 30.8gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Strength Sweet Menthol V6 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Nachochips Santa Maria 475gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Junior Strawberry V6 22gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Tuc Sweet chili LU 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Tuc Ost LU 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Rye Snack Sea Salt & Black Pepper Finn Crisp 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 39.0
+        }
+      ]
+    },
+    {
+      "name": "Müslibar havre & choklad CORNY 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Sweet Fruit EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Milk CORNY 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Müslibars Choklad CORNY 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Choco Moment Mjölkchoklad Marabou 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Sweet mint EXTRA 14gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 8.81
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Vit choklad CORNY 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Almond Crunch NICKS 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:12:55.096015+00:00",
+      "last_seen": "2026-12-27T00:12:55.096015+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:12:55.096015+00:00",
+          "price": 16.99
+        }
+      ]
     }
   ]
 }
