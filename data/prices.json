@@ -106862,6 +106862,329 @@
           "price": 10.88
         }
       ]
+    },
+    {
+      "name": "Chokladnalle Mini 5-pack Lindt 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "M&M'S Peanut M&M'S 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Godis i Halloweenskalle Hulten 315g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 69.95
+        }
+      ]
+    },
+    {
+      "name": "Wafers Choco Bar KNOPPERS 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Skumtomtar Sura Aroma 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Godisblandning Klassisk Aroma 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Paraplyer Choklad Lindt 54g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Skumbanan Jordgubb Sura Aroma 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Lindor Stick Orange Lindt 38g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Hallonbåtar i Choklad Aroma 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Knatter Surt Äpple Brynild 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Kinder Bueno 3-pack Ferrero 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Julkäppar 10-pack ASBA 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Maritza Carletti 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Dumle Crispy Twins Fazer 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.91,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 11.91
+        }
+      ]
+    },
+    {
+      "name": "Squashies Original Swizzels 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Julstrumpa Stor Hulten 223g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:05:56.543556+00:00",
+      "last_seen": "2026-12-27T00:05:56.543556+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:05:56.543556+00:00",
+          "price": 38.95
+        }
+      ]
     }
   ]
 }
