@@ -122195,6 +122195,329 @@
           "price": 23.5
         }
       ]
+    },
+    {
+      "name": "Mjölkchoklad Pistachio Ritter Sport 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Choklad Rostad jordnöt Vegan Ritter Sport 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Choklad Saltkaramell Vegan Ritter Sport 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Nougatsås ODENSE 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 39.7
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Chili GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Salami Chips Classic GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Chokladsås ODENSE 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Garlic GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Minipärlor Odense 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Strössel Lakritscrisp Odense 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Topping Hallon ODENSE 115gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 32.65
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange Fanta 1500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Marabou 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Champs Élysées Lindt 469g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 189.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 189.0
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Peach Candy Swebar 55g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Fizzy Soda Swebar 55g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 36.0
+        }
+      ]
+    },
+    {
+      "name": "Strössel Lakritstopping ODENSE 105gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:13.227091+00:00",
+      "last_seen": "2026-12-27T00:37:13.227091+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:13.227091+00:00",
+          "price": 28.35
+        }
+      ]
     }
   ]
 }
