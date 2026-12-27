@@ -261597,6 +261597,1206 @@
           "price": 21.72
         }
       ]
+    },
+    {
+      "name": "Honung Eko, Änglamark, 400 gram,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-eko-7340191173347",
+      "ean": "7340191173347",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Honung, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-7340191173309",
+      "ean": "7340191173309",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 46.9
+        }
+      ]
+    },
+    {
+      "name": "Honung, Coop, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-7340191173262",
+      "ean": "7340191173262",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "name": "Honung Krämig, LUNE DE MIEL, 1000 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 112.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-kramig-3088541019047",
+      "ean": "3088541019047",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 112.62
+        }
+      ]
+    },
+    {
+      "name": "Blomsterhonung Eko, LUNE DE MIEL, 500 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/blomsterhonung-eko-3088540255279",
+      "ean": "3088540255279",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 79.45
+        }
+      ]
+    },
+    {
+      "name": "Lönnsirap Kanadensisk Eko, Änglamark, 189 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/lonnsirap-kanadensisk-eko-7340191110601",
+      "ean": "7340191110601",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 52.89
+        }
+      ]
+    },
+    {
+      "name": "Blomsterhonung, LUNE DE MIEL, 500 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/blomsterhonung-3088545004001",
+      "ean": "3088545004001",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Blomsterhonung Flytande, Svensk Honungsförädling AB, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/blomsterhonung-flytande-7311841591101",
+      "ean": "7311841591101",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 88.96
+        }
+      ]
+    },
+    {
+      "name": "Himla God Honung, Lindhs Bigårdar, 500 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/himla-god-honung-7392611207668",
+      "ean": "7392611207668",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 84.95
+        }
+      ]
+    },
+    {
+      "name": "Lönnsirap, Maple Joe, 312 gram,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/lonnsirap-8428919600418",
+      "ean": "8428919600418",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 78.51
+        }
+      ]
+    },
+    {
+      "name": "Honung Krämig, LUNE DE MIEL, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-kramig-3088541018996",
+      "ean": "3088541018996",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Blomsterhonung Eko, LUNE DE MIEL, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/blomsterhonung-eko-3088540508276",
+      "ean": "3088540508276",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Tryffelhonung Vit , Engelmanns, 40 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.09,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/tryffelhonung-vit-7350051210426",
+      "ean": "7350051210426",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 60.09
+        }
+      ]
+    },
+    {
+      "name": "Lönnsirap, Maple Joe, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/lonnsirap-3088542500285",
+      "ean": "3088542500285",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Blomsterhonung, LUNE DE MIEL, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/blomsterhonung-3088541015919",
+      "ean": "3088541015919",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Akaciahonung, LUNE DE MIEL, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/akaciahonung-3088540504018",
+      "ean": "3088540504018",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Agavesirap Eko, Sunny Bio, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/agavesirap-eko-3088542506256",
+      "ean": "3088542506256",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Glykossirap, DAN SUKKER, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/glykossirap-7310340464527",
+      "ean": "7310340464527",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Sirap Ljus, DAN SUKKER, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/sirap-ljus-7310340464435",
+      "ean": "7310340464435",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Honung Flytande, Coop, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honung-flytande-7340191157231",
+      "ean": "7340191157231",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Brödsirap, DAN SUKKER, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/brodsirap-7310340464442",
+      "ean": "7310340464442",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 23.19
+        }
+      ]
+    },
+    {
+      "name": "Akaciahonung Eko, Änglamark, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/akaciahonung-eko-7340011432395",
+      "ean": "7340011432395",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 55.98
+        }
+      ]
+    },
+    {
+      "name": "Sirap Mörk, DAN SUKKER, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/sirap-mork-7310340464428",
+      "ean": "7310340464428",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Sirap Vit, DAN SUKKER, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/sirap-vit-7310340464404",
+      "ean": "7310340464404",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Honungs Björn, LUNE DE MIEL, 250g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/honungs-bjorn-3088540251448",
+      "ean": "3088540251448",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Granatäppelsirap, Sevan, 250ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/honung-sirap/granatappelsirap-7331217011514",
+      "ean": "7331217011514",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Dusch Milk & Honey, Palmolive, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/duschtval/dusch-milk-honey-8714789733159",
+      "ean": "8714789733159",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Duschtvål Milk & Honey, Palmolive, 250ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/duschtval/duschtval-milk-honey-8714789732879",
+      "ean": "8714789732879",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Halstablett Strepsils Honung Citron, Strepsils, 24 st, 18-års åldersgräns, Läkemedel,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/apotek-halsa-tillskott/receptfria-lakemedel/forkylning/halstablett-strepsils-honung-citron-7046265411697",
+      "ean": "7046265411697",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 72.95
+        }
+      ]
+    },
+    {
+      "name": "Kalaspuffar, KALAS PUFFAR, 450g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/kuddar-ringar-puffar/kalaspuffar-6411200108658",
+      "ean": "6411200108658",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Flytande Tvål Milk & Honey Refill, Palmolive, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/handtval/flytande-tval-milk-honey-refill-8003520029157",
+      "ean": "8003520029157",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Mild Chili, OLW, 200g, Erbjudande 2 för 55 kronor, Jämförpris 137 kronor och 50 öre per kilo, Ordinarie pris 33 kronor och 08 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 137.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/notmix-honung-mild-chili-7340005405367",
+      "ean": "7340005405367",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 137.5
+        }
+      ]
+    },
+    {
+      "name": "Krispig Granola Naturell, Frebaco Kvarn, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/granola-crunch/krispig-granola-naturell-6419811117700",
+      "ean": "6419811117700",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Honey Fresh, Vicks, 72 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/halstabletter-tuggummi/halstabletter/halstabletter-honey-fresh-4030300022262",
+      "ean": "4030300022262",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Handtvål Honung & timjan, Gunry, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/handtval/handtval-honung-timjan-7393481006313",
+      "ean": "7393481006313",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Flytande tvål Milk & Honey, Palmolive, 300ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/handtval/flytande-tval-milk-honey-8718951197060",
+      "ean": "8718951197060",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Cheerios Honey, NESTLÉ, 375 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/flingor-musli/kuddar-ringar-puffar/cheerios-honey-7613032222109",
+      "ean": "7613032222109",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Glaze Honung, Caj P, 60ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/glaze/glaze-honung-7312490003847",
+      "ean": "7312490003847",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Grillolja Honey, Caj P, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/grillolja/grillolja-honey-7315200590996",
+      "ean": "7315200590996",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Barbecuesås Original, Johnny's, 315g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/barbecuesas-original-7310155803771",
+      "ean": "7310155803771",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Valnöt Russin Honung, Bonjour, 540 g, Butikspackad,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/bageri/butiksbakat-brod/valnot-russin-honung-7391288223100",
+      "ean": "7391288223100",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Grillolja Allround, Johnny's, 265ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/grillolja/grillolja-allround-7392031803853",
+      "ean": "7392031803853",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Tony's Hot Honey, Tony's Pizza, 313 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ovriga-smaksattare/tonys-hot-honey-7350076362445",
+      "ean": "7350076362445",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 69.04
+        }
+      ]
+    },
+    {
+      "name": "Handtvål Mjölk & honung, GUNRY, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/dusch-kroppshygien/handtval/handtval-mjolk-honung-7393481009611",
+      "ean": "7393481009611",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Mjukisdjur Björn Elliot, MOLLI TOYS, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 149,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fritid/leksaker-spel/leksaker/mjukisdjur-bjorn-elliot-7340042379409",
+      "ean": "7340042379409",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 149
+        }
+      ]
+    },
+    {
+      "name": "Gazpacho, Molinera, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/gazpacho-8410280162053",
+      "ean": "8410280162053",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Pesto Rosso, La Molisana, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/pasta-pastasas/pesto-tapenade/pesto-rosso-8004690950081",
+      "ean": "8004690950081",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Pesto Basilico, La Molisana, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/pasta-pastasas/pesto-tapenade/pesto-basilico-8004690950098",
+      "ean": "8004690950098",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Alvedon Brus 500mg, Alvedon, 20 st, 18-års åldersgräns, Läkemedel,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/apotek-halsa-tillskott/receptfria-lakemedel/vark-feber/alvedon-brus-500mg-7046261563413",
+      "ean": "7046261563413",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Alvedon Munsönderfallande Tablett, Alvedon, 16st, 18-års åldersgräns, Läkemedel,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/apotek-halsa-tillskott/receptfria-lakemedel/vark-feber/alvedon-munsonderfallande-tablett-7046260070127",
+      "ean": "7046260070127",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Alvedon Munsönderfallande Barn, Alvedon, 12st, 18-års åldersgräns, Läkemedel,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/apotek-halsa-tillskott/receptfria-lakemedel/vark-feber/alvedon-munsonderfallande-barn-7046260074873",
+      "ean": "7046260074873",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 57.5
+        }
+      ]
+    },
+    {
+      "name": "Serpentiner Guld 2-pack, Happy Party, 2styck,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/festtillbehor/serpentiner-guld-2-pack-7316191812661",
+      "ean": "7316191812661",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Hårspray Super strong, Proffs, 400 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/harvard/styling/harspray-super-strong-7394043003313",
+      "ean": "7394043003313",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Jalapeño skivad het, Coop, 225 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/tex-mex/ovrig-tex-mex/jalapeo-skivad-het-7340191148857",
+      "ean": "7340191148857",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Ballonger Guld 8-pack, Happy Party, 8st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/festtillbehor/ballonger-guld-8-pack-7316191803058",
+      "ean": "7316191803058",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Styling Gel, Proffs, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/harvard/styling/styling-gel-7394043003344",
+      "ean": "7394043003344",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Jalapeño Tricolor, Coop, 225 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/tex-mex/ovrig-tex-mex/jalapeo-tricolor-7340191148864",
+      "ean": "7340191148864",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Hårmousse Maximum Strong, Proffs, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skonhet-hygien/harvard/styling/harmousse-maximum-strong-7394043003320",
+      "ean": "7394043003320",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Tandpetare, Happy Party, 300st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/festtillbehor/tandpetare-7316191810896",
+      "ean": "7316191810896",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 32.95
+        }
+      ]
+    },
+    {
+      "name": "Glasburk med lock, Form Living, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/koksartiklar/matforvaring/glasburk-med-lock-7332844501386",
+      "ean": "7332844501386",
+      "first_seen": "2026-12-27T04:19:47.140263+00:00",
+      "last_seen": "2026-12-27T04:19:47.140263+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:19:47.140263+00:00",
+          "price": 19.9
+        }
+      ]
     }
   ]
 }
