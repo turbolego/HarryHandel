@@ -123164,6 +123164,329 @@
           "price": 30.95
         }
       ]
+    },
+    {
+      "name": "Glasstrutar Mini 12-pack Coop 336ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 39.7
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar White strawberry 4-pack Coop 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Glass Lemon meringue Coop 900ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Kassavachips Havssalt Renée Voltaire 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Veggiechips Renée Voltaire 115g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Sötpotatischips Havssalt Renée Voltaire 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Bake Rolls Mini Pizza TUC 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Psylliumfrö & husk Friggs 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Proteinkakor Sourcream & Onion Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Sourcream & Onion Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Sourcream & Onion Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Proteinkakor Popcorn Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Proteinkakor Ost Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Linspuffar Oat Strawberry LoveMade Organics 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.91,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 13.91
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Äpple & banan Hipp 23gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Yogurt & körsbär 12 Mån Hipp 23gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktstänger Blåbärssmak 5-pack Bamse 5-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:57.560112+00:00",
+      "last_seen": "2026-12-27T00:38:57.560112+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:57.560112+00:00",
+          "price": 24.13
+        }
+      ]
     }
   ]
 }
