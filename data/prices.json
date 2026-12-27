@@ -124133,6 +124133,310 @@
           "price": 33.95
         }
       ]
+    },
+    {
+      "name": "Crunchy Treats Sweet & Salty Lakrits Anthon Berg 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Mandel i Mörk Choklad Anthon Berg 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladflaskor Likör Anthon Berg 156gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 79.95
+        }
+      ]
+    },
+    {
+      "name": "Salty Sea HARIBO 170gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Torrostade Sour Cream & Onion Nutisal 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Cabanossi Strings Ridderheims 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Korv El Taco Strings Ridderheims 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Milanese Snacks Tapas GØL 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Finaste Cookie Dough SIA Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Nissens Julkola 6-pack SIA Glass 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glass Chocolate Ice Dream Lily & Hanna 465ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 62.42
+        }
+      ]
+    },
+    {
+      "name": "Glass Jordgubb & Choklad Triumf Glass 1.75l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 41.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Matcha & Karamell Triumf Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glass Vanilla & Salted Caramel Lily & Hanna 465ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 62.42
+        }
+      ]
+    },
+    {
+      "name": "Glass Caramel, Biscuit & Cream Häagen-Dazs 460ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Glass Cookie Dough Sandwich 4-pack Ben & Jerry's 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 89.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:46.414301+00:00",
+      "last_seen": "2026-12-27T00:40:46.414301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:46.414301+00:00",
+          "price": 89.0
+        }
+      ]
     }
   ]
 }
