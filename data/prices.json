@@ -258177,6 +258177,3426 @@
           "price": 21.29
         }
       ]
+    },
+    {
+      "name": "Vispgrädde 40%, Coop, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-40-7300156578181",
+      "ean": "7300156578181",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde Färsk 40%, Arla Ko®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-farsk-40-7310865003201",
+      "ean": "7310865003201",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Låglaktos Visp 24%, Flora by Milda, 2,5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/laglaktos-visp-24-8719200303522",
+      "ean": "8719200303522",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Visp 31%, Flora by Milda, 2,5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/visp-31-8719200303553",
+      "ean": "8719200303553",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde Spray, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-spray-7340011310754",
+      "ean": "7340011310754",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36%, Arla Köket®, 7.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-36-7310865890481",
+      "ean": "7310865890481",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 48.9
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vispgrädde 35%, VALIO, 5 dl, Erbjudande 28 kronor och 90 öre styck, Jämförpris 57 kronor och 80 öre per liter, Ordinarie pris 29 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-vispgradde-35-6408432095733",
+      "ean": "6408432095733",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 57.8
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matgrädde Tre ostar, VALIO, 2.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-matgradde-tre-ostar-6408432002953",
+      "ean": "6408432002953",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matgrädde Paprika & chili, VALIO, 2.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-matgradde-paprika-chili-6408432002946",
+      "ean": "6408432002946",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Sevan, 2kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-7331217015734",
+      "ean": "7331217015734",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 88.96
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Sevan, 2kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7331217015710",
+      "ean": "7331217015710",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 67.99
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-7340011352228",
+      "ean": "7340011352228",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 28.03
+        }
+      ]
+    },
+    {
+      "name": "Ris Fullkorn, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-fullkorn-7340011495109",
+      "ean": "7340011495109",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.55
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt Boil In Bag, BEN'S ORIGINAL, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-boil-in-bag-5410673005847",
+      "ean": "5410673005847",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Sella, Mahmood, 4.5kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 144.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-sella-8680417214232",
+      "ean": "8680417214232",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 144.28
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, BEN'S ORIGINAL, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-5410673006363",
+      "ean": "5410673006363",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 72.83
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt Boil in bag, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-boil-in-bag-7340011465645",
+      "ean": "7340011465645",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Abu Kass, 4.5kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 197.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-6281100412137",
+      "ean": "6281100412137",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 197.8
+        }
+      ]
+    },
+    {
+      "name": "Grötris, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/grotris-7340011352303",
+      "ean": "7340011352303",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-7331217015727",
+      "ean": "7331217015727",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Jasminris Boil in Bag, BEN'S ORIGINAL, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-boil-in-bag-5410673006141",
+      "ean": "5410673006141",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 69.04
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7331217015703",
+      "ean": "7331217015703",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 38.55
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt Boil In Bag, BEN'S ORIGINAL, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-boil-in-bag-5410673006042",
+      "ean": "5410673006042",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Ris Jasmin Boil In Bag, BEN'S ORIGINAL, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-jasmin-boil-in-bag-5410673006332",
+      "ean": "5410673006332",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Ris Fullkorn Boil In Bag, BEN'S ORIGINAL, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-fullkorn-boil-in-bag-5410673006004",
+      "ean": "5410673006004",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt Eko, Änglamark, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-eko-7340011402503",
+      "ean": "7340011402503",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 39.97
+        }
+      ]
+    },
+    {
+      "name": "Express ris Mexican, BEN'S ORIGINAL, 220 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/express-ris-mexican-5010034014961",
+      "ean": "5010034014961",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Ris Basmati Boil In Bag, BEN'S ORIGINAL, 500 gram,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-basmati-boil-in-bag-5410673006325",
+      "ean": "5410673006325",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Express ris Rostad vitlök, BEN'S ORIGINAL, 220 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/express-ris-rostad-vitlok-5010034014930",
+      "ean": "5010034014930",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, BEN'S ORIGINAL, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-5410673006349",
+      "ean": "5410673006349",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 66.2
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Abu Kass, 2kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-6281100410737",
+      "ean": "6281100410737",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 88.96
+        }
+      ]
+    },
+    {
+      "name": "Thairis Svart, Kung Markatta, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/thairis-svart-7391835918794",
+      "ean": "7391835918794",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 55.36
+        }
+      ]
+    },
+    {
+      "name": "Ris Rött Eko, Saltå Kvarn, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-rott-eko-7317731535101",
+      "ean": "7317731535101",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Ris Långkornigt, Ben's Original, 2 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 83.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-langkornigt-5410673005960",
+      "ean": "5410673005960",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 83.76
+        }
+      ]
+    },
+    {
+      "name": "Ris Fullkorn, Ben's Original, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-fullkorn-5410673005939",
+      "ean": "5410673005939",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Arborioris Eko, Saltå Kvarn, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/arborioris-eko-7317731535002",
+      "ean": "7317731535002",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Råris Eko, COOP ÄNGLAMARK, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/raris-eko-7340011301660",
+      "ean": "7340011301660",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Jasminris Boil in Bag, ZEINAS, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-boil-in-bag-7350113940605",
+      "ean": "7350113940605",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 34.62
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7340191184916",
+      "ean": "7340191184916",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Boil in Bag, ZEINAS, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-boil-in-bag-7350113940599",
+      "ean": "7350113940599",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 34.62
+        }
+      ]
+    },
+    {
+      "name": "Ris Svart Eko, Saltå Kvarn, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-svart-eko-7317731535200",
+      "ean": "7317731535200",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Coop, 2 kgm,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-7340191190870",
+      "ean": "7340191190870",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 70.95
+        }
+      ]
+    },
+    {
+      "name": "Arborioris, Zeta Casa Di Luca, 700g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/arborioris-7350002404980",
+      "ean": "7350002404980",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Coop, 2 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7340191190900",
+      "ean": "7340191190900",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Ris Jasmin Bol in bag, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-jasmin-bol-in-bag-7340191184930",
+      "ean": "7340191184930",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 28.34
+        }
+      ]
+    },
+    {
+      "name": "Ris Paraboiled Boil In Bag, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-paraboiled-boil-in-bag-7340191190962",
+      "ean": "7340191190962",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Carnaroliris, Zeta Casa Di Luca, 700g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/carnaroliris-7350002404997",
+      "ean": "7350002404997",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Boil in Bag, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-boil-in-bag-7340191190917",
+      "ean": "7340191190917",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Boil in Bag, Coop, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-boil-in-bag-7340191190924",
+      "ean": "7340191190924",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Jasminris Boil in Bag, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-boil-in-bag-7340191190948",
+      "ean": "7340191190948",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Coop, 1 kgm,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.64,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7340011437109",
+      "ean": "7340011437109",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 32.64
+        }
+      ]
+    },
+    {
+      "name": "Jasminris Boil in Bag, Coop, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-boil-in-bag-7340191190955",
+      "ean": "7340191190955",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Svenskt Havreris, Frebaco Kvarn, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/svenskt-havreris-7312560036027",
+      "ean": "7312560036027",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, ZEINAS, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-7350113940285",
+      "ean": "7350113940285",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.3
+        }
+      ]
+    },
+    {
+      "name": "Ris Libanesiskt , Sevan, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/ris-libanesiskt-7331217017639",
+      "ean": "7331217017639",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Avorioris, Risenta, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/avorioris-7312631006027",
+      "ean": "7312631006027",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, ZEINAS, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7350113940292",
+      "ean": "7350113940292",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.3
+        }
+      ]
+    },
+    {
+      "name": "Fullkorn & Linser, ZEINAS, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/fullkorn-linser-7350113940490",
+      "ean": "7350113940490",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.3
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris & linser Smoky oriental, ZEINAS, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-linser-smoky-oriental-7350113940322",
+      "ean": "7350113940322",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.3
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Boil in bag, BEN'S ORIGINAL, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 70.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-boil-in-bag-5410673006134",
+      "ean": "5410673006134",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 70.93
+        }
+      ]
+    },
+    {
+      "name": "Råris, Frebaco Kvarn, 600 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/raris-7312560030018",
+      "ean": "7312560030018",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris långkornigt, Coop, 250 g, Lågt pris varje dag, 2 för 39 kronor, Jämförpris 78 kronor per kilo, Ordinarie pris 21 kronor och 55 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/basmatiris-langkornigt-7340191141612",
+      "ean": "7340191141612",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 78
+        }
+      ]
+    },
+    {
+      "name": "Jasminris och långkornigt ris, Xtra, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-och-langkornigt-ris-7340191185517",
+      "ean": "7340191185517",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Jasminris, Xtra, 5 kgm,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-7340191185548",
+      "ean": "7340191185548",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 93
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Grand, Tilda, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-grand-5011157997650",
+      "ean": "5011157997650",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Jasminris Eko, Kung Markatta, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/jasminris-eko-7391835918749",
+      "ean": "7391835918749",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris, Nur Jahan, 5 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 143,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/basmatiris-690225108096",
+      "ean": "690225108096",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 143
+        }
+      ]
+    },
+    {
+      "name": "Risottoris Carnaroli, Riso Gallo, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/ris/risottoris-carnaroli-8001420001679",
+      "ean": "8001420001679",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris Sella, Mahmood, 900g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/basmatiris-sella-8697449901351",
+      "ean": "8697449901351",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 34.84
+        }
+      ]
+    },
+    {
+      "name": "Couscous, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.57,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/couscous-7340011321767",
+      "ean": "7340011321767",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.57
+        }
+      ]
+    },
+    {
+      "name": "Bulgur, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/bulgur-7340011321750",
+      "ean": "7340011321750",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Potatismos, Coop, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/potatismos-7340011448778",
+      "ean": "7340011448778",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Bulgur Eko, Änglamark, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/bulgur-eko-7340191143036",
+      "ean": "7340191143036",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 10.48
+        }
+      ]
+    },
+    {
+      "name": "Couscous Eko, Änglamark, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/couscous-eko-7340191142992",
+      "ean": "7340191142992",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Potatismos, Xtra, 540g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/potatismos-7340011343332",
+      "ean": "7340011343332",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Couscous, COOP, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/glutenfri-couscous-7300156596673",
+      "ean": "7300156596673",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Svenskt Matvete Eko, Frebaco Kvarn, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/svenskt-matvete-eko-7312560031008",
+      "ean": "7312560031008",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Bulgur Grov, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/bulgur-grov-7331217010050",
+      "ean": "7331217010050",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Svensk Mathavre Eko, Frebaco Kvarn, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/svensk-mathavre-eko-7312560034214",
+      "ean": "7312560034214",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Rostade nudlar & bulgur, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/rostade-nudlar-bulgur-7331217010340",
+      "ean": "7331217010340",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Bulgur Fullkorn, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.14,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/bulgur-fullkorn-7331217015390",
+      "ean": "7331217015390",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 29.14
+        }
+      ]
+    },
+    {
+      "name": "Svenskt Kornris , Frebaco Kvarn, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/svenskt-kornris-7312560036232",
+      "ean": "7312560036232",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Kvarngryn Eko, Frebaco Kvarn, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/kvarngryn-eko-7312560034313",
+      "ean": "7312560034313",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Pärlcouscous, Sevan, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/parlcouscous-7331217017622",
+      "ean": "7331217017622",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Hirs Eko, Saltå Kvarn, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/glutenfri-hirs-eko-7317731524105",
+      "ean": "7317731524105",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Bulgur Fin, Sevan, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/bulgur-couscous-matvete/bulgur-fin-7331217010012",
+      "ean": "7331217010012",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 20.42
+        }
+      ]
+    },
+    {
+      "name": "Äggnudlar, Coop, 250 g, Lågt pris varje dag, 2 för 17 kronor, Jämförpris 34 kronor per kilo, Ordinarie pris 9 kronor och 42 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/aggnudlar-7340011317869",
+      "ean": "7340011317869",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 34
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Kyckling, Coop, 85 g, Lågt pris varje dag, 5 för 29 kronor, Jämförpris 68 kronor och 23 öre per kilo, Ordinarie pris 6 kronor och 50 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-kyckling-7340191139169",
+      "ean": "7340191139169",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 68.23
+        }
+      ]
+    },
+    {
+      "name": "Basmatiris långkornigt, Xtra, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/basmatiris-langkornigt-7340191184169",
+      "ean": "7340191184169",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Biff, Coop, 85 g, Lågt pris varje dag, 5 för 29 kronor, Jämförpris 68 kronor och 23 öre per kilo, Ordinarie pris 6 kronor och 50 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-biff-7340191139152",
+      "ean": "7340191139152",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 68.23
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Grönsaker, Coop, 85 g, Lågt pris varje dag, 5 för 29 kronor, Jämförpris 68 kronor och 23 öre per kilo, Ordinarie pris 6 kronor och 50 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-gronsaker-7340191139138",
+      "ean": "7340191139138",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 68.23
+        }
+      ]
+    },
+    {
+      "name": "Risnudlar, Coop, 250 g, Lågt pris varje dag, 2 för 38 kronor, Jämförpris 76 kronor per kilo, Ordinarie pris 20 kronor och 77 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/risnudlar-7340191169302",
+      "ean": "7340191169302",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 76
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Tom Yum, Coop, 85 g, Lågt pris varje dag, 5 för 29 kronor, Jämförpris 68 kronor och 23 öre per kilo, Ordinarie pris 6 kronor och 50 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-tom-yum-7340191139176",
+      "ean": "7340191139176",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 68.23
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Neutral 5-pack, Coop, 400 g, Lågt pris varje dag, 2 för 44 kronor, Jämförpris 55 kronor per kilo, Ordinarie pris 24 kronor och 56 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-neutral-5-pack-7340191162099",
+      "ean": "7340191162099",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "name": "Ramennudlar, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/ramennudlar-7340191149069",
+      "ean": "7340191149069",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Sushi Rice, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/sushi-rice-7340191109292",
+      "ean": "7340191109292",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Korv Stroganoff med vildris, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/korv-stroganoff-med-vildris-7393914000130",
+      "ean": "7393914000130",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Puffat Ris, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/ovrigt-till-baket/puffat-ris-7340191156777",
+      "ean": "7340191156777",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Risvinäger, Uchibori, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/tillbehor/risvinager-4970285011311",
+      "ean": "4970285011311",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 48.22
+        }
+      ]
+    },
+    {
+      "name": "Sushiris, Blue Dragon, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/sushiris-5010338101404",
+      "ean": "5010338101404",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Sushiris, OISHII YAMATO, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/sushiris-8030467000192",
+      "ean": "8030467000192",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Thairis Rött Eko, Kung Markatta, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/thairis-rott-eko-7391835918732",
+      "ean": "7391835918732",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 55.36
+        }
+      ]
+    },
+    {
+      "name": "Nudlar Shirataki, Risberg, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/nudlar-shirataki-7391693681717",
+      "ean": "7391693681717",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Sötpotatisnudlar, Risberg, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/sotpotatisnudlar-7391693178293",
+      "ean": "7391693178293",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Risnudlar Thai , Risberg, 400 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/risnudlar-thai-7391693701644",
+      "ean": "7391693701644",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Rismjöl, Risenta, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/mjol/rismjol-7312631023635",
+      "ean": "7312631023635",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Risgrynsgröt, Felix, 500 g, Erbjudande 3 för 35 kronor, Erbjudandet är begränsat till Max 1 styck per hushåll, Jämförpris 23 kronor och 34 öre per kilo, Ordinarie pris 13 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/grot/risgrynsgrot-7310090755692",
+      "ean": "7310090755692",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 23.34
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Pad Thai, Santa Maria, 75 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-pad-thai-7311312011183",
+      "ean": "7311312011183",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Paneng Röd Curry, Santa Maria, 32 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/kryddmix/kryddmix-paneng-rod-curry-7311310034436",
+      "ean": "7311310034436",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Kyckling Thai Wok, Santa Maria, 4 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/kryddmix/kryddmix-kyckling-thai-wok-7311311006975",
+      "ean": "7311311006975",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Grön Curry, Santa Maria, 40 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/kryddmix/kryddmix-gron-curry-7311310034443",
+      "ean": "7311310034443",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Glasnudlar, Santa Maria, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glasnudlar-7311312004000",
+      "ean": "7311312004000",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Risnudlar, Santa Maria, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/risnudlar-7311312000545",
+      "ean": "7311312000545",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Asian Wrap Rice Flour, Santa Maria, 8st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/brod/asian-wrap-rice-flour-7311312008893",
+      "ean": "7311312008893",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Topokki, DELIEF, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/riskakor-topokki-8809923470103",
+      "ean": "8809923470103",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Helfoder Lamm & ris, Best in Show, 14 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 339,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/helfoder-lamm-ris-7393282000312",
+      "ean": "7393282000312",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 339
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Sensitive Lamm & ris, Brit Premium, 3 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 193,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-sensitive-lamm-ris-8595602526628",
+      "ean": "8595602526628",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 193
+        }
+      ]
+    },
+    {
+      "name": "Korv stroganoff med ris, Coop, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/korv-stroganoff-med-ris-7300156597052",
+      "ean": "7300156597052",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 45.93
+        }
+      ]
+    },
+    {
+      "name": "Woknudlar, Yipin, 250g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/woknudlar-7332040621116",
+      "ean": "7332040621116",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Sås Sweet Chili Ingefära, Santa Maria, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/sas-sweet-chili-ingefara-7311310034429",
+      "ean": "7311310034429",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Kyckling & currygryta med ris, Coop, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/kyckling-currygryta-med-ris-7300156597069",
+      "ean": "7300156597069",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 45.93
+        }
+      ]
+    },
+    {
+      "name": "Ostronsås, Santa Maria, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/ostronsas-7311312005298",
+      "ean": "7311312005298",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Glasnudlar, TWIN DRAGON, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glasnudlar-7350116920024",
+      "ean": "7350116920024",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Currypasta Röd , Santa Maria, 110 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/currypasta-rod-7311312005274",
+      "ean": "7311312005274",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Lamm & ris, Doggy, 4.75 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 209,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-lamm-ris-7311030220713",
+      "ean": "7311030220713",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 209
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Mini Adult Oxe & ris, ONE, 1500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-mini-adult-oxe-ris-7613287034540",
+      "ean": "7613287034540",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 81.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Soba Chili, Nissin, 111 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-soba-chili-5997523328092",
+      "ean": "5997523328092",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Snabbnudlar Pho Bo, Glads, 65g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glutenfria-snabbnudlar-pho-bo-4820179259148",
+      "ean": "4820179259148",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Soba Classic, Nissin, 109 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-soba-classic-5997523328078",
+      "ean": "5997523328078",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Korv Kyckling & ris, Sjöbogårdens, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-korv-kyckling-ris-7350055010794",
+      "ean": "7350055010794",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Sås Sweet Chili Original, Santa Maria, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/sas-sweet-chili-original-7311310034603",
+      "ean": "7311310034603",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Snabbnudlar Pho Ga, Glads, 65g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glutenfria-snabbnudlar-pho-ga-4820179259292",
+      "ean": "4820179259292",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Sanbbnudlar Soba Classic, Nissin, 90 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/sanbbnudlar-soba-classic-5997523312152",
+      "ean": "5997523312152",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.56
+        }
+      ]
+    },
+    {
+      "name": "Nudlar Knivskurna, Yipin, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/nudlar-knivskurna-7332040621710",
+      "ean": "7332040621710",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Soba Teriyaki, Nissin, 110 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-soba-teriyaki-5997523328238",
+      "ean": "5997523328238",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Soba Yakitori Kyckling, Nissin, 110 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-soba-yakitori-kyckling-5997523328276",
+      "ean": "5997523328276",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Soba Chili, Nissin, 92 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-soba-chili-5997523312176",
+      "ean": "5997523312176",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.56
+        }
+      ]
+    },
+    {
+      "name": "Kyckling i röd currysås med ris, Coop, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/kyckling-i-rod-currysas-med-ris-7340191168893",
+      "ean": "7340191168893",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Sesam, Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-sesam-8712429350407",
+      "ean": "8712429350407",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Räkor Tom yum, Mama, 60 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-rakor-tom-yum-8850987101083",
+      "ean": "8850987101083",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Woksås Teriyaki & Sesamolja , Santa Maria, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/woksas-teriyaki-sesamolja-7311310034368",
+      "ean": "7311310034368",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Kyckling curry med ris, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/kyckling-curry-med-ris-7393914000208",
+      "ean": "7393914000208",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Biff, Mama, 60 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-biff-8850987141508",
+      "ean": "8850987141508",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Kyckling, Mama, 55 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-kyckling-8850987101090",
+      "ean": "8850987101090",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Räka, Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-raka-5997523335311",
+      "ean": "5997523335311",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Stroganoff biff 12 Mån, SEMPER, 235 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/12-manader/barnmat-stroganoff-biff-12-man-7310100961723",
+      "ean": "7310100961723",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Kyckling , Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-kyckling-8712429350100",
+      "ean": "8712429350100",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Biff , Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-biff-8712429350209",
+      "ean": "8712429350209",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Spicy, Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-spicy-8712429361106",
+      "ean": "8712429361106",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Miso, Nissin, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-miso-5997523335410",
+      "ean": "5997523335410",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Köttkorv Lamm & ris, PrimaDog, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-kottkorv-lamm-ris-6430062460919",
+      "ean": "6430062460919",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Köttkorv Nötkött & ris, PrimaDog, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-kottkorv-notkott-ris-6430062460889",
+      "ean": "6430062460889",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Helfoder Vilt-ris, PrimaDog, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-helfoder-vilt-ris-6430062460933",
+      "ean": "6430062460933",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Kyckling & ris , Vov, 665 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-kyckling-ris-7300330064516",
+      "ean": "7300330064516",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Snabbnudlar Tom Yum, Glads, 65g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glutenfria-snabbnudlar-tom-yum-4820179259162",
+      "ean": "4820179259162",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Ris, kyckling & grönsaker 6 Mån, SEMPER, 120 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/5-6-manader/barnmat-ris-kyckling-gronsaker-6-man-7310100974853",
+      "ean": "7310100974853",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Ramennudlar, ICHIRO, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/ramennudlar-7340123712330",
+      "ean": "7340123712330",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 27.49
+        }
+      ]
+    },
+    {
+      "name": "Koppnudlar Kyckling, Buffé, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/koppnudlar-kyckling-7393460205218",
+      "ean": "7393460205218",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 10.39
+        }
+      ]
+    },
+    {
+      "name": "Koppnudlar Biff, Buffé, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/koppnudlar-biff-7393460205232",
+      "ean": "7393460205232",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 10.39
+        }
+      ]
+    },
+    {
+      "name": "Woksås Sweet Korean svartpeppar, Santa Maria, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/woksas-sweet-korean-svartpeppar-7311312009388",
+      "ean": "7311312009388",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Glasnudlar, SinSin, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/glasnudlar-7350077500600",
+      "ean": "7350077500600",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Ramennudlar Hokkien, TWIN DRAGON, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/ramennudlar-hokkien-7350116924985",
+      "ean": "7350116924985",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Nudlar Udon Sanuki, TWIN DRAGON, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/nudlar-udon-sanuki-7350116924978",
+      "ean": "7350116924978",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Kycklinggryta med Ris & Dragon, Grön Ko, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/ovriga-ratter/kycklinggryta-med-ris-dragon-7350065514909",
+      "ean": "7350065514909",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 63.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Yakisoba Veggie, Mrs Cheng's, 93 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-yakisoba-veggie-7322550048145",
+      "ean": "7322550048145",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Yakisoba Chicken, Mrs Cheng's, 93 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-yakisoba-chicken-7322550048138",
+      "ean": "7322550048138",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Yakisoba Beef, Mrs Cheng's, 93 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-yakisoba-beef-7322550048152",
+      "ean": "7322550048152",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Green Curry, Santa Maria, 85 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-green-curry-7311312011152",
+      "ean": "7311312011152",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Paneng Curry, Santa Maria, 85 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-paneng-curry-7311312011169",
+      "ean": "7311312011169",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Snabbnudlar Teriyaki, Santa Maria, 85 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/snabbnudlar-teriyaki-7311312011176",
+      "ean": "7311312011176",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Nudlar Fullkorn, Kung Markatta, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/nudlar-fullkorn-7391835918558",
+      "ean": "7391835918558",
+      "first_seen": "2026-12-27T04:18:56.715259+00:00",
+      "last_seen": "2026-12-27T04:18:56.715259+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:18:56.715259+00:00",
+          "price": 21.72
+        }
+      ]
     }
   ]
 }
