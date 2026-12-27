@@ -103727,6 +103727,329 @@
           "price": 12.5
         }
       ]
+    },
+    {
+      "name": "Chips Rödlök & Gräddfil OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Skotte Dubbel Marabou 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Paprika & havssalt OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranch OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddkola Mjuk Eclair WERTHER'S ORIGINAL 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Smash Choklad Smash! 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Grill OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Supersur Malaco 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Saltade OLW 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Strimler Tutti Frutti Malaco 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Chips Sourcream & onion OLW 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Chokladrulle Mintchoklad Marabou 78g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Holiday Estrella 26g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Riesen RIESEN 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Bar Marabou 43g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Gott & blandat Juicy Giants Malaco 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Tortilla Strips Crunchy & Cheesy Santa Maria 185g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:36.723413+00:00",
+      "last_seen": "2026-12-27T00:00:36.723413+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:36.723413+00:00",
+          "price": 12.95
+        }
+      ]
     }
   ]
 }
