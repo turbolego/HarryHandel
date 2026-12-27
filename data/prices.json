@@ -104772,6 +104772,348 @@
           "price": 19.83
         }
       ]
+    },
+    {
+      "name": "Nappar Frukt HARIBO 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Chips Sourcream & Onion Estrella 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Chokladbar Salty Caramel Smash! 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Squashies Strawberry & cream Swizzels 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Melonskivor FINI 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Dumle Snacks Fazer 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Karameller Coffee deluxe Cavendish 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Wild strawberries FINI 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Marsipanbröd 5-pack Anthon Berg 125g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Jordgubbsdrömmar FINI 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Magic carpets Sour FINI 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Smarties NESTLÉ 38g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Karameller Wild Berry Cavendish 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Gräddkola Aroma 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Marsipanbröd Original Anthon Berg 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Little mix Sour FINI 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Bilar Sursockrade Ahlgrens Bilar 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Mörk choklad Sköldpadda Stor Toms 28g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:22.519751+00:00",
+      "last_seen": "2026-12-27T00:02:22.519751+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:22.519751+00:00",
+          "price": 6.52
+        }
+      ]
     }
   ]
 }
