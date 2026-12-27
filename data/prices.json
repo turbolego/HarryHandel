@@ -117198,6 +117198,329 @@
           "price": 30.95
         }
       ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Mild Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Choklad SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Ost Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Geisha Fazer 121gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Kringlor Salinis Schär 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Banan Mango SEMPER 200ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.26,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 12.26
+        }
+      ]
+    },
+    {
+      "name": "Delicatoboll DELICATO 58gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Nogger 6-pack GB Glace 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Granola Russin START! 750gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Granola Naturell START! 750gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Salta pinnar Coop 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Äpple & hallon 5-pack Castus 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Jordgubb 5-pack Castus 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Mango & vanilj 5-pack Castus 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Geisha Original Fazer 228gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Svart Tryffel TORRES 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Blåbär Castus 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:26:39.771191+00:00",
+      "last_seen": "2026-12-27T00:26:39.771191+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:26:39.771191+00:00",
+          "price": 19.83
+        }
+      ]
     }
   ]
 }
