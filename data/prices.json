@@ -122841,6 +122841,329 @@
           "price": 33.0
         }
       ]
+    },
+    {
+      "name": "Mörk choklad Excellence Vanilj Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Glass Oreo Oreo 850ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Daim Daim 850ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Finaste pistage 4-pack SIA Glass 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Finaste rostad karamell 4-pack SIA Glass 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Vanilj & choklad Mini 6-pack Marabou 6-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 58.63
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Kalas Cola & hallon 21-pack Triumf Glass 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Banankola Triumf Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Glass Daimstrut Mini 6-pack Daim 6-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 58.63
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar Mini Mandel 6-pack Magnum 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar White chocolate strawberry 6-pack Magnum 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Mjölkchoklad GB Gräddglass 1800ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Glass Minecraft Big block GB Glace 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Crackables Pistage Magnum 440ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 51.15
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Vanilj & jordgubb 8-pack Triumf Glass 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Pilsnerpinnar Tryffel Jakobsdals 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Pilsnerpinnar Chili Jakobsdals 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:38:20.082373+00:00",
+      "last_seen": "2026-12-27T00:38:20.082373+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:38:20.082373+00:00",
+          "price": 30.95
+        }
+      ]
     }
   ]
 }
