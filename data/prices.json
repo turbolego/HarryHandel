@@ -224877,6 +224877,5746 @@
           "price": 24.5
         }
       ]
+    },
+    {
+      "name": "Glutenfri Pastej Skivbar, Arboga, 250g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/glutenfri-pastej-skivbar-7310941803411",
+      "ean": "7310941803411",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Isterband Småländsk , Lithells, 330g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/isterband-smalandsk-7312330002252",
+      "ean": "7312330002252",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Chorizo , Coop, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/chorizo/chorizo-7300156586520",
+      "ean": "7300156586520",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Lammfärs, Scan, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/lamm/lammfars/lammfars-7300207727001",
+      "ean": "7300207727001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 82.95
+        }
+      ]
+    },
+    {
+      "name": "Stekkorv Kyckling, Coop, 600 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/falukorv/stekkorv-kyckling-7300156480729",
+      "ean": "7300156480729",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.98
+        }
+      ]
+    },
+    {
+      "name": "Wienerkorv, Coop, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/wienerkorv-7300156494689",
+      "ean": "7300156494689",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Lökkorv, Onsala, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/palaggskorv/lokkorv-7393914031202",
+      "ean": "7393914031202",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Grytbitar Fläsk, Coop, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/flask/strimlat-tarnat/grytbitar-flask-2317076900003",
+      "ean": "2317076900003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 73.95
+        }
+      ]
+    },
+    {
+      "name": "Husmorspastej Skånsk, Lindbergs, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/husmorspastej-skansk-7310941802223",
+      "ean": "7310941802223",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Kokt Med Svål, Gudruns, 3000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 239.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/julskinka-kokt-med-sval-2321700300008",
+      "ean": "2321700300008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 239.85
+        }
+      ]
+    },
+    {
+      "name": "Pressylta, Jojjen, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/sylta-pate/pressylta-7393287030260",
+      "ean": "7393287030260",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.95
+        }
+      ]
+    },
+    {
+      "name": "Kassler I Bit Rimmad & Varmrökt, Xtra, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/chark/kassler-skinka/kassler-i-bit-rimmad-varmrokt-2317258400000",
+      "ean": "2317258400000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 80.4
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Fondkokt & Griljerad , BRÖDERNAS, 110g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/julskinka-fondkokt-griljerad-7340023804371",
+      "ean": "7340023804371",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Chorizo Atado, PAUL och THOM, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/chorizo/chorizo-atado-7331631011947",
+      "ean": "7331631011947",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Ätklar Kyckling Skivad Caesar, Kronfågel, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/kyckling-fagel/kycklinglar-kycklingvingar-kycklingben/atklar-kyckling-skivad-caesar-7300324013001",
+      "ean": "7300324013001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 61.95
+        }
+      ]
+    },
+    {
+      "name": "Prinskorv, Coop, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/prinskorv-7300156494733",
+      "ean": "7300156494733",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Hots, Lithells, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-hots-7310620020504",
+      "ean": "7310620020504",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Nötstek Av Fransyska, Coop, 1100 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 175,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notstek-av-fransyska-2317259900004",
+      "ean": "2317259900004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 175
+        }
+      ]
+    },
+    {
+      "name": "Nötbog, Coop, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 166,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notbog-2317260300008",
+      "ean": "2317260300008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 166
+        }
+      ]
+    },
+    {
+      "name": "Wienerkorv, Lithells, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/wienerkorv-7310620027893",
+      "ean": "7310620027893",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Pilsnerkorv, Bullens, 455g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/kott-fiskkonserver/kott/pilsnerkorv-7300203296006",
+      "ean": "7300203296006",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Fjälster Svin, DAT-Schaub, 5 m,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/fjalster-svin-7350016231008",
+      "ean": "7350016231008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Fårfjälster Korvskinn, DAT-Schaub, 5 m,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/farfjalster-korvskinn-5700320200016",
+      "ean": "5700320200016",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 63.56
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Grovhackad, TULIP, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-grovhackad-5707196053678",
+      "ean": "5707196053678",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Gourmetskinka Basturökt, Pärsons, 150g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/gourmetskinka-basturokt-7330797088886",
+      "ean": "7330797088886",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med tunt skinn, Scan, 640g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-med-tunt-skinn-7300207071005",
+      "ean": "7300207071005",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Skinka Gallerrökt, Coop, 110 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-gallerrokt-7300156582843",
+      "ean": "7300156582843",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Prinskorv, Scan, 600g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/prinskorv-7300207276004",
+      "ean": "7300207276004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv, Lithells, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-7310628008849",
+      "ean": "7310628008849",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Varmkorv, COOP, 360g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/varmkorv-7300156596864",
+      "ean": "7300156596864",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Kryddkorv Cheddar & jalapeño, Coop, 240 g, Lågt pris varje dag, 2 för 49 kronor, Jämförpris 102 kronor och 09 öre per kilo, Ordinarie pris 26 kronor och 50 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 102.09,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/kryddkorv-cheddar-jalapeo-7300156599124",
+      "ean": "7300156599124",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 102.09
+        }
+      ]
+    },
+    {
+      "name": "Korv Salsiccia, Coop, 240 g, Lågt pris varje dag, 2 för 57 kronor, Jämförpris 118 kronor och 75 öre per kilo, Ordinarie pris 29 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 118.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/salsiccia/korv-salsiccia-7300156599131",
+      "ean": "7300156599131",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 118.75
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med skinn, Lithells, 700g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-med-skinn-7310628008832",
+      "ean": "7310628008832",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 61.5
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt, Coop, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-rokt-7300156486004",
+      "ean": "7300156486004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Extrarökt Skinka, COOP, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/extrarokt-skinka-7300156596772",
+      "ean": "7300156596772",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Gourmetskinka Rökt, Pärsons, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/gourmetskinka-rokt-7330797088794",
+      "ean": "7330797088794",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Nötytterfilé Gourmetmörad, nybergs deli, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 193.07,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notytterfile-gourmetmorad-2371582700007",
+      "ean": "2371582700007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 193.07
+        }
+      ]
+    },
+    {
+      "name": "Falukorv, Scan, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/falukorv/falukorv-7300206338000",
+      "ean": "7300206338000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Rökt Skinka, Coop, 270 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/rokt-skinka-7300156584731",
+      "ean": "7300156584731",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddkorv Chili, Coop, 225 g, Lågt pris varje dag, 2 för 57 kronor, Jämförpris 126 kronor och 67 öre per kilo, Ordinarie pris 29 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/kryddkorv-chili-7300156599117",
+      "ean": "7300156599117",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 126.67
+        }
+      ]
+    },
+    {
+      "name": "Bratwurst, Coop, 300 g, Lågt pris varje dag, 2 för 49 kronor, Jämförpris 81 kronor och 66 öre per kilo, Ordinarie pris 26 kronor och 50 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/bratwurst/bratwurst-7300156599148",
+      "ean": "7300156599148",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 81.66
+        }
+      ]
+    },
+    {
+      "name": "Kabanoss, Coop, 225 g, Lågt pris varje dag, 2 för 57 kronor, Jämförpris 126 kronor och 67 öre per kilo, Ordinarie pris 29 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/kabanoss-7300156599087",
+      "ean": "7300156599087",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 126.67
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Ost & bacon, Coop, 240 g, Lågt pris varje dag, 2 för 49 kronor, Jämförpris 102 kronor och 09 öre per kilo, Ordinarie pris 26 kronor och 50 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 102.09,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-ost-bacon-7300156599094",
+      "ean": "7300156599094",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 102.09
+        }
+      ]
+    },
+    {
+      "name": "Fuet, Coop, 170 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/fuet-7300156592927",
+      "ean": "7300156592927",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Bredbar Gurka, COOP, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-bredbar-gurka-7300156598059",
+      "ean": "7300156598059",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Bredbar, Coop, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-bredbar-7300156598042",
+      "ean": "7300156598042",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 10.95
+        }
+      ]
+    },
+    {
+      "name": "Syrliga Isterband Lammhults, Ello i Lammhult, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/syrliga-isterband-lammhults-7316260001576",
+      "ean": "7316260001576",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Kalasisterband Lammhults, Ello i Lammhult, 300 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/kalasisterband-lammhults-7316260001590",
+      "ean": "7316260001590",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.55
+        }
+      ]
+    },
+    {
+      "name": "Sylta Lammhults, Ello i  Lammhult, 350 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/sylta-pate/sylta-lammhults-7316260001651",
+      "ean": "7316260001651",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Bratwurst Kummin & vitlök, Scan, 300g, Erbjudande 2 för 55 kronor, Jämförpris 91 kronor och 67 öre per kilo, Ordinarie pris 34 kronor och 02 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/bratwurst/bratwurst-kummin-vitlok-7300206706007",
+      "ean": "7300206706007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 91.67
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv med Tunt Skinn, Scan, 960g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 71.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-med-tunt-skinn-7300207203000",
+      "ean": "7300207203000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 71.88
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk Skivor, Coop, Ca 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 101.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/flask/skivor/stekflask-skivor-2317264300004",
+      "ean": "2317264300004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 101.27
+        }
+      ]
+    },
+    {
+      "name": "Entrecote Bit, Scan, 800 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 311.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/entrecote-bit-2320258600004",
+      "ean": "2320258600004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 311.2
+        }
+      ]
+    },
+    {
+      "name": "Lammracks, Scan, 550 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 539,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/lamm/bit/lammracks-2320871100004",
+      "ean": "2320871100004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 539
+        }
+      ]
+    },
+    {
+      "name": "Lammstek Benfri, Scan, 650 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 249,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/lamm/bit/lammstek-benfri-2320244000009",
+      "ean": "2320244000009",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "name": "Julpressylta, Scan, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/sylta-pate/julpressylta-7300206481003",
+      "ean": "7300206481003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 37.5
+        }
+      ]
+    },
+    {
+      "name": "Julsylta, Scan, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/sylta-pate/julsylta-7300201753006",
+      "ean": "7300201753006",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Ost & bacon, Scan, 480g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.96,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-ost-bacon-7300201432000",
+      "ean": "7300201432000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 44.96
+        }
+      ]
+    },
+    {
+      "name": "Lammkabanoss Örter & vitlök, Wurstmaster, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/lammkorv/lammkabanoss-orter-vitlok-7332226096776",
+      "ean": "7332226096776",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 40.44
+        }
+      ]
+    },
+    {
+      "name": "Oxbringa Rimmad, Coop, Ca 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 83.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/oxbringa-rimmad-7300156589248",
+      "ean": "7300156589248",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 83.95
+        }
+      ]
+    },
+    {
+      "name": "Lammgrytbitar Halal, Qibbla Halal, 2400 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 255.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/lamm/strimlat-tarnat/lammgrytbitar-halal-2384123100006",
+      "ean": "2384123100006",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 255.48
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Tjock, Scan, 900g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-tjock-7300207775002",
+      "ean": "7300207775002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 84.18
+        }
+      ]
+    },
+    {
+      "name": "Kassler Rökt & rimmad, Scan, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/chark/kassler-skinka/kassler-rokt-rimmad-2320719100005",
+      "ean": "2320719100005",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 103
+        }
+      ]
+    },
+    {
+      "name": "Chiliroslagsgrill , Andersson & Tillman, 500 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/chiliroslagsgrill-7340063016451",
+      "ean": "7340063016451",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 69.99
+        }
+      ]
+    },
+    {
+      "name": "Lammkorv , Andersson & Tillman, 300 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/lammkorv-7340063013702",
+      "ean": "7340063013702",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 75.67
+        }
+      ]
+    },
+    {
+      "name": "Chorizo , Andersson & Tillman, 300 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/chorizo-7340063010701",
+      "ean": "7340063010701",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 58.63
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv, Andersson & Tillman, 500 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-7340063012606",
+      "ean": "7340063012606",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Isterband , Andersson & Tillman, 300 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/isterband-7340063013009",
+      "ean": "7340063013009",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Oxgrill , Andersson & Tillman, 500 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/ovrig-korv/oxgrill-7340063015003",
+      "ean": "7340063015003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 75.67
+        }
+      ]
+    },
+    {
+      "name": "Korv Stockholmare Ost & Chili Alspånsrökt, Gudruns, 240 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/korv-stockholmare-ost-chili-alspansrokt-7340052541193",
+      "ean": "7340052541193",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Varmkorv , Andersson & Tillman, 300 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/varmkorv-7340063018103",
+      "ean": "7340063018103",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 50.11
+        }
+      ]
+    },
+    {
+      "name": "Chorizo Smal Alspånsrökt, Gudruns, 240 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/chorizo/chorizo-smal-alspansrokt-7340052541094",
+      "ean": "7340052541094",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Chorizo, Lindvalls, 270g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/chorizo/chorizo-7320020003076",
+      "ean": "7320020003076",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv, Lindvalls, 270g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-7320020003052",
+      "ean": "7320020003052",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Rostbiff Delad, Coop, 1200 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 222,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/rostbiff-delad-2317260200001",
+      "ean": "2317260200001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 222
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff Utvald, Scan, 180g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 98,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/ryggbiff-utvald-7300200681003",
+      "ean": "7300200681003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 98
+        }
+      ]
+    },
+    {
+      "name": "Entrecote , Scan, 180g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/entrecote-7300200589002",
+      "ean": "7300200589002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 97
+        }
+      ]
+    },
+    {
+      "name": "Nötstek Fransyska Naturbeteskött, Coop, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 194,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notstek-fransyska-naturbeteskott-2317265000002",
+      "ean": "2317265000002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 194
+        }
+      ]
+    },
+    {
+      "name": "Utvald Kalvstek, Scan, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 217,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/utvald-kalvstek-2320763300000",
+      "ean": "2320763300000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 217
+        }
+      ]
+    },
+    {
+      "name": "Flankstek, Coop, Ca 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 138.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/flankstek-2317073300004",
+      "ean": "2317073300004",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 138.25
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff, Coop, 1000 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 352.31,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/ryggbiff-2317259800007",
+      "ean": "2317259800007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 352.31
+        }
+      ]
+    },
+    {
+      "name": "Oxfilé, Coop, 700 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 509.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/oxfile-2317259600003",
+      "ean": "2317259600003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 509.25
+        }
+      ]
+    },
+    {
+      "name": "Entrecote, Coop, 850 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 335,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/entrecote-2317259700000",
+      "ean": "2317259700000",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 335
+        }
+      ]
+    },
+    {
+      "name": "Nötrulle Källarrökt, Scan, Ca 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notrulle-kallarrokt-2097085800005",
+      "ean": "2097085800005",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 33.03
+        }
+      ]
+    },
+    {
+      "name": "Nötstek Fransyska - Sverige, Scan, 1220 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 220.82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/notstek-fransyska-sverige-2320272100009",
+      "ean": "2320272100009",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 220.82
+        }
+      ]
+    },
+    {
+      "name": "Ryggbiff , Scan, 940 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 351.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/ryggbiff-2320260000007",
+      "ean": "2320260000007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 351.56
+        }
+      ]
+    },
+    {
+      "name": "Gräddleverpastej Bredbar, Scan, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/graddleverpastej-bredbar-7300201481008",
+      "ean": "7300201481008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Högrev, Scan, 1160 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 242.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/hogrev-2320272700001",
+      "ean": "2320272700001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 242.44
+        }
+      ]
+    },
+    {
+      "name": "Oxsvans, Scan, 800 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 105.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/oxsvans-2320276900001",
+      "ean": "2320276900001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 105.24
+        }
+      ]
+    },
+    {
+      "name": "Ungnötslever Bit, Scan, 650 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/ungnotslever-bit-2320276500003",
+      "ean": "2320276500003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 53.83
+        }
+      ]
+    },
+    {
+      "name": "Rostas, Coop, Ca 850 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 279,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/rostas-2317260500002",
+      "ean": "2317260500002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 279
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv, Coop, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-7300156503718",
+      "ean": "7300156503718",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 26.95
+        }
+      ]
+    },
+    {
+      "name": "Högrev, Coop, Ca 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 195,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/notkott/bit/hogrev-2317260000007",
+      "ean": "2317260000007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 195
+        }
+      ]
+    },
+    {
+      "name": "Varmkorv, Scan, 720g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/varmkorv-7300208777005",
+      "ean": "7300208777005",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 69.04
+        }
+      ]
+    },
+    {
+      "name": "Varmkorv, Lithells, 900g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/varmkorv-7310628008887",
+      "ean": "7310628008887",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 67.95
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Bredbar Gurka, Lönneberga, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-bredbar-gurka-7310941801325",
+      "ean": "7310941801325",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Wienerkorv 15-pack, Lithells, 750g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/wienerkorv-15-pack-7310620025417",
+      "ean": "7310620025417",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 68.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddpastej, Lönneberga, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/graddpastej-7310941801592",
+      "ean": "7310941801592",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Bredbar Leverpastej Mini, Lönneberga, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/bredbar-leverpastej-mini-7310941801424",
+      "ean": "7310941801424",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Mustig & smakrik, Lönneberga, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-mustig-smakrik-7310941801561",
+      "ean": "7310941801561",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Mild & Krämig, Lönneberga, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-mild-kramig-7310941801554",
+      "ean": "7310941801554",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Leverpastej Bredbar Original, Lönneberga, 2x75g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/leverpastej-bredbar-original-7310941801066",
+      "ean": "7310941801066",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Tonfiskpastej, Argeta, 95 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/tonfiskpastej-3838975566668",
+      "ean": "3838975566668",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Bror Jakobs, Jakobsdals, 250 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-rokt-bror-jakobs-7391196070223",
+      "ean": "7391196070223",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 66.2
+        }
+      ]
+    },
+    {
+      "name": "Kycklingpastej Original, Argeta, 95 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/kycklingpastej-original-3838975566606",
+      "ean": "3838975566606",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Kycklingpastej Halal, Argeta, 95 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/kycklingpastej-halal-3838975566675",
+      "ean": "3838975566675",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Kycklingvingar, Guldfågeln, 800 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/kyckling-fagel/kycklinglar-kycklingvingar-kycklingben/kycklingvingar-2307141100001",
+      "ean": "2307141100001",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 52.76
+        }
+      ]
+    },
+    {
+      "name": "Basturökt Emilskinka , Pärsons, 120 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/basturokt-emilskinka-7330797077200",
+      "ean": "7330797077200",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Lammstek benfri, Scan, 550 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/lamm/bit/lammstek-benfri-2320764200002",
+      "ean": "2320764200002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 126.2
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv Skinnfri, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-skinnfri-7300156578600",
+      "ean": "7300156578600",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Hot Dog Pölser, Göl, 375 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/hot-dog-polser-5701251501524",
+      "ean": "5701251501524",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Skinka Gallerrökt Pepparkryddad, Jakobsdals, 100 gr, Erbjudande 2 för 45 kronor, Jämförpris 225 kronor per kilo, Ordinarie pris 31 kronor och 18 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 225,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-gallerrokt-pepparkryddad-7391196075600",
+      "ean": "7391196075600",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 225
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Bror Jakobs, Jakobsdals, 100 gr, Erbjudande 2 för 45 kronor, Jämförpris 225 kronor per kilo, Ordinarie pris 31 kronor och 18 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 225,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-rokt-bror-jakobs-7391196071503",
+      "ean": "7391196071503",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 225
+        }
+      ]
+    },
+    {
+      "name": "Skinka Bror Jakobs Svartrökt, Jakobsdals, 100 gr, Erbjudande 2 för 45 kronor, Jämförpris 225 kronor per kilo, Ordinarie pris 31 kronor och 18 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 225,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-bror-jakobs-svartrokt-7391196071305",
+      "ean": "7391196071305",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 225
+        }
+      ]
+    },
+    {
+      "name": "Pastej Extra Smakrik, Arboga, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/pastej/pastej-extra-smakrik-7310941803367",
+      "ean": "7310941803367",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Grillkorv, Lithells, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/grillkorv/grillkorv-7310628008924",
+      "ean": "7310628008924",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Läckökorv Kallrökt, Scan, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/palaggskorv/lackokorv-kallrokt-7300202062008",
+      "ean": "7300202062008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Skinka Ugnsrostad, Lönneberga, 105g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-ugnsrostad-7312338006580",
+      "ean": "7312338006580",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Extrarökt, Lönneberga, 105g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-extrarokt-7312338006573",
+      "ean": "7312338006573",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökigaste, Lönneberga, 105g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-rokigaste-7312338006542",
+      "ean": "7312338006542",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Skinka Rökt Eko, Scan, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/rokt-skinka/skinka-rokt-eko-7300201878006",
+      "ean": "7300201878006",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Griljerad , Jakobsdals, 2800 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 712.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/julskinka-griljerad-2366159900003",
+      "ean": "2366159900003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 712.85
+        }
+      ]
+    },
+    {
+      "name": "Wienerpölser, GÖL, 375 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/varm-wienerkorv/wienerpolser-5701251517525",
+      "ean": "5701251517525",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Chorizo Smal Cayenne & paprika, Scan, 240g, Erbjudande 2 för 55 kronor, Jämförpris 114 kronor och 58 öre per kilo, Ordinarie pris 34 kronor och 02 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 114.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/chorizo/chorizo-smal-cayenne-paprika-7300201246003",
+      "ean": "7300201246003",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 114.58
+        }
+      ]
+    },
+    {
+      "name": "Falukorv Eko, Scan, 600g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/falukorv/falukorv-eko-7300200293008",
+      "ean": "7300200293008",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Smal Salsiccia, Scan, 240g, Erbjudande 2 för 55 kronor, Jämförpris 114 kronor och 59 öre per kilo, Ordinarie pris 35 kronor och 49 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 114.59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/salsiccia/smal-salsiccia-7300200133007",
+      "ean": "7300200133007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 114.59
+        }
+      ]
+    },
+    {
+      "name": "Grillade Kycklinginnerfiléer BBQ, Guldfågeln, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/kyckling-fagel/kycklinglar-kycklingvingar-kycklingben/grillade-kycklinginnerfileer-bbq-7313940027048",
+      "ean": "7313940027048",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 42.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Blåbär, ProViva, 1,75lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 51.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/fruktdryck/fruktdryck-blabar-7310867005340",
+      "ean": "7310867005340",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 51.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Jordgubb 2,3% 4-pack, Yoplait, 125g*4,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/multipack-yoghurt/yoghurt-jordgubb-23-4-pack-5391515140448",
+      "ean": "5391515140448",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Blåbär Mindre söt 1,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-yoghurt-blabar-mindre-sot-15-7310865879615",
+      "ean": "7310865879615",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.62
+        }
+      ]
+    },
+    {
+      "name": "Ostkaka Färsk, FRÖDINGE, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/ostkaka/ostkaka-farsk-7310890100333",
+      "ean": "7310890100333",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 30.76
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Vanilj, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-vanilj-7300156573940",
+      "ean": "7300156573940",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.71
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Skogsbär 3% 4-pack, TINE, 4x150g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/multipack-yoghurt/yoghurt-skogsbar-3-4-pack-7038010070617",
+      "ean": "7038010070617",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Mango, ProViva, 1,75lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/fruktdryck/fruktdryck-mango-7310867005357",
+      "ean": "7310867005357",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Närvärpta Gårdsägg 10-pack M/L, Landsberga Gård, 530 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/narvarpta-gardsagg-10-pack-ml-7350078576109",
+      "ean": "7350078576109",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche Lätt Franska örter 11%, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-smaksatt/creme-fraiche-latt-franska-orter-11-7310865003782",
+      "ean": "7310865003782",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk Naturell 4%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filmjolk-naturell-4-7310861012382",
+      "ean": "7310861012382",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Green Antioxidant, Innocent, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-green-antioxidant-5038862021418",
+      "ean": "5038862021418",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Melon & passionsfrukt 3% 4-pack, TINE, 4x150g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/multipack-yoghurt/yoghurt-melon-passionsfrukt-3-4-pack-7038010071287",
+      "ean": "7038010071287",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb & granatäpple 8-pack, Actimel, 8x100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-jordgubb-granatapple-8-pack-7350000553024",
+      "ean": "7350000553024",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk 3%, Coop, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filmjolk-3-7300156486738",
+      "ean": "7300156486738",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Lättostkaka, FRÖDINGE, 300 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/ostkaka/glutenfri-lattostkaka-7310890108018",
+      "ean": "7310890108018",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mini Jordgubb 0,1%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-mini-jordgubb-01-7310865877475",
+      "ean": "7310865877475",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Fil Cultura Profibi Jordgubb, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-fil-cultura-profibi-jordgubb-5711953195914",
+      "ean": "5711953195914",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.7
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Berry Energise, Innocent, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-berry-energise-5038862019705",
+      "ean": "5038862019705",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 45.95
+        }
+      ]
+    },
+    {
+      "name": "Fil Naturell 4,2%, Fjällfil, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/fil-naturell-42-7310861011514",
+      "ean": "7310861011514",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mini Hallon 0,1%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-mini-hallon-01-7310865093417",
+      "ean": "7310865093417",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Isbitar, Coop, 2 kg, Lågt pris varje dag, 2 för 43 kronor, Jämförpris 10 kronor och 75 öre per kilo, Ordinarie pris 23 kronor och 19 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/isbitar-7300156586148",
+      "ean": "7300156586148",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 10.75
+        }
+      ]
+    },
+    {
+      "name": "Glass Cookie Dough Vaniljglass, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-cookie-dough-vaniljglass-8711327373105",
+      "ean": "8711327373105",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Half Baked, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-half-baked-8711327371002",
+      "ean": "8711327371002",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Pistage, SIA Glass, 500 ml, Erbjudande 2 för 85 kronor, Jämförpris 85 kronor per liter, Ordinarie pris 49 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-pistage-7312690208097",
+      "ean": "7312690208097",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche Lätt Sötstark mango 11%, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-smaksatt/creme-fraiche-latt-sotstark-mango-11-7311870012455",
+      "ean": "7311870012455",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Brunchägg Frigående L/XL 6-pack, Lantägg, 6-pack,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/brunchagg-frigaende-lxl-6-pack-7316840466085",
+      "ean": "7316840466085",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Mild Roslagsyoghurt Vanilj 2,7% Eko, ROSLAGSMJÖLK, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-roslagsyoghurt-vanilj-27-eko-7350003115021",
+      "ean": "7350003115021",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Shot Äpple, ingefära & citron, God Morgon®, 450ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/juiceshots/shot-apple-ingefara-citron-7313619002659",
+      "ean": "7313619002659",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mini Samoa 0,1%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-mini-samoa-01-7310865093370",
+      "ean": "7310865093370",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vaniljsås 10%, Dreamy Dessert, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/laktosfri-vaniljsas-10-5711953147777",
+      "ean": "5711953147777",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Bollnäsfil 3%, Bollnäsfil, 1500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/bollnasfil-3-7311443280052",
+      "ean": "7311443280052",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Persika & passion 8-pack, Actimel, 8x100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-persika-passion-8-pack-7350000553048",
+      "ean": "7350000553048",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Protein Mango 0,6%, Arla®, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-protein-mango-06-8718166007635",
+      "ean": "8718166007635",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.11
+        }
+      ]
+    },
+    {
+      "name": "Shot Energy, God Morgon®, 450 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/juiceshots/shot-energy-7313619002284",
+      "ean": "7313619002284",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Dipp Ranch 12%, Arla Köket®, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-smaksatt/dipp-ranch-12-7311870012097",
+      "ean": "7311870012097",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.44
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Naturell 3%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-yoghurt-naturell-3-7310865088505",
+      "ean": "7310865088505",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Ägg M 6-pack Eko, Uggelsta Ägg, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-m-6-pack-eko-7391634060007",
+      "ean": "7391634060007",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Yoghurtkvarg Vanilj 1.5%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurtkvarg-vanilj-15-7310861014119",
+      "ean": "7310861014119",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Yoghurtkvarg Jordgubb & smultron 1.5%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurtkvarg-jordgubb-smultron-15-7310861014126",
+      "ean": "7310861014126",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, jordgubb & citron, Froosh, 250 ml, Erbjudande 2 för 32 kronor, Jämförpris 64 kronor per liter, Ordinarie pris 18 kronor och 88 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-apple-jordgubb-citron-7350020729935",
+      "ean": "7350020729935",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 64
+        }
+      ]
+    },
+    {
+      "name": "Yoghurtkvarg Naturell 1.7%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/yoghurtkvarg-naturell-17-7310861014102",
+      "ean": "7310861014102",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Vaniljsås 12,7%, Ekströms, 0.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/vaniljsas-127-7310470061306",
+      "ean": "7310470061306",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Kvarg Blåbär & Vanilj 1.5%, Verum, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-kvarg-blabar-vanilj-15-7310861014133",
+      "ean": "7310861014133",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Crème fraiche Lätt 13%, Arla®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/laktosfri-matlagningsmejeri/laktosfri-creme-fraiche-latt-13-7310865890764",
+      "ean": "7310865890764",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.35
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Naturell 0.5%, Verum, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-naturell-05-7310861015482",
+      "ean": "7310861015482",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Hallon 0.5%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-hallon-05-7310861015505",
+      "ean": "7310861015505",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktdryck Fläder, Äpple & Lime , ProViva, 1lit,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/fruktdryck/fruktdryck-flader-apple-lime-7310867005319",
+      "ean": "7310867005319",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Vanilj 0,5%, Verum, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-vanilj-05-7310861015499",
+      "ean": "7310861015499",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.5
+        }
+      ]
+    },
+    {
+      "name": "Närvärpta Gårdsägg 6-pack M/L, Landsberga Gård, 318 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/narvarpta-gardsagg-6-pack-ml-7350078576062",
+      "ean": "7350078576062",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Mellanfil 1,5%, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/mellanfil-15-7300156491176",
+      "ean": "7300156491176",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb & banan 8-pack, Actimel, 8x100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-jordgubb-banan-8-pack-7350000552935",
+      "ean": "7350000552935",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Yalla Yoghurt Squeeze Jordgubb 3%, Yalla®, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yalla-yoghurt-squeeze-jordgubb-3-8718166008465",
+      "ean": "8718166008465",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Naturell 3%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-yoghurt-naturell-3-7310865866424",
+      "ean": "7310865866424",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Fiber, Brämhults, 850 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-fiber-7313619003120",
+      "ean": "7313619003120",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 46.5
+        }
+      ]
+    },
+    {
+      "name": "Roslagsfilmjölk 3% Eko, Roslagsmjölk, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/roslagsfilmjolk-3-eko-7350003114017",
+      "ean": "7350003114017",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche 32% Eko, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/creme-fraiche-32-eko-7310865066763",
+      "ean": "7310865066763",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.36
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild Roslagsyoghurt Naturell 3% Eko, Roslagsmjölk, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/laktosfri-mild-roslagsyoghurt-naturell-3-eko-7350003115014",
+      "ean": "7350003115014",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.24
+        }
+      ]
+    },
+    {
+      "name": "Vaniljsås Klassisk 10%, Dreamy Dessert, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/vaniljsas-klassisk-10-5711953147746",
+      "ean": "5711953147746",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.11
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Lätt Naturell 0,5%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-yoghurt-latt-naturell-05-7310865888846",
+      "ean": "7310865888846",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Ägg 6-pack Frigående Höns, Uggelsta Ägg, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-6-pack-frigaende-hons-7391634263996",
+      "ean": "7391634263996",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Mild Lättyoghurt Naturell 0,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-lattyoghurt-naturell-05-7310865866394",
+      "ean": "7310865866394",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Juiceshot Ingefära, Innocent, 80ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/juiceshots/juiceshot-ingefara-96211878",
+      "ean": "",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "A-Fil Dofilus Eko, Arla®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.37,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/halsoyoghurt-halsofil/a-fil-dofilus-eko-7310865692894",
+      "ean": "7310865692894",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.37
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Naturell 3%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/yoghurt-naturell-3-7310865866356",
+      "ean": "7310865866356",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Naturell 3,8-4,5% Eko, Arla Ko® Ekologisk, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-yoghurt-naturell-38-45-eko-7310865866608",
+      "ean": "7310865866608",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mini Fraiche 5%, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/mini-fraiche-5-7310865014702",
+      "ean": "7310865014702",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Naturell 3.0%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-naturell-30-7311870012233",
+      "ean": "7311870012233",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 21.86
+        }
+      ]
+    },
+    {
+      "name": "Mild Lättyoghurt Naturell 0,5% Eko, Arla Ko® Ekologisk, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-lattyoghurt-naturell-05-eko-7310865866592",
+      "ean": "7310865866592",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk 3%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filmjolk-3-7310865097248",
+      "ean": "7310865097248",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Torrjäst Matbröd 2-pack, KronJäst, 2x14g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/jast/torrjast-matbrod-2-pack-73500391",
+      "ean": "",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 7.52
+        }
+      ]
+    },
+    {
+      "name": "Lättfil 0,5%, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/lattfil-05-7300156492333",
+      "ean": "7300156492333",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild kvarg Vanilj 0%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-mild-kvarg-vanilj-0-4016241050625",
+      "ean": "4016241050625",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Vannilj Kanelbulle 2,2%, Valio, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-vannilj-kanelbulle-22-6408432003486",
+      "ean": "6408432003486",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Grekisk Yoghurt Kokos, VALIO, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/grekisk-yoghurt-kokos-6408430401796",
+      "ean": "6408430401796",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Gräddfil 12%, Arla Ko®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/graddfil/graddfil-12-7310865004673",
+      "ean": "7310865004673",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Fil Röda vinbär & hallon 3.7%, Fjällfil, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/fil-roda-vinbar-hallon-37-7310861011590",
+      "ean": "7310861011590",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Yoghurt Morotskaka, Valio, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-yoghurt-morotskaka-6408432003530",
+      "ean": "6408432003530",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Klämmis Vaniljyoghurt 2,3%, Danonino, 70g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/klammis-vaniljyoghurt-23-7350000550351",
+      "ean": "7350000550351",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladpudding, Grand Dessert, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-desserter/chokladpudding-4002971253009",
+      "ean": "4002971253009",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Grekisk yoghurt 6%, Valio, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-grekisk-yoghurt-6-6408432002922",
+      "ean": "6408432002922",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Kronjäst Färsk, KronJäst, 50g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/jast/kronjast-farsk-73500308",
+      "ean": "",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 3.2
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vaniljyoghurt 0,4%, Valio, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.41,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-vaniljyoghurt-04-6408432002977",
+      "ean": "6408432002977",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.41
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche Lätt 13%, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/creme-fraiche-latt-13-7310865003843",
+      "ean": "7310865003843",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 11.63
+        }
+      ]
+    },
+    {
+      "name": "Mellanfil Naturell 1,5%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/mellanfil-naturell-15-7310865880079",
+      "ean": "7310865880079",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.01
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild kvarg Jordgubb 0%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-mild-kvarg-jordgubb-0-4016241050632",
+      "ean": "4016241050632",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Klämmis Jordgubbsyoghurt 2,3%, Danonino, 70g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/klammis-jordgubbsyoghurt-23-7350000550214",
+      "ean": "7350000550214",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Filmjölk, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-filmjolk-7300156500939",
+      "ean": "7300156500939",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 18.15
+        }
+      ]
+    },
+    {
+      "name": "Kvarg Jordgubb, Banan & Hallon 2,5% 12-pack, Robby MonsterBacke, 600 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/kvarg-jordgubb-banan-hallon-25-12-pack-4002971186208",
+      "ean": "4002971186208",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Naturell 3% Eko, Änglamark, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/mild-yoghurt-naturell-3-eko-7300156500960",
+      "ean": "7300156500960",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Chokladpudding Stracciatella, Grand Dessert, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-desserter/chokladpudding-stracciatella-4002971254006",
+      "ean": "4002971254006",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Turkisk stil, Coop, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/yoghurt-turkisk-stil-7340191178328",
+      "ean": "7340191178328",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Kronjäst Färsk Söt, KronJäst, 50g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/jast/kronjast-farsk-sot-73500346",
+      "ean": "",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 3.2
+        }
+      ]
+    },
+    {
+      "name": "A-Fil 3%, Coop, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/a-fil-3-7300150000060",
+      "ean": "7300150000060",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk 3%, Coop, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filmjolk-3-7300150000077",
+      "ean": "7300150000077",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Kefir Naturell 2,5%, Coop, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/kefir-naturell-25-7300150000084",
+      "ean": "7300150000084",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk 3%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filmjolk-3-7310865087935",
+      "ean": "7310865087935",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Drickkvarg Hallon & Vanilj 0,8%, Lindahls, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/drickkvarg-hallon-vanilj-08-7392672003384",
+      "ean": "7392672003384",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Onaka Filmjölk Naturell 1,5%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/onaka-filmjolk-naturell-15-7310865691750",
+      "ean": "7310865691750",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Vaniljvisp 10%, Dreamy Dessert, 2.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/vaniljvisp-10-5711953147821",
+      "ean": "5711953147821",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mini Blåbär 0,1%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-mini-blabar-01-7310865093363",
+      "ean": "7310865093363",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Ägg 20-pack M Frigående inomhus, Coop, 20-p,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-20-pack-m-frigaende-inomhus-7300156600479",
+      "ean": "7300156600479",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Original Sunnydise Mango, Apelsin & Passion 2%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-original-sunnydise-mango-apelsin-passion-2-7311870011700",
+      "ean": "7311870011700",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche 32% Eko, Änglamark, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/creme-fraiche-32-eko-7300156507235",
+      "ean": "7300156507235",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Havregurt Naturell, Oatly, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/havregurt-naturell-7394376615740",
+      "ean": "7394376615740",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Jordgubb Mindre söt 1,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-yoghurt-jordgubb-mindre-sot-15-7310865879585",
+      "ean": "7310865879585",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.62
+        }
+      ]
+    },
+    {
+      "name": "Smör Osaltat, Svenskt Smör från Arla, 500g, Medlemspris 1 för 45 kronor, Erbjudandet är begränsat till Max 2 styck per hushåll, Jämförpris 90 kronor per kilo, Ordinarie pris 58 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 90,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/smor-margarin/mat-baksmor/smor-osaltat-7310865561121",
+      "ean": "7310865561121",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mini Päron & citron 0,1%, Yoggi®, 1000 g, Erbjudande 20 kronor styck, Jämförpris 20 kronor per kilo, Ordinarie pris 22 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-mini-paron-citron-01-7311870012677",
+      "ean": "7311870012677",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Lättfil 0,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/lattfil-05-7310865088024",
+      "ean": "7310865088024",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Pannacotta Jordgubb, Grand Dessert, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-desserter/pannacotta-jordgubb-4002971270907",
+      "ean": "4002971270907",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Mango Mindre söt 1,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-yoghurt-mango-mindre-sot-15-7310865879707",
+      "ean": "7310865879707",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.62
+        }
+      ]
+    },
+    {
+      "name": "Kronjäst Färsk För matbröd Eko, KronJäst, 50g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/jast/kronjast-farsk-for-matbrod-eko-73500339",
+      "ean": "",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild Kvarg Naturell, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-mild-kvarg-naturell-4016241051141",
+      "ean": "4016241051141",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk Jordgubb 2,7%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/filmjolk-jordgubb-27-7310865088222",
+      "ean": "7310865088222",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.04
+        }
+      ]
+    },
+    {
+      "name": "Mild Yoghurt Hallon Mindre söt 1,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-yoghurt-hallon-mindre-sot-15-7310865879592",
+      "ean": "7310865879592",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.62
+        }
+      ]
+    },
+    {
+      "name": "Filbunke Naturell 2,5%, Valio, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/filbunke-naturell-25-6408432089503",
+      "ean": "6408432089503",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 6.58
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk Hallon & Blåbär 2,7%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/filmjolk-hallon-blabar-27-7310865088215",
+      "ean": "7310865088215",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.04
+        }
+      ]
+    },
+    {
+      "name": "A-Fil Plus Dofilus 3% Eko, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/a-fil-plus-dofilus-3-eko-7310865691804",
+      "ean": "7310865691804",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 18.47
+        }
+      ]
+    },
+    {
+      "name": "A-Fil Dofilus 3%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/a-fil-dofilus-3-7310865691774",
+      "ean": "7310865691774",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.75
+        }
+      ]
+    },
+    {
+      "name": "Pudding Double toffee, Grand Dessert, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-desserter/pudding-double-toffee-4002971253603",
+      "ean": "4002971253603",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Lätt A-Fil Dofilus 0,5% Eko, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/halsoyoghurt-halsofil/latt-a-fil-dofilus-05-eko-7310865691835",
+      "ean": "7310865691835",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 19.15
+        }
+      ]
+    },
+    {
+      "name": "Ägg 6-pack M/L Frigående inomhus, Coop, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-6-pack-ml-frigaende-inomhus-7300156587060",
+      "ean": "7300156587060",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Crème fraiche 32%, Arla®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/laktosfri-matlagningsmejeri/laktosfri-creme-fraiche-32-7310865890788",
+      "ean": "7310865890788",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.73
+        }
+      ]
+    },
+    {
+      "name": "Kefir naturell 2.5%, Arla®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/kefir-naturell-25-7311870011724",
+      "ean": "7311870011724",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Propud Chocolate 1,5%, PROPUD, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/proteinmal/laktosfri-propud-chocolate-15-7350068291111",
+      "ean": "7350068291111",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Sojagurt Päron & Vanilj, Oddlygood®, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/sojagurt-paron-vanilj-6430081491741",
+      "ean": "6430081491741",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Drickkvarg Smultron 0,8%, Lindahls, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/drickkvarg-smultron-08-7392672003414",
+      "ean": "7392672003414",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk Persika, Citron & Vanilj 3.5%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/filmjolk-persika-citron-vanilj-35-7310861013211",
+      "ean": "7310861013211",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Mellanfil 1,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/mellanfil-15-7310865087980",
+      "ean": "7310865087980",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Mild yoghurt päronglass 1,5%, Arla Ko®, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-yoghurt-paronglass-15-7311870012660",
+      "ean": "7311870012660",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.62
+        }
+      ]
+    },
+    {
+      "name": "Gräddfil 12%, Arla Ko®, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/graddfil/graddfil-12-7310865083418",
+      "ean": "7310865083418",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild Yoghurt Vanilj 1.3%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.91,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-mild-yoghurt-vanilj-13-7311870012691",
+      "ean": "7311870012691",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 35.91
+        }
+      ]
+    },
+    {
+      "name": "Kefir Jordgubb 2,3%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/kefir-jordgubb-23-7311870011663",
+      "ean": "7311870011663",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.68
+        }
+      ]
+    },
+    {
+      "name": "Filmjölk Jordgubb & kiwi 3.5%, Verum, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-fil/filmjolk-jordgubb-kiwi-35-7310861013129",
+      "ean": "7310861013129",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Smör Extrasaltat, Svenskt Smör från Arla, 500g, Medlemspris 1 för 45 kronor, Erbjudandet är begränsat till Max 2 styck per hushåll, Jämförpris 90 kronor per kilo, Ordinarie pris 58 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 90,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/smor-margarin/mat-baksmor/smor-extrasaltat-7310865005304",
+      "ean": "7310865005304",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "name": "Sojagurt Berries, Oddlygood®, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/sojagurt-berries-6430081491536",
+      "ean": "6430081491536",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb, Xtra, 300 g, Lågt pris varje dag, 3 för 34 kronor, Jämförpris 37 kronor och 77 öre per kilo, Ordinarie pris 12 kronor och 80 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-jordgubb-7340191164178",
+      "ean": "7340191164178",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 37.77
+        }
+      ]
+    },
+    {
+      "name": "Havregurt Jordgubb, Oatly, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/havregurt-jordgubb-7394376615757",
+      "ean": "7394376615757",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Gräddfil 12% Eko, Arla Ko® Ekologisk, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/graddfil/graddfil-12-eko-7310865890535",
+      "ean": "7310865890535",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.97
+        }
+      ]
+    },
+    {
+      "name": "Grekisk Yoghurt Mild Naturell 6%, VALIO, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/grekisk-yoghurt-mild-naturell-6-6408432003608",
+      "ean": "6408432003608",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Havregurt Natural, Oddlygood®, 1kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/havregurt-natural-6430081490867",
+      "ean": "6430081490867",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Ägg 10-pack L Frigående inomhus, Coop, 10 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-10-pack-l-frigaende-inomhus-7300156587046",
+      "ean": "7300156587046",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 30.76
+        }
+      ]
+    },
+    {
+      "name": "Sojagurt Natural, Oddlygood®, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/vaxtbaserad-yoghurt/sojagurt-natural-6430081491512",
+      "ean": "6430081491512",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Skyr Naturell, Ehrmann High Protein, 450 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-fil/skyr-naturell-4002971296709",
+      "ean": "4002971296709",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mild Yoghurt Naturell 1.5%, Arla Ko®, 1500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/laktosfri-yoghurt-fil/laktosfri-mild-yoghurt-naturell-15-7311870012684",
+      "ean": "7311870012684",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 30.73
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche 32%, Coop, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/creme-fraiche-32-7300156493941",
+      "ean": "7300156493941",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Protein Persika & hallon, Arla®, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurt-protein-persika-hallon-4016241031402",
+      "ean": "4016241031402",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.11
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Persika & mango, Xtra, 300 g, Lågt pris varje dag, 3 för 34 kronor, Jämförpris 37 kronor och 77 öre per kilo, Ordinarie pris 12 kronor och 80 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-persika-mango-7340191164208",
+      "ean": "7340191164208",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 37.77
+        }
+      ]
+    },
+    {
+      "name": "Yoghurt Mild Naturell 2,4%, VALIO, 1000g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/naturell-yoghurt/yoghurt-mild-naturell-24-6408432003592",
+      "ean": "6408432003592",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Vaniljsås Havre 11%, Oatly, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/vaniljsas-havre-11-7394376044342",
+      "ean": "7394376044342",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Ägg 15-pack M/L Frigående utomhus, Coop, 15-p,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-15-pack-ml-frigaende-utomhus-7300156600455",
+      "ean": "7300156600455",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Kvarg Vanilj 0,2%, Lindahls, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/laktosfri-kvarg-vanilj-02-7392672002561",
+      "ean": "7392672002561",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Crème fraiche Paprika & chili 11%, Arla®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/laktosfri-matlagningsmejeri/laktosfri-creme-fraiche-paprika-chili-11-7310865890771",
+      "ean": "7310865890771",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 16.71
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Drickkvarg Päron & Vanilj 0,8%, Lindahls, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/dryck-smamal/laktosfri-drickkvarg-paron-vanilj-08-7392672003575",
+      "ean": "7392672003575",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Marsan Vaniljsås 4,2%, Ekströms, 0.5 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/vaniljsas/marsan-vaniljsas-42-7310470061108",
+      "ean": "7310470061108",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Skogsbär, Xtra, 300 g, Lågt pris varje dag, 3 för 34 kronor, Jämförpris 37 kronor och 77 öre per kilo, Ordinarie pris 12 kronor och 80 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-skogsbar-7340191164192",
+      "ean": "7340191164192",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 37.77
+        }
+      ]
+    },
+    {
+      "name": "Ägg 6-pack L Eko, Änglamark, 6-p,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/agg-jast/agg/agg-6-pack-l-eko-7300156600424",
+      "ean": "7300156600424",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Crème Fraiche 32%, Arla Köket®, 2 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/creme-fraiche-naturell/creme-fraiche-32-7310865003805",
+      "ean": "7310865003805",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 40% Eko, Änglamark, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-40-eko-7300156507228",
+      "ean": "7300156507228",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Rismellis Jordgubb, Coop, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-smamal/rismellis-jordgubb-7340191166301",
+      "ean": "7340191166301",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Kvarg Vanilj, Lindahls, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/laktosfri-kvarg-vanilj-7310867548663",
+      "ean": "7310867548663",
+      "first_seen": "2026-12-27T01:09:10.293383+00:00",
+      "last_seen": "2026-12-27T01:09:10.293383+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:09:10.293383+00:00",
+          "price": 44.95
+        }
+      ]
     }
   ]
 }
