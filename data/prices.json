@@ -108971,6 +108971,348 @@
           "price": 5.8
         }
       ]
+    },
+    {
+      "name": "Vaniljfudge Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Klubba Doubleup Candy Dudes 1st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 9.46
+        }
+      ]
+    },
+    {
+      "name": "Godis Fylld Tomte Hulten 298gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 87.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 87.95
+        }
+      ]
+    },
+    {
+      "name": "Mini Sushi Look o Look 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Brain Licker Brain Licker 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Gummi Burger Trolli ASBA 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Tubblegum Tutti Frutti Lutti 35gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Burger Jelly Vidal 66gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Godis Ocean Jelly Vidal 66gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Tubblegum Color Lutti 35gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 14.15
+        }
+      ]
+    },
+    {
+      "name": "Roll up Jordgubb Lutti 29gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 13.2
+        }
+      ]
+    },
+    {
+      "name": "Creepy Jelly Vidal 66gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Hallonbåtar Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Salta Kuddar Godis Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Karameller Svenska Bär Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Italiensk Marmelad Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Godis Pulverfyllda Paddor Svenska Klassiker 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Geléhallon Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:09:41.164620+00:00",
+      "last_seen": "2026-12-27T00:09:41.164620+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:09:41.164620+00:00",
+          "price": 39.95
+        }
+      ]
     }
   ]
 }
