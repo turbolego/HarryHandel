@@ -104050,6 +104050,348 @@
           "price": 12.95
         }
       ]
+    },
+    {
+      "name": "Nappar Skum Sur HARIBO 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Chips Bacon Redhead 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Marabou 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 20.0
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Ranch Estrella 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Stjärn Mix Sur HARIBO 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Ö-Dipp Vitt vin Ö-chips 25grm",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 12.54
+        }
+      ]
+    },
+    {
+      "name": "Apelsinkrokant Bar Marabou 43g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Ö-dipp Rött Vin Ö-chips 25grm",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 12.77
+        }
+      ]
+    },
+    {
+      "name": "Godis Skumnappar Lakrits HARIBO 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Sourcream & Onion Estrella 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Fizzypop Malaco 170g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Lök Estrella 22g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Schweizernöt Marabou 67g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Favorit Malaco 190g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Tortilla Estrella 28g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Nappar Skum HARIBO 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Dippmix Ranch OLW 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 10.36
+        }
+      ]
+    },
+    {
+      "name": "Schweizernöt Mini Marabou 24g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:01:12.496782+00:00",
+      "last_seen": "2026-12-27T00:01:12.496782+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:01:12.496782+00:00",
+          "price": 20.0
+        }
+      ]
     }
   ]
 }
