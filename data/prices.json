@@ -114272,6 +114272,348 @@
           "price": 11.83
         }
       ]
+    },
+    {
+      "name": "Fruktmums Äpple med havre 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass SaltKaramell SIA Glass 750ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Med Bär OLW 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Mild Chili OLW 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Glass Choklad SIA Glass 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Taco Kit Santa Maria 288gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 35.5
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Kola & havssalt SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Chilinötter OLW 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Torrostade OLW 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Chiafrö & havssalt Friggs 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Havssalt Coop 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Strawberry Milkshake DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Salted Caramel Peanuts DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Wienernougat SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Sevan 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Lakrits & havssalt Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Eucalyptus Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Ost Old El Paso 185gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:20:23.416473+00:00",
+      "last_seen": "2026-12-27T00:20:23.416473+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:20:23.416473+00:00",
+          "price": 18.88
+        }
+      ]
     }
   ]
 }
