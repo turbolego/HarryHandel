@@ -112999,6 +112999,348 @@
           "price": 88.95
         }
       ]
+    },
+    {
+      "name": "Nötmix Russin OLW 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Kattgodis Kattmynta DREAMIES 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggrulle Kyckling Dogman 1st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glass Heavenly Chocolate Choice 750ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Salta pinnar COOP 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Pistage Järna Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 69.5
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & Chili Exotic Snacks 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 43.44
+        }
+      ]
+    },
+    {
+      "name": "Nötmix i skal Coop 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Strössel Sour flakes Tuttifrutti Dr. Oetker 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 27.25
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Chili Estrella 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Saltlakrits SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "S-Märke Supersalt Candypeople 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Sweet peach True Dates 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Jerky Anka Treateaters 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Osaltade Estrella 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Double gold Caramel Billionaire Magnum 85ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Kattmjölk 3-pack WHISKAS 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Sticks Lax & forell 10-pack Sjöbogårdens 10st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:17:31.741661+00:00",
+      "last_seen": "2026-12-27T00:17:31.741661+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:17:31.741661+00:00",
+          "price": 27.95
+        }
+      ]
     }
   ]
 }
