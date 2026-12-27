@@ -262797,6 +262797,1886 @@
           "price": 19.9
         }
       ]
+    },
+    {
+      "name": "Olivolja Originalet , Fontana, 2l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 273.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-originalet-7316150674194",
+      "ean": "7316150674194",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 273.52
+        }
+      ]
+    },
+    {
+      "name": "Fond Nötkött 4-pack, Knorr, 4 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/fond-notkott-4-pack-8712566121397",
+      "ean": "8712566121397",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Svampfond 4-pack, Knorr, 4 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/svampfond-4-pack-8720182723116",
+      "ean": "8720182723116",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Köttfond Eko, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kottfond-eko-7322550052838",
+      "ean": "7322550052838",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Svampfond umami, Caj P, 180ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/svampfond-umami-7315200591863",
+      "ean": "7315200591863",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja One, Fontana, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 111.68,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-one-7316150670417",
+      "ean": "7316150670417",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 111.68
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfond Eko, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kycklingfond-eko-7322550052845",
+      "ean": "7322550052845",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Griljerad Skivad, BRÖDERNAS, 220g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/julskinka-griljerad-skivad-7340023832503",
+      "ean": "7340023832503",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Lilla julskinkan Långkokt & griljerad, BRÖDERNAS, 850 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 160.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/glutenfri-lilla-julskinkan-langkokt-griljerad-2362637000005",
+      "ean": "2362637000005",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 160.65
+        }
+      ]
+    },
+    {
+      "name": "Julskinka Griljerad Bit, BRÖDERNAS, 1500 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 268.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/palagg-deli/kokt-skinka/julskinka-griljerad-bit-2362619400007",
+      "ean": "2362619400007",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 268.5
+        }
+      ]
+    },
+    {
+      "name": "Brytare M Upphäng 5m, Star Trading, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/stearinljus/ovrigt-ljus/brytare-m-upphang-5m-7391482294005",
+      "ean": "7391482294005",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 79
+        }
+      ]
+    },
+    {
+      "name": "Kabel Upphäng 3,5m, Star Trading, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/stearinljus/ovrigt-ljus/kabel-upphang-35m-7391482293008",
+      "ean": "7391482293008",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Hummerfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/hummerfond-7322550052739",
+      "ean": "7322550052739",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Originalet , Fontana, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-originalet-7316150670332",
+      "ean": "7316150670332",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 84.5
+        }
+      ]
+    },
+    {
+      "name": "Oxfond Rödvin, Coop, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/oxfond-rodvin-7340191115026",
+      "ean": "7340191115026",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfond 4-pack, Knorr, 4x28g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kycklingfond-4-pack-8712566121458",
+      "ean": "8712566121458",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksfond 4-pack, Knorr, 4x28g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/gronsaksfond-4-pack-8712566121496",
+      "ean": "8712566121496",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Fontana, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 91,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7316150670271",
+      "ean": "7316150670271",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 91
+        }
+      ]
+    },
+    {
+      "name": "Vitvinsfond, Caj P, 180ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/vitvinsfond-7315200591887",
+      "ean": "7315200591887",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "name": "Kalvfond, Caj P, 180ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kalvfond-7315200591900",
+      "ean": "7315200591900",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Extra jungfruolja Clásico, Fontana, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 76.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/extra-jungfruolja-clasico-7316150670202",
+      "ean": "7316150670202",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 76.95
+        }
+      ]
+    },
+    {
+      "name": "Oliver Gröna Urkärnade, Fontana, 360 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-grona-urkarnade-7316150777093",
+      "ean": "7316150777093",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 49.17
+        }
+      ]
+    },
+    {
+      "name": "Fonte Di Foiano I.G.P Toscano, Fonte di Foiano, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 278.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/fonte-di-foiano-igp-toscano-8032632620013",
+      "ean": "8032632620013",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 278.25
+        }
+      ]
+    },
+    {
+      "name": "Pizzabotten 2-pack, Fontana, 2x180g, Erbjudande 2 för 65 kronor, Erbjudande jämförpris 90 kronor och 28 öre per kilo, Ordinarie pris 39 kronor och 28 öre styck, Ordinarie jämförpris 109 kronor och 11 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 90.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/korvbrod-hamburgerbrod-ovrigt/maltidsbrod-street-food/pizzabotten-2-pack-7316150980615",
+      "ean": "7316150980615",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 90.28
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksbuljong Eko, Kung Markatta, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/gronsaksbuljong-eko-7391835916356",
+      "ean": "7391835916356",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 14.42
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Kalamata, Fontana, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-kalamata-7316150670387",
+      "ean": "7316150670387",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 92
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Originalet, Fontana, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 112.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-originalet-7316150674200",
+      "ean": "7316150674200",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 112.62
+        }
+      ]
+    },
+    {
+      "name": "Oliver Gröna Pimiento, Fontana, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.86,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-grona-pimiento-7316150777468",
+      "ean": "7316150777468",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 36.86
+        }
+      ]
+    },
+    {
+      "name": "Fiskbuljong 6-pack, Knorr, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/fiskbuljong-6-pack-8721497014661",
+      "ean": "8721497014661",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Tzatziki Originalet, Fontana, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/tzatziki-originalet-7316150973778",
+      "ean": "7316150973778",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Snacksoliver Olivmix Naturella, Fontana, 70 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/snacksoliver-olivmix-naturella-7316150776300",
+      "ean": "7316150776300",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Telefon Greta Gris , GRETA GRIS, 1styck,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 199,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fritid/leksaker-spel/leksaker/telefon-greta-gris-5060062146127",
+      "ean": "5060062146127",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "name": "Kronärtskockor Marinerade, Fontana, 190 g, Erbjudande 2 för 58 kronor, Erbjudande jämförpris 263 kronor och 64 öre per utan sås/spad, Ordinarie pris 37 kronor och 81 öre styck, Ordinarie jämförpris 343 kronor och 73 öre per utan sås/spad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 263.64,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/pickles-marinerat/kronartskockor-marinerade-7316150376425",
+      "ean": "7316150376425",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 263.64
+        }
+      ]
+    },
+    {
+      "name": "Pitabröd 5-pack, Fontana, 400g, Erbjudande 2 för 39 kronor, Erbjudande jämförpris 48 kronor och 75 öre per kilo, Ordinarie pris 22 kronor och 50 öre styck, Ordinarie jämförpris 56 kronor och 25 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/korvbrod-hamburgerbrod-ovrigt/maltidsbrod-street-food/pitabrod-5-pack-7316150980943",
+      "ean": "7316150980943",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 48.75
+        }
+      ]
+    },
+    {
+      "name": "Oxbuljong Home Chef, Home chef, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/oxbuljong-home-chef-7090046520214",
+      "ean": "7090046520214",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 64.52
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Tzatziki, Fontana, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/laktosfri-tzatziki-7316150973822",
+      "ean": "7316150973822",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Oliver Gröna Med kärna, Fontana, 360 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-grona-med-karna-7316150777048",
+      "ean": "7316150777048",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Olivmix Urkärnade, Fontana, 290 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/delikatesser/ostbricka/tillbehor-till-ostbrickan/olivmix-urkarnade-7316150777154",
+      "ean": "7316150777154",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Ravioli Bolognese, Fontana, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/kott-fiskkonserver/kott/ravioli-bolognese-7316150971811",
+      "ean": "7316150971811",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Mojito Mocktail, Fontana, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/drinkmix/mojito-mocktail-5290074004362",
+      "ean": "5290074004362",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Solros- & olivolja, Fontana, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/ovrig-olja/solros-olivolja-7316150677690",
+      "ean": "7316150677690",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 77.95
+        }
+      ]
+    },
+    {
+      "name": "Balsamvinäger I.G.P., Fontana, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/balsamvinager-igp-7316150675962",
+      "ean": "7316150675962",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Snackskorv Fetaost, Fontana, 50 g, Erbjudande 2 för 35 kronor, Erbjudande jämförpris 350 kronor per kilo, Ordinarie pris 21 kronor och 29 öre styck, Ordinarie jämförpris 425 kronor och 80 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 350,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kott-fagel-chark/korv/olkorv/snackskorv-fetaost-7316150822083",
+      "ean": "7316150822083",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "name": "Läsk Aranciata, Fonti di Crodo, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/lask-aranciata-7350020692987",
+      "ean": "7350020692987",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Oliver Kalamon Urkärnade, Fontana, 290 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-kalamon-urkarnade-7316150770346",
+      "ean": "7316150770346",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Läsk Lemonata, Fonti di Crodo, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/lask-lemonata-7350020693007",
+      "ean": "7350020693007",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Ravioli Vegetarisk, Fontana, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/farskt/ovrig-vegetariskt/ravioli-vegetarisk-7316150470505",
+      "ean": "7316150470505",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Snacksoliver Pimiento Fyllda, Fontana, 70 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/snacksoliver-pimiento-fyllda-7316150776331",
+      "ean": "7316150776331",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Ravioli Bolognese, Fontana, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/kott-fiskkonserver/kott/ravioli-bolognese-7316150470499",
+      "ean": "7316150470499",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Mixer Strawberry Margarita, Fontana, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/drinkmix/mixer-strawberry-margarita-5290074004393",
+      "ean": "5290074004393",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Oliver Gröna Pimento, Fontana, 220 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-grona-pimento-7316150775280",
+      "ean": "7316150775280",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Äppelcidervinäger, Fontana, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/appelcidervinager-7316150675993",
+      "ean": "7316150675993",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 35.49
+        }
+      ]
+    },
+    {
+      "name": "Läsk Limonata No Sugar, Fonti di Crodo, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/lask-limonata-no-sugar-7350020693021",
+      "ean": "7350020693021",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Oliver Halkidiki Urkärnade, Fontana, 290g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-halkidiki-urkarnade-7316150777581",
+      "ean": "7316150777581",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Oliver Svarta Kalamon Med kärna, Fontana, 450 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-svarta-kalamon-med-karna-7316150070361",
+      "ean": "7316150070361",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Oliver Halkidiki Grillade Urkärnade, Fontana, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/oliver/oliver-halkidiki-grillade-urkarnade-7316150777642",
+      "ean": "7316150777642",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 47.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Coop, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7340191156906",
+      "ean": "7340191156906",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Fernando, Zeta, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 157,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-fernando-7350027798668",
+      "ean": "7350027798668",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 157
+        }
+      ]
+    },
+    {
+      "name": "Olivolja, TERRA DELYSSA, 2000ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 247,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-6191509910380",
+      "ean": "6191509910380",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 247
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Monini, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 127,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-80053835",
+      "ean": "",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 127
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Eko, Monini, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 105,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-eko-8005510005080",
+      "ean": "8005510005080",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 105
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Grekisk Eko, Änglamark, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-grekisk-eko-7340011447313",
+      "ean": "7340011447313",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 82.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Fruktig, Zeta, 0,75 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 117,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-fruktig-7350002400371",
+      "ean": "7350002400371",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 117
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Monini, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-80508816",
+      "ean": "",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Zeta, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 127,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7350002405185",
+      "ean": "7350002405185",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 127
+        }
+      ]
+    },
+    {
+      "name": "Olivolja, TERRA DELYSSA, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-6191509900688",
+      "ean": "6191509900688",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 73.88
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Monini, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-80053828",
+      "ean": "",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 75.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Gentile D-vitamin, Zeta, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 67.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-gentile-d-vitamin-7350027798217",
+      "ean": "7350027798217",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 67.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico Eko, Zeta, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-eko-7350002402856",
+      "ean": "7350002402856",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 88.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Kreta , Fontana, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-kreta-7316150670295",
+      "ean": "7316150670295",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 93
+        }
+      ]
+    },
+    {
+      "name": "Kokosolja Neutral Eko  , HEALTHYCO, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/kokosolja-neutral-eko-7350021422705",
+      "ean": "7350021422705",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 62.42
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Vit Tryffel, Zeta, 100 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-vit-tryffel-73517597",
+      "ean": "",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja, TERRA DELYSSA, 250ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-6191509900701",
+      "ean": "6191509900701",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 45.9
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Saltå Kvarn, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 87.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7317731533008",
+      "ean": "7317731533008",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 87.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra virgin, Coop, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-7340191176911",
+      "ean": "7340191176911",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 63.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Citronsmak, Coop, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-citronsmak-7340191176966",
+      "ean": "7340191176966",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra virgin Spray, Coop, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-spray-7340011484288",
+      "ean": "7340011484288",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Italiensk Extra virgin Eko, Änglamark, 500 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-italiensk-extra-virgin-eko-7340191177352",
+      "ean": "7340191177352",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 75.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra virgin Eko, Änglamark, 500 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-eko-7340191177376",
+      "ean": "7340191177376",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 69.99
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Gran Fruttato, Monini, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 115,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-gran-fruttato-80056591",
+      "ean": "",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Zeta, 0.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7350002400333",
+      "ean": "7350002400333",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 75.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Eko, Zeta, 0,25l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-eko-7350002400357",
+      "ean": "7350002400357",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 60.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja, Xtra, 1 ltr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-7340191185739",
+      "ean": "7340191185739",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 66.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja, TERRA DELYSSA, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-6191509910700",
+      "ean": "6191509910700",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Spray Extra Virgin, KLOKA, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-spray-extra-virgin-7350033556009",
+      "ean": "7350033556009",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra Virgin, Bertolli, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 87.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-8002470033566",
+      "ean": "8002470033566",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 87.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra Jungfru, Nonna Elide, 1000ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 117.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-jungfru-7340012530038",
+      "ean": "7340012530038",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 117.36
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Eko, NOBLEZADEL SUR, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 278.25,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-eko-8437011635266",
+      "ean": "8437011635266",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 278.25
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Chania IGP, Entelia Chaina PDO, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 125.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-chania-igp-5203432113156",
+      "ean": "5203432113156",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 125.87
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Arke Eko, Itigo, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 273.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-arke-eko-8033196090076",
+      "ean": "8033196090076",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 273.51
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Eko, Itigo, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 216.73,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-eko-7331061000634",
+      "ean": "7331061000634",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 216.73
+        }
+      ]
+    },
+    {
+      "name": "Raps- & olivolja, Coop, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 63.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/raps-olivolja-7340191116702",
+      "ean": "7340191116702",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 63.36
+        }
+      ]
+    },
+    {
+      "name": "Mejram , Santa Maria, 8 g, Erbjudande 4 för 60 kronor, Erbjudande jämförpris 1875 kronor per kilo, Ordinarie pris 25 kronor och 50 öre styck, Ordinarie jämförpris 3187 kronor och 50 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 1875,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/kryddor/kryddor-k-p/mejram-7311311014345",
+      "ean": "7311311014345",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 1875
+        }
+      ]
+    },
+    {
+      "name": "Digestive Olivolja, Digestive, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/ostkex-tilltugg/digestive-olivolja-7310523026412",
+      "ean": "7310523026412",
+      "first_seen": "2026-12-27T04:20:53.201832+00:00",
+      "last_seen": "2026-12-27T04:20:53.201832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T04:20:53.201832+00:00",
+          "price": 23.19
+        }
+      ]
     }
   ]
 }
