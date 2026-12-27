@@ -114614,6 +114614,348 @@
           "price": 18.88
         }
       ]
+    },
+    {
+      "name": "Ananas Chokladdoppad Dippies Fruit Dips 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter 80G Earth Control 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Mix Cashew & tranbär Earth Control 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Oreo Marabou 92gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Praliner Treats Caramel Anthon Berg 112gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Strössel Blandat Dr. Oetker 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Strössel Choco Dr. Oetker 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 19.39
+        }
+      ]
+    },
+    {
+      "name": "Finsk Lakrits Mix GOODISH 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Finsk Lakrits Trollvrål GOODISH 215gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 36.43
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Summer sprinkles 6-pack Coop 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Hallon & lakrits Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Cactus Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Glassås Choklad Coop 250ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Wild Bites Anka PrimaDog 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Wild Bites Vaktel PrimaDog 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "YogoFrukt Persika & banan 6 Mån 4-pack NESTLÉ 4x100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.45,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 26.45
+        }
+      ]
+    },
+    {
+      "name": "Träningsgodis Tonfisk PrimaDog 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggpinne Anka PrimaDog 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:21:05.268301+00:00",
+      "last_seen": "2026-12-27T00:21:05.268301+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:21:05.268301+00:00",
+          "price": 97.0
+        }
+      ]
     }
   ]
 }
