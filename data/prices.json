@@ -124760,6 +124760,63 @@
           "price": 34.54
         }
       ]
+    },
+    {
+      "name": "Mango Frystorkad Frukost 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:56.973474+00:00",
+      "last_seen": "2026-12-27T00:41:56.973474+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:56.973474+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Hallon Frystorkad Frukost 50g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:56.973474+00:00",
+      "last_seen": "2026-12-27T00:41:56.973474+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:56.973474+00:00",
+          "price": 59.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Almond 4-pack Coop 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:41:56.973474+00:00",
+      "last_seen": "2026-12-27T00:41:56.973474+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:41:56.973474+00:00",
+          "price": 30.95
+        }
+      ]
     }
   ]
 }
