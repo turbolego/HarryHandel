@@ -115868,6 +115868,329 @@
           "price": 16.95
         }
       ]
+    },
+    {
+      "name": "Chilinötter Coop 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Salmiakki Fazer 110ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 29.0
+        }
+      ]
+    },
+    {
+      "name": "Tranbär Torkade Earth Control 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Kattgodis Sticks Mini Kalkon & lamm Vitakraft 3 pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Kladdkaka 4-pack Triumf Glass 4st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 64.83
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Lemon curd Triumf Glass 100ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 31.0
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Mjölkchoklad Green Star 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glasstrut Jordgubbstopp Triumf Glass 120ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Watermelon EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Superberries EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Peppermint EXTRA 29gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Black Mint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Salty Toffe Crunch Fazer 145gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Marianne Fazer 145gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Tablettask Palle Kuling Fazer 38gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 7.5
+        }
+      ]
+    },
+    {
+      "name": "Granola Naturell START! 1100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Choklad Dubai Style Lindt 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 117.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:23:51.395063+00:00",
+      "last_seen": "2026-12-27T00:23:51.395063+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:23:51.395063+00:00",
+          "price": 117.36
+        }
+      ]
     }
   ]
 }
