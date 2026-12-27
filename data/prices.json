@@ -105456,6 +105456,348 @@
           "price": 22.5
         }
       ]
+    },
+    {
+      "name": "Snacks Kina Salty Blå Fazer 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Snacks Kina Röd Fazer 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Yankie Bar Kokosskum Toms 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 5.63
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Rainbow Bebeto 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 7.77
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Sur cola Bebeto 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 7.77
+        }
+      ]
+    },
+    {
+      "name": "Chokladbitar Mix Bag Coop 500g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 61.95
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Sour blue raspberry Bebeto 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 7.77
+        }
+      ]
+    },
+    {
+      "name": "Skumbanan Ljus choklad Carletti 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Marsipanbröd Pistage Anthon Berg 33g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Snacks Kina Gul Fazer 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Dumle Snacks Crunchy Puffs Fazer 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Crunchy Treats Salted Caramel Anthon Berg 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Dumle Winter Mix Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Kinder Maxi Ferrero 21g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 5.5
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Original Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Turkisk Peppar Sour Foams Fazer 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Kinderägg 3-pack Ferrero 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Remix Xmas Fazer 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:03:33.383769+00:00",
+      "last_seen": "2026-12-27T00:03:33.383769+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:03:33.383769+00:00",
+          "price": 16.95
+        }
+      ]
     }
   ]
 }
