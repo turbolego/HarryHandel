@@ -112676,6 +112676,329 @@
           "price": 22.95
         }
       ]
+    },
+    {
+      "name": "Turkisk Peppar Fazer 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Strössel Jul Dr. Oetker 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 29.5
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Ost DREAMIES 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Kattgodbitar Kyckling DREAMIES 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 48.95
+        }
+      ]
+    },
+    {
+      "name": "Shake Choco Banana Naturdiet 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Shake Mintchoklad Naturdiet 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggpinnar Schmackos 12-pack PEDIGREE 20st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Proteinkaffe Caramel Cappuccino Naturdiet 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Majskakor Pizza Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Klassisk OLW 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Katrinplommon Torkade Sun Maid 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggben 3 i 1 Kyckling & morot 5-pack Best Friend 5p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggben 3 i 1 Anka & Morot 5-pack Bones 5p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 55.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggben Dubbel Kyckling 3-pack Best Friend 3p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggben Dubbel Kyckling 2-pack Best Friend 2p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggpinne Fylld Kyckling 5-pack Best Friend 5p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 48.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggpinnar Dubbel Kyckling & anka 28-pack Best Friend 28p",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:16:49.455813+00:00",
+      "last_seen": "2026-12-27T00:16:49.455813+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:16:49.455813+00:00",
+          "price": 88.95
+        }
+      ]
     }
   ]
 }
