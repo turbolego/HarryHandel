@@ -120599,6 +120599,329 @@
           "price": 34.0
         }
       ]
+    },
+    {
+      "name": "Klämmis Puré Jordgubb & äpple 4 Mån Eko Ella's Kitchen 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Grötklämmis Mango Banan & Äpple 6 mån SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Lindor Mjölkchoklad Lindt 137g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Lindor Salted Caramel Lindt 137g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Chokladask Champs Élysées Lindt 182gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 117.36,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 117.36
+        }
+      ]
+    },
+    {
+      "name": "Grötklämmis Äpple & persika 6 Mån SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Strössel ABC Dr. Oetker 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Strawberry white chocolate Nick's 473ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 53.99
+        }
+      ]
+    },
+    {
+      "name": "Riskakor Ost Friggs 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor Rostade Risenta 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Dumle Original Fazer 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Gröna kulor Fazer 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Rocher Original Ferrero 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Rocher Vit Ferrero 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Cookies & cream Triumf Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Brynt Smör Triumf Glass 90ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 31.23
+        }
+      ]
+    },
+    {
+      "name": "Sorbet Hallon Triumf Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:34:27.056586+00:00",
+      "last_seen": "2026-12-27T00:34:27.056586+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:34:27.056586+00:00",
+          "price": 16.99
+        }
+      ]
     }
   ]
 }
