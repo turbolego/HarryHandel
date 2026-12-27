@@ -119725,6 +119725,329 @@
           "price": 69.5
         }
       ]
+    },
+    {
+      "name": "Mjölkchoklad Frukt & mandel Marabou 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Jordgubb Marabou 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Black Saltlakrits Marabou 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Sesamfrön Svarta Risenta 350gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Vallmofrön Risenta 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 60.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Jordgubb 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Päron 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktmums Persika 6 Mån SEMPER 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Apelsin Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Mild Dark Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Delicatoboll 6-pack DELICATO 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Russin Soltorkade Eko Saltå Kvarn 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Sorbet Citron Triumf Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Mini Pink Lemonade 6-pack Magnum 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, aprikos, persika, mango & banan Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Päron, kiwi & banan Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Hundgodis Mjuka Köttstrips biff Best Friend 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:32:27.037567+00:00",
+      "last_seen": "2026-12-27T00:32:27.037567+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:32:27.037567+00:00",
+          "price": 42.95
+        }
+      ]
     }
   ]
 }
