@@ -120922,6 +120922,329 @@
           "price": 16.99
         }
       ]
+    },
+    {
+      "name": "Smoothie Gul 6 Mån Eko Ella's Kitchen 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Sommar Jordgubb 6 Mån SEMPER 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Puré Persika & banan 4 Mån Eko Ella's Kitchen 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Pralinask TOFFIFEE 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Röd 6 Mån Eko Ella's Kitchen 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Nappar Lakrits HARIBO 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Puré Persika & päron 5 Mån Semper 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Puré Mango & banan 5 Mån SEMPER 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Puré Päron & äpple 5 Mån Semper 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Puré Katrinplommon & päron 4 Mån Semper 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Glassstrutar Daim Mini 6-pack GB Glace 6st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 52.01
+        }
+      ]
+    },
+    {
+      "name": "Grötklämmis Jordgubb & banan 6 Mån SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Grötklämmis Passionsfrukt, äpple & banan 6 Mån SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Isglass Jordgubb 8-pack Sun Lolly 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Snacks nötblandning ChocoCrunch Den Lille Nöttefabrikken 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Trippel Den Lille Nöttefabrikken 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Caramelized hazelnut Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:00.047925+00:00",
+      "last_seen": "2026-12-27T00:35:00.047925+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:00.047925+00:00",
+          "price": 40.78
+        }
+      ]
     }
   ]
 }
