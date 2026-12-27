@@ -123829,6 +123829,310 @@
           "price": 36.0
         }
       ]
+    },
+    {
+      "name": "Mörk Choklad Eko Änglamark 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 65.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 65.0
+        }
+      ]
+    },
+    {
+      "name": "Nötblandning Eldig Gårdsnötter 140gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Fruktstång Hallon & dadlar 5-pack GOODIES 5pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Glass Mini Mix 12-pack Coop 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Mango Med Mjölkchoklad DAVE & JON'S 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Koladadlar i Mjölkchoklad DAVE & JON'S 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Nøtti Frutti Den Lille Nøttefabrikken 230gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladask Mint Collection BENDICKS 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 68.5
+        }
+      ]
+    },
+    {
+      "name": "Kakor XL Daim 8-pack Marabou 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Kakor XL Mjölkchoklad 8-pack Marabou 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladpraliner Hjärta Marabou 30st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 66.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 66.5
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Apelsin Terry's 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange Fanta 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange 6-pack Fanta 6x330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 69.0
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange 10-pack Fanta 10x330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 73.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Caramel Coop 900ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:40:08.427220+00:00",
+      "last_seen": "2026-12-27T00:40:08.427220+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:40:08.427220+00:00",
+          "price": 33.95
+        }
+      ]
     }
   ]
 }
