@@ -109921,6 +109921,348 @@
           "price": 29.29
         }
       ]
+    },
+    {
+      "name": "Cashewnötter Rostade & saltade Exotic Snacks 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 93.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 93.7
+        }
+      ]
+    },
+    {
+      "name": "Pinjenötter Naturella Exotic Snacks 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 52.3
+        }
+      ]
+    },
+    {
+      "name": "Cashew Extra Stora Exotic Snacks 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Torkad Mango Exotic Snacks 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.37,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 34.37
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Brynt smör Exotic Snacks 140gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 37.6
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Saltade Exotic Snacks 275gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Torkad mango Exotic Snacks 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Torkad Papaya Exotic Snacks 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 21.95
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Honung & havssalt Exotic Snacks 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.06,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 39.06
+        }
+      ]
+    },
+    {
+      "name": "Trippelnöt Exotic Snacks 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Tvillingtoppar Exotic Snacks 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Fem Synder Exotic Snacks 170gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 43.34
+        }
+      ]
+    },
+    {
+      "name": "Lakritsfudge Exotic Snacks 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 43.34
+        }
+      ]
+    },
+    {
+      "name": "Pistagenötter Rostade & Saltade Exotic Snacks 350gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 137.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 137.49
+        }
+      ]
+    },
+    {
+      "name": "Wasabinötter Exotic Snacks 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Naturella Exotic Snacks 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 39.87
+        }
+      ]
+    },
+    {
+      "name": "Bacon Snack Crispy 175gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Sjögräschips Sesam Risberg 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:11:37.858264+00:00",
+      "last_seen": "2026-12-27T00:11:37.858264+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:11:37.858264+00:00",
+          "price": 27.4
+        }
+      ]
     }
   ]
 }
