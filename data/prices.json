@@ -250637,6 +250637,2486 @@
           "price": 11.95
         }
       ]
+    },
+    {
+      "name": "Chocodryck Eko, Änglamark, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/chokladdryck/chokladdryck/chocodryck-eko-7340011311225",
+      "ean": "7340011311225",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Kakaodryck Eko, Änglamark, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/chokladdryck/chokladdryck/kakaodryck-eko-7340191179950",
+      "ean": "7340191179950",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 52.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkdryck BabySemp 4, SEMPER, 800 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/dryck/mjolkdryck-babysemp-4-7310100331007",
+      "ean": "7310100331007",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 129
+        }
+      ]
+    },
+    {
+      "name": "Mjölkdryck Protein Blåbär 0,5%, Arla®, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/ovrig-mjolk-mjolkdrycker/mjolkdryck-protein-blabar-05-7310865093981",
+      "ean": "7310865093981",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.93
+        }
+      ]
+    },
+    {
+      "name": "Mandeldryck Osötad, Alpro, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/mandeldryck-osotad-5411188112709",
+      "ean": "5411188112709",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 23.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkdryck NAN Pro 3 12 Mån, NESTLÉ, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/valling-grot-mjolkersattning/12-manader/mjolkdryck-nan-pro-3-12-man-7613038160023",
+      "ean": "7613038160023",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 129
+        }
+      ]
+    },
+    {
+      "name": "Mjölkdryck NAN Pro 4 18 Mån, NESTLÉ, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/valling-grot-mjolkersattning/18-manader/mjolkdryck-nan-pro-4-18-man-7613038155463",
+      "ean": "7613038155463",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 129
+        }
+      ]
+    },
+    {
+      "name": "Mjölkdryck NAN Pro 5 24 Mån, NESTLÉ, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 129,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/valling-grot-mjolkersattning/18-manader/mjolkdryck-nan-pro-5-24-man-7613287239617",
+      "ean": "7613287239617",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 129
+        }
+      ]
+    },
+    {
+      "name": "Mandeldryck, Coop, 1 ltr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/mandeldryck-7340191177741",
+      "ean": "7340191177741",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Mandeldryck Eko, Änglamark, 1 ltr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/mandeldryck-eko-7300156505750",
+      "ean": "7300156505750",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Mandeldryck Rostad , Rude Health ™, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/mandeldryck-rostad-5060120286710",
+      "ean": "5060120286710",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Trocadero, Trocadero, 150 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/ovriga-smaker/trocadero-7310401000374",
+      "ean": "7310401000374",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Trocadero Zero, Trocadero, 150cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/ovriga-smaker/trocadero-zero-7310401034584",
+      "ean": "7310401034584",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri Öl & citron 0.0%, Pripps Radler, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/alkoholfri-ol/alkoholfri-ol-citron-00-7310070009272",
+      "ean": "7310070009272",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri Öl & grapefrukt 0.0%, Pripps Radler, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/alkoholfri-ol/alkoholfri-ol-grapefrukt-00-7310070009258",
+      "ean": "7310070009258",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "iKaffe Caramel, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/ikaffe-caramel-7394376622816",
+      "ean": "7394376622816",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Mellan Eko, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-mellan-eko-7394376665073",
+      "ean": "7394376665073",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Eko, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-eko-7394376616105",
+      "ean": "7394376616105",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Mellan, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-mellan-7394376665059",
+      "ean": "7394376665059",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.95
+        }
+      ]
+    },
+    {
+      "name": "Havredryck, Coop, 1 liter, Lågt pris varje dag, 3 för 41 kronor, Jämförpris 13 kronor och 67 öre per liter, Ordinarie pris 14 kronor och 95 öre styck, Märkt med Producerad i Sverige FSC för hållbart skogsbruk Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-7300156587138",
+      "ean": "7300156587138",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.67
+        }
+      ]
+    },
+    {
+      "name": "Havredryck No Sugars, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-no-sugars-7394376621017",
+      "ean": "7394376621017",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Vaniljsmak, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-vaniljsmak-7394376620300",
+      "ean": "7394376620300",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Eko, Änglamark, 1 liter, Erbjudande 2 för 30 kronor, Jämförpris 15 kronor per liter, Ordinarie pris 16 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-eko-7300156500533",
+      "ean": "7300156500533",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Barista, Oddlygood®, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/kaffemjolk-baristamjolk/havredryck-barista-6408430102068",
+      "ean": "6408430102068",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Havredryck, Xtra, 1 liter, Lågt pris varje dag, 2 för 25 kronor, Jämförpris 12 kronor och 50 öre per liter, Ordinarie pris 13 kronor och 72 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-7340191178816",
+      "ean": "7340191178816",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Eko, Rude Health ™, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-eko-5060120286680",
+      "ean": "5060120286680",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Fiber Low-Calorie, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-fiber-low-calorie-7394376624889",
+      "ean": "7394376624889",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Havredryck Fiber Barista, Oatly, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/havredryck-fiber-barista-7394376624858",
+      "ean": "7394376624858",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Sojadryck Eko, Änglamark, 1 ltr, Erbjudande 2 för 32 kronor, Jämförpris 16 kronor per liter, Ordinarie pris 17 kronor och 50 öre styck, Märkt med FSC för hållbart skogsbruk EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/sojadryck-eko-7300156500540",
+      "ean": "7300156500540",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16
+        }
+      ]
+    },
+    {
+      "name": "Sojadryck Protein Vanilj, Alpro, 1l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/sojadryck-protein-vanilj-5411188140368",
+      "ean": "5411188140368",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Sojadryck Barista, Alpro, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/kaffemjolk-baristamjolk/sojadryck-barista-5411188115434",
+      "ean": "5411188115434",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Pärondryck Ciderkaraktär, Coop, 1.5 l, Lågt pris varje dag, 2 för 26 kronor, Plus 3 kronor pant, Jämförpris 8 kronor och 66 öre per liter, Ordinarie pris 14 kronor och 15 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/parondryck-ciderkaraktar-7300156600783",
+      "ean": "7300156600783",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 8.66
+        }
+      ]
+    },
+    {
+      "name": "Pärondryck Ciderkaraktär Light, Coop, 1.5 l, Lågt pris varje dag, 2 för 25 kronor, Plus 3 kronor pant, Jämförpris 8 kronor och 33 öre per liter, Ordinarie pris 14 kronor och 15 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/parondryck-ciderkaraktar-light-7300156600837",
+      "ean": "7300156600837",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 8.33
+        }
+      ]
+    },
+    {
+      "name": "Äppelcidervinäger, Druvan, 75 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/appelcidervinager-7310155506467",
+      "ean": "7310155506467",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Äppelcidervinäger, Druvan, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/appelcidervinager-7310155507495",
+      "ean": "7310155507495",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Kokosdryck, Rude Health ™, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/kokosdryck-5060120286697",
+      "ean": "5060120286697",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri cider Päron , Somersby, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/alkoholfri-cider-paron-7310070003379",
+      "ean": "7310070003379",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri cider Sparkling Rosé, Somersby, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/alkoholfri-cider-sparkling-rose-7310070003362",
+      "ean": "7310070003362",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Äppledryck Ciderkaraktär, Coop, 1.5 l, Lågt pris varje dag, 2 för 26 kronor, Plus 3 kronor pant, Jämförpris 8 kronor och 66 öre per liter, Ordinarie pris 14 kronor och 15 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/appledryck-ciderkaraktar-7300156600813",
+      "ean": "7300156600813",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 8.66
+        }
+      ]
+    },
+    {
+      "name": "Äppledryck Ciderkaraktär Light, Coop, 1.5 l, Lågt pris varje dag, 2 för 26 kronor, Plus 3 kronor pant, Jämförpris 8 kronor och 66 öre per liter, Ordinarie pris 14 kronor och 15 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.66,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/appledryck-ciderkaraktar-light-7300156600820",
+      "ean": "7300156600820",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 8.66
+        }
+      ]
+    },
+    {
+      "name": "Ärtdryck Osötad, Sproud, 1000 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/artdryck-osotad-7340150800444",
+      "ean": "7340150800444",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Ärtdryck Vanilla, Sproud, 1000 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/artdryck-vanilla-7340150800758",
+      "ean": "7340150800758",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Lemonad Lemon Lime, Riéme, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/citron-limesmak/lemonad-lemon-lime-3292481350010",
+      "ean": "3292481350010",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Lemonade Apelsin, Riéme, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/apelsinsmak/lemonade-apelsin-3292482350033",
+      "ean": "3292482350033",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Hasselnötdryck, Rude Health ™, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/mejeriersattning/vaxtbaserad-dryck/hasselnotdryck-5060120286703",
+      "ean": "5060120286703",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Dr Pepper, Dr Pepper, 150cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.75,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/colasmak/dr-pepper-7310401005799",
+      "ean": "7310401005799",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 28.75
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri öl Cero Lager 6-pack, Corona Cero, 6x33.0,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/alkoholfri-ol/alkoholfri-ol-cero-lager-6-pack-5410228291886",
+      "ean": "5410228291886",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 81.35
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfritt rött vin Cabernet Sauvignon 0.5%, Carl Jung, 75 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/vin-mousserande/alkoholfritt-rott-vin-cabernet-sauvignon-05-4009427051646",
+      "ean": "4009427051646",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfritt vitt vin Chardonnay, Carl Jung, 75 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/vin-mousserande/alkoholfritt-vitt-vin-chardonnay-4009427021779",
+      "ean": "4009427021779",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri öl Ipa 0.4%, Brooklyn, 33 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/alkoholfri-ol/alkoholfri-ol-ipa-04-5740700983146",
+      "ean": "5740700983146",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Öl Lager 2,8% 6-pack, Mariestads, 6x50 cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-21-28/ol-lager-28-6-pack-7310402014370",
+      "ean": "7310402014370",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Öl Lager 3,2%, Corona Extra, 35.5 cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/ol-lager-32-75037062",
+      "ean": "",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.2
+        }
+      ]
+    },
+    {
+      "name": "Lösviktste Sörgårdste, Kobbs, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/te/losviktste/losviktste-sorgardste-7310050065120",
+      "ean": "7310050065120",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Lösviktste Himlagott, Kobbs, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/te/losviktste/losviktste-himlagott-7310050065106",
+      "ean": "7310050065106",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Mixer Grape Tonic, Three Hearts, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/drinkmix/mixer-grape-tonic-7311120351600",
+      "ean": "7311120351600",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Örtte Warming chai & ginger 20-pack, Twinings, 20 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/te/ortte/ortte-warming-chai-ginger-20-pack-70177234645",
+      "ean": "70177234645",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Stilla källvatten, Imsdal, 150cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/vatten/stilla/stilla-kallvatten-7044610014937",
+      "ean": "7044610014937",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Julebrygd 3.5% , Mariestads, 4x50 cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/julebrygd-35-7310402015315",
+      "ean": "7310402015315",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Couscous & kyckling 8 mån, NESTLÉ, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/8-manader/barnmat-couscous-kyckling-8-man-7613287921383",
+      "ean": "7613287921383",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfri Cider Jordgubb 0.2%, Halmstad Crush, 33 cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/cider/alkoholfri-cider-jordgubb-02-7311120114014",
+      "ean": "7311120114014",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.2
+        }
+      ]
+    },
+    {
+      "name": "Öl Julebrygd 3,5%, Mariestads, 50 cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/ol-julebrygd-35-7310400023695",
+      "ean": "7310400023695",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Öl Mad Canary Session Ipa 3,5%, Brutal Brewing, 33cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/ol-mad-canary-session-ipa-35-7310401037523",
+      "ean": "7310401037523",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfritt öl Pilsner 0.5%, Staropramen, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/alkoholfri-ol/alkoholfritt-ol-pilsner-05-8593868002832",
+      "ean": "8593868002832",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Kolsyrat vatten Naturell, Loka, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/vatten/kolsyrat-naturell/kolsyrat-vatten-naturell-7310400011241",
+      "ean": "7310400011241",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 5.63
+        }
+      ]
+    },
+    {
+      "name": "Öl Ipa Peoples Bulldog 3.5%, Gotlands Bryggeri, 33cl, 18-års åldersgräns,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/ol-ipa-peoples-bulldog-35-7310401053615",
+      "ean": "7310401053615",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfritt mousserande vin Rosé 0.5%, Karl Fredrik, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/vin-mousserande/alkoholfritt-mousserande-vin-rose-05-5998815796711",
+      "ean": "5998815796711",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 106.95
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfritt mousserande vin 0.5%, Karl Fredrik, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/vin-mousserande/alkoholfritt-mousserande-vin-05-5998815796704",
+      "ean": "5998815796704",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 106.95
+        }
+      ]
+    },
+    {
+      "name": "Drinkmix Lime, Mixtales, 350 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/drinkmix/drinkmix-lime-7311180650071",
+      "ean": "7311180650071",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Coca-cola, Coca-Cola, 330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/colasmak/coca-cola-54490703",
+      "ean": "",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Pepsi Max, Pepsi, 33cl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/lask/colasmak/pepsi-max-7310070727381",
+      "ean": "7310070727381",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Fårfärs Halal, Qibbla Halal, 750g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/kott/farfars-halal-7330989002522",
+      "ean": "7330989002522",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 94.8
+        }
+      ]
+    },
+    {
+      "name": "Sommargrönsaker, Xtra, 1 kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaksblandningar/sommargronsaker-7340011320081",
+      "ean": "7340011320081",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Gröna Bönor Hela, Xtra, 1 kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/grona-bonor-hela-7340011486589",
+      "ean": "7340011486589",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Lemoncurd, SIA Glass, 500 ml, Erbjudande 2 för 85 kronor, Jämförpris 85 kronor per liter, Ordinarie pris 49 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/graddglass-lemoncurd-7312690208035",
+      "ean": "7312690208035",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "name": "Glass Valnöt, SIA Glass, 500 ml, Fryst, Erbjudande 2 för 85 kronor, Jämförpris 85 kronor per liter, Ordinarie pris 49 kronor och 95 öre styck, Märkt med Producerad i Sverige Svenskt ursprung",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-valnot-7312690208028",
+      "ean": "7312690208028",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "name": "Glass SaltKaramell, SIA Glass, 500 ml, Fryst, Erbjudande 2 för 85 kronor, Jämförpris 85 kronor per liter, Ordinarie pris 49 kronor och 95 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-saltkaramell-7312690208066",
+      "ean": "7312690208066",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé mörad, Coop, 1000 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/kycklingbrostfile-morad-7300156493514",
+      "ean": "7300156493514",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 92
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé mörad, Guldfågeln, 2000 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 199,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/kycklingbrostfile-morad-7313940011566",
+      "ean": "7313940011566",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilé mörad, Kronfågel, 2000 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 202,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/kycklingfile-morad-7300322624001",
+      "ean": "7300322624001",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 202
+        }
+      ]
+    },
+    {
+      "name": "Majskyckling Bröstfiléer mörade, Guldfågeln, 1kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 159,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/majskyckling-brostfileer-morade-7313940522901",
+      "ean": "7313940522901",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 159
+        }
+      ]
+    },
+    {
+      "name": "Majskycklingklubba mörad, Guldfågeln, 1kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/delar/majskycklingklubba-morad-7313940531101",
+      "ean": "7313940531101",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklinginnerfilé, X-TRA, 700 gr, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.38,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/kycklinginnerfile-7300156499042",
+      "ean": "7300156499042",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 45.38
+        }
+      ]
+    },
+    {
+      "name": "Fläskfilé, Danish Crown, 590 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 82.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/kott/flaskfile-2385912300003",
+      "ean": "2385912300003",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 82.95
+        }
+      ]
+    },
+    {
+      "name": "Kladdkaka Mjölkchoklad, ALMONDY, 420g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/tarta-paj-dessert/kladdkaka-mjolkchoklad-7312930007008",
+      "ean": "7312930007008",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Spenat Hackad Eko, Änglamark, 400g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/spenat-hackad-eko-7340011481782",
+      "ean": "7340011481782",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Revbenspjäll Tjocka Knäckta, Scan, 825 gram ungefärlig vikt, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/kott-vilt/kott/revbenspjall-tjocka-knackta-2320159500007",
+      "ean": "2320159500007",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 57.71
+        }
+      ]
+    },
+    {
+      "name": "Ärter, Majs & Paprika, Apetit, 600 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaksblandningar/arter-majs-paprika-6430104921484",
+      "ean": "6430104921484",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Kalkonfärs, Ingelsta Kalkon, 500g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/delar/kalkonfars-7331044081001",
+      "ean": "7331044081001",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 60.95
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Veggie, Billys, 170 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-veggie-7310960854722",
+      "ean": "7310960854722",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Original, Billys, 170 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-original-7310960713654",
+      "ean": "7310960713654",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Pan Pizza Hawaii, Billys, 170 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pan-pizza-hawaii-7310960794752",
+      "ean": "7310960794752",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröstfilé mörad, Guldfågeln, 1kg, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/file/kycklingbrostfile-morad-7313940522802",
+      "ean": "7313940522802",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 97
+        }
+      ]
+    },
+    {
+      "name": "Glass Spectacu-love, Ben & Jerry's, 465 ml, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-spectacu-love-8711327629394",
+      "ean": "8711327629394",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Strawberry Cheesecake, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-strawberry-cheesecake-8711327374126",
+      "ean": "8711327374126",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Core Karamel Sutra, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-core-karamel-sutra-8711327374171",
+      "ean": "8711327374171",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Peanut Butter Cup, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-peanut-butter-cup-8711327374515",
+      "ean": "8711327374515",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Vanilla Pecan, Ben & Jerry's, 465 ml, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-vanilla-pecan-8711327374256",
+      "ean": "8711327374256",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Marshmallow & S'more, Ben & Jerry's, 427 ml, Medlemspris 2 för 89 kronor, Jämförpris 104 kronor och 21 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 104.21,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-marshmallow-smore-8711327626638",
+      "ean": "8711327626638",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 104.21
+        }
+      ]
+    },
+    {
+      "name": "Glass Caramel Brownie Party, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-caramel-brownie-party-8711327374324",
+      "ean": "8711327374324",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glass Brookieees & Cream, Ben & Jerry's, 465 ml, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-brookieees-cream-8711327666481",
+      "ean": "8711327666481",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Dill Eko, Änglamark, 50 g, Fryst, Erbjudande 2 för 25 kronor, Jämförpris 250 kronor per kilo, Ordinarie pris 13 kronor och 72 öre styck, Märkt med EU Lövet KRAV Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/dill-eko-7340011478867",
+      "ean": "7340011478867",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "name": "Broccolibuketter Eko, Änglamark, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/broccolibuketter-eko-7340191112582",
+      "ean": "7340191112582",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Majskorn Eko, Änglamark, 400 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/majskorn-eko-7340011315858",
+      "ean": "7340011315858",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Koriander Eko, Änglamark, 50 g, Fryst, Erbjudande 2 för 25 kronor, Jämförpris 250 kronor per kilo, Ordinarie pris 13 kronor och 72 öre styck, Märkt med EU Lövet KRAV Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/koriander-eko-7340011478881",
+      "ean": "7340011478881",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "name": "Basilika Eko, Änglamark, 50 g, Fryst, Erbjudande 2 för 25 kronor, Jämförpris 250 kronor per kilo, Ordinarie pris 13 kronor och 72 öre styck, Märkt med EU Lövet KRAV Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/basilika-eko-7340011478850",
+      "ean": "7340011478850",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "name": "Persilja Eko, Änglamark, 50 g, Fryst, Erbjudande 2 för 25 kronor, Jämförpris 250 kronor per kilo, Ordinarie pris 13 kronor och 72 öre styck, Märkt med EU Lövet KRAV Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/persilja-eko-7340011478843",
+      "ean": "7340011478843",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "name": "Wokmix Eko, Änglamark, 450 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/wokgronsaker/wokmix-eko-7340191112629",
+      "ean": "7340191112629",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Våffelstrut 10-pack, Coop, 110 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/glass/vaffelstrutar/vaffelstrut-10-pack-7340191166158",
+      "ean": "7340191166158",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Kycklingburgare Friterade, Guldfågeln, 760g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklingburgare-friterade-7313940580093",
+      "ean": "7313940580093",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 97
+        }
+      ]
+    },
+    {
+      "name": "Gräslök Eko, Änglamark, 50 g, Fryst, Erbjudande 2 för 25 kronor, Jämförpris 250 kronor per kilo, Ordinarie pris 13 kronor och 72 öre styck, Märkt med EU Lövet KRAV Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 250,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/graslok-eko-7340011478874",
+      "ean": "7340011478874",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "name": "Kycklinginnerfiléer Grillade Barbecue, Guldfågeln, 540g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklinginnerfileer-grillade-barbecue-7313940185991",
+      "ean": "7313940185991",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 94.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingspett Grillade , Guldfågeln, 480g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 94.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklingspett-grillade-7313940183478",
+      "ean": "7313940183478",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 94.95
+        }
+      ]
+    },
+    {
+      "name": "Chicken Nuggets, Guldfågeln, 350g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/chicken-nuggets-7313940580055",
+      "ean": "7313940580055",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Chicken Nuggets Crispy, Guldfågeln, 350g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/chicken-nuggets-crispy-7313940580154",
+      "ean": "7313940580154",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingkebab, Guldfågeln, 500g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/kycklingkebab-7313940580024",
+      "ean": "7313940580024",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 40.95
+        }
+      ]
+    },
+    {
+      "name": "Chicken Drumstick Grillkrydda, Guldfågeln, 500g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/chicken-drumstick-grillkrydda-7313940574900",
+      "ean": "7313940574900",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Chicken Drumsticks Barbecue, Guldfågeln, 500g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fagel/tillagat/chicken-drumsticks-barbecue-7313940574603",
+      "ean": "7313940574603",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 39.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Chocolate Fudge Brownie, Ben & Jerry's, 465 ml, Fryst, Medlemspris 2 för 89 kronor, Jämförpris 95 kronor och 70 öre per liter, Ordinarie pris 63 kronor och 36 öre styck, Märkt med Fairtrade",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 95.7,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/glass/glasspaket/glass-chocolate-fudge-brownie-8711327370708",
+      "ean": "8711327370708",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 95.7
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Pepparkaksmuffins, Fria, 240 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/brod-dessert/glutenfritt/glutenfria-pepparkaksmuffins-7330242290116",
+      "ean": "7330242290116",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Wasabinötter, Exotic Snacks, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/ovriga-notter/wasabinotter-7391814009123",
+      "ean": "7391814009123",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Naturella Stora, Exotic Snacks, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 61.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/notter-torkad-frukt/cashewnotter/cashewnotter-naturella-stora-7391814008911",
+      "ean": "7391814008911",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 61.47
+        }
+      ]
+    },
+    {
+      "name": "Kastanjechampinjon,  Sverige, 250 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/svamp/kastanjechampinjon-7340007902758",
+      "ean": "7340007902758",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "name": "Svamp Portabello,  Sverige, 200 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/svamp/svamp-portabello-7350024632026",
+      "ean": "7350024632026",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Bladpersilja,  Italien, ca 50 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 3,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/farska-orter-smaksattare/bladpersilja-2317489900003",
+      "ean": "2317489900003",
+      "first_seen": "2026-12-27T01:17:56.785316+00:00",
+      "last_seen": "2026-12-27T01:17:56.785316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:17:56.785316+00:00",
+          "price": 3
+        }
+      ]
     }
   ]
 }
