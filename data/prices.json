@@ -120048,6 +120048,291 @@
           "price": 42.95
         }
       ]
+    },
+    {
+      "name": "Salami Ramon Ventula´S Lufttorkad Fuet Extra Ventula 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor Rostade & saltade Risenta 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Min Frukt Smoothie Äpple, banan & jordgubb 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Min frukt Grötklämmis Äpple, banan & havre 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Min frukt Grötklämmis Äpple, jordgubb, banan & havre 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Creamy Chicken DREAMIES 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Original Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Salvi Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Hallon & lakrits Läkerol 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Min Frukt Smoothie Äpple & Päron 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Min frukt Grötklämmis Päron, banan & havre 6 Mån NESTLÉ 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Karamell & havssalt Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Päron Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Excellence Chili Lindt 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 40.78
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter Den Lille Nöttefabrikken 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:33:19.649549+00:00",
+      "last_seen": "2026-12-27T00:33:19.649549+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:33:19.649549+00:00",
+          "price": 59.58
+        }
+      ]
     }
   ]
 }
