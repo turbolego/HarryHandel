@@ -107565,6 +107565,367 @@
           "price": 14.67
         }
       ]
+    },
+    {
+      "name": "Chokladkulor 6-pack ASBA 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Julgris Marsipan 5-pack Lyx konfektyr 75gram",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Remmar Sura Jordgubb Look o Look 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Funny Bears Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Sun Rice Rübezahl 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Riesen Jordnöt RIESEN 135g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Sura Remmar Mix Look o Look 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Med Hasselnötskräm Renée Voltaire 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 77.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 77.56
+        }
+      ]
+    },
+    {
+      "name": "Persikoringar Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Choklad ögon Laica 72g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.93,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 17.93
+        }
+      ]
+    },
+    {
+      "name": "Sour Worms Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Peelerz Green apple Amos 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Chokladägg Sonic 3-pack Zaini 3st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Mintchokladkulor Svenska Klassiker 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Cola Flaskor Bebeto 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Nut Butter Cups Jordnöt Renée Voltaire 39gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Choklad snögubbe 6-pack ASBA AB 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Kastanjer Wild Red Berries MAOAM 120g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Guldmedalj Choklad ASBA 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:07:11.266198+00:00",
+      "last_seen": "2026-12-27T00:07:11.266198+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:07:11.266198+00:00",
+          "price": 52.95
+        }
+      ]
     }
   ]
 }
