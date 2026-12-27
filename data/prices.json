@@ -118091,6 +118091,348 @@
           "price": 47.0
         }
       ]
+    },
+    {
+      "name": "Mörk choklad Mint Vivani 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 50.11
+        }
+      ]
+    },
+    {
+      "name": "Vetekli Coop 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Tortillachips Havssalt Old El Paso 185gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Pistage & havssalt Eko Änglamark 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 47.0
+        }
+      ]
+    },
+    {
+      "name": "Russin Eko 6-pack Änglamark 252gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Hasselnöt Eko Änglamark 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 47.0
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Vanilj Eko SIA Glass 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Våffelstrut 10-pack Coop 110gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Cashew Eko Änglamark 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Sesamkakor Eko Saltå Kvarn 27gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Kokoschips Eko Änglamark 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Finlandia Fazer 23st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 80.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 80.95
+        }
+      ]
+    },
+    {
+      "name": "Majskrokar Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Torkade Eko Änglamark 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 40.22
+        }
+      ]
+    },
+    {
+      "name": "Mörk choklad Mint Eko Änglamark 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 47.0
+        }
+      ]
+    },
+    {
+      "name": "Fikon Torkade Eko Änglamark 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 57.0
+        }
+      ]
+    },
+    {
+      "name": "Aprikoser Torkade Eko Änglamark 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Marc De Champagne 3.2% Lindt 350gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 177.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:28:45.362520+00:00",
+      "last_seen": "2026-12-27T00:28:45.362520+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:28:45.362520+00:00",
+          "price": 177.0
+        }
+      ]
     }
   ]
 }
