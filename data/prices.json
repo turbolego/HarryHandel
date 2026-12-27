@@ -122518,6 +122518,329 @@
           "price": 28.35
         }
       ]
+    },
+    {
+      "name": "Tuggummi Bubble mint Coop 29gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Dadlar S-Märke Supersur Ananas & Citron DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Chokladrussin Sun Maid 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 32.65
+        }
+      ]
+    },
+    {
+      "name": "Torkad Mango Ginger & Lime DAVE & JON'S 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Geisha Chokladkulor Mousse Delight 13-pack Fazer 13st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 52.5
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Biscoff Marabou 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Choklad Rostad jordnöt Ritter Sport 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Biscoff Marabou 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Cola Sockerfri Fisherman's Friend 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 12.94
+        }
+      ]
+    },
+    {
+      "name": "Lindor Pistage Lindt 137g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Mörk Chokladkaka Rocher hasselnöt Ferrero 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Greatest Bits Tony's Chocolonely 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 48.22
+        }
+      ]
+    },
+    {
+      "name": "Kitkat Tablet Salted Caramel NESTLÉ 99gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Protein Crunchy Peanut Ritter Sport 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Protein Crunchy Hazelnut Ritter Sport 75gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Mixed Berry Fisherman's Friend 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 12.94
+        }
+      ]
+    },
+    {
+      "name": "Glasstrut Daim Daim 150ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:37:46.359994+00:00",
+      "last_seen": "2026-12-27T00:37:46.359994+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:37:46.359994+00:00",
+          "price": 33.0
+        }
+      ]
     }
   ]
 }
