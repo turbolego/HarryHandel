@@ -113341,6 +113341,329 @@
           "price": 27.95
         }
       ]
+    },
+    {
+      "name": "Dadlar Chokladboll DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange Fanta 330ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfilé Best Friend 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Puré Jordgubb, äpple, päron, banan & blåbär 5 Mån SEMPER 190gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Glutenfritt Frasbröd Naturell OLDA 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Glutenfria Spröda Majsbröd OLDA 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 5.63
+        }
+      ]
+    },
+    {
+      "name": "Tuggpinne Lollipop Dogman 17gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 9.5
+        }
+      ]
+    },
+    {
+      "name": "Hundgodis Walky Bites FROLIC 180gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Chilinötter Xtra 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Chokladkaka Hackad hasselnöt Fazer 145gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Salmiak Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Sås Sweet Chili Ingefära Santa Maria 200ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Isglass Calippo Cola GB Glace 105ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 19.0
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange Fanta 330ml 3 för 25 kr + 1 kr pant",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Salta OLW 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Vanilj SIA Glass 1500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Glass Vanilla & Pistachio Lily & Hanna 465ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:13.031539+00:00",
+      "last_seen": "2026-12-27T00:18:13.031539+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:13.031539+00:00",
+          "price": 62.42
+        }
+      ]
     }
   ]
 }
