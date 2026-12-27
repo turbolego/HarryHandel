@@ -212237,6 +212237,306 @@
           "price": 14.67
         }
       ]
+    },
+    {
+      "name": "Mossa Mörkgrön, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/mossa-morkgron-7393885223569",
+      "ean": "7393885223569",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Sidenblomma Amaryllis 70cm, Form Living, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/hemdekoration/dekoration/sidenblomma-amaryllis-70cm-7332844442177",
+      "ean": "7332844442177",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 79
+        }
+      ]
+    },
+    {
+      "name": "Glitter Silver, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/glitter-silver-7332458561806",
+      "ean": "7332458561806",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Frukostskål Hedda Ljusgrå, Form Living, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/servering/skalar-fat/frukostskal-hedda-ljusgra-7332844231290",
+      "ean": "7332844231290",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 69.95
+        }
+      ]
+    },
+    {
+      "name": "Skål Hedda Ljusgrå, Form Living, 1st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/servering/skalar-fat/skal-hedda-ljusgra-7332844444690",
+      "ean": "7332844444690",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Mossa Natur 100g, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/mossa-natur-100g-7393885217087",
+      "ean": "7393885217087",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Glasvas Daisy, Form Living, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/hemdekoration/dekoration/glasvas-daisy-7332844579989",
+      "ean": "7332844579989",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 69.95
+        }
+      ]
+    },
+    {
+      "name": "Girlang Glitter Blank Silver, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/girlang-glitter-blank-silver-7391553010077",
+      "ean": "7391553010077",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Salladsskål Hedda Ljusgrå, Form Living, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 249,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hushall/servering/skalar-fat/salladsskal-hedda-ljusgra-7332844231320",
+      "ean": "7332844231320",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "name": "Girlang Blank Röd, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/girlang-blank-rod-7391553010060",
+      "ean": "7391553010060",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Girlang Glitter Blank Guld, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/girlang-glitter-blank-guld-7391553010046",
+      "ean": "7391553010046",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Änglaspel, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 149,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/anglaspel-5688154478019",
+      "ean": "5688154478019",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 149
+        }
+      ]
+    },
+    {
+      "name": "Ljusmanschett Vita Bär, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/ljusmanschett-vita-bar-7320011160498",
+      "ean": "7320011160498",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Lametta Guld, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/lametta-guld-7320011232492",
+      "ean": "7320011232492",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Lametta Silver, Festive, 1 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/hem-inredning/fest-kalas/hogtider/lametta-silver-7320011232485",
+      "ean": "7320011232485",
+      "first_seen": "2026-12-27T01:04:41.223668+00:00",
+      "last_seen": "2026-12-27T01:04:41.223668+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:41.223668+00:00",
+          "price": 19.95
+        }
+      ]
     }
   ]
 }
