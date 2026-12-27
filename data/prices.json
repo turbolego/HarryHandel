@@ -113968,6 +113968,310 @@
           "price": 20.77
         }
       ]
+    },
+    {
+      "name": "Ranchnötter OLW 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Blåbär Torkade Coop 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Nötpralin White chocolate TOFFIFEE 15st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 21.72
+        }
+      ]
+    },
+    {
+      "name": "Matkex Saltade Göteborgs Kex 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Glass Bonbon White chocolate & cookies 12-pack Magnum 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Glasspinnar Strawberry white 4-pack NICKS 4-pack",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 52.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 52.27
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Xtra 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Xtra 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 25.0
+        }
+      ]
+    },
+    {
+      "name": "Choklad Hasselnöt Xtra 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 22.0
+        }
+      ]
+    },
+    {
+      "name": "Pistagenötter Rostade & saltade Xtra 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Premium Seasalt Pecan Marabou 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Blue Vicks 72gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Double Action Vicks 72gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Bilar Saltlakrits Ahlgrens Bilar 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Triple Action Vicks 72gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Proteinbar Choklad ProBrands 45gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:19:42.336256+00:00",
+      "last_seen": "2026-12-27T00:19:42.336256+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:19:42.336256+00:00",
+          "price": 11.83
+        }
+      ]
     }
   ]
 }
