@@ -255477,6 +255477,2706 @@
           "price": 25.95
         }
       ]
+    },
+    {
+      "name": "Hollandaisesås, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/hollandaisesas-7350042720019",
+      "ean": "7350042720019",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Pepparsås, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/pepparsas-7350042720040",
+      "ean": "7350042720040",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Coconut & Peanut, Patak's, 450g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/coconut-peanut-5011308303361",
+      "ean": "5011308303361",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Sojasås Sesam, Coop, 250 ml, Lågt pris varje dag, 2 för 44 kronor, Jämförpris 88 kronor per liter, Ordinarie pris 23 kronor och 61 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/sojasas-sesam-7300156601421",
+      "ean": "7300156601421",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 88
+        }
+      ]
+    },
+    {
+      "name": "Parmesansås, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/parmesansas-7350042721924",
+      "ean": "7350042721924",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Bearnaisesås Chili, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bearnaisesas-chili-7350042720132",
+      "ean": "7350042720132",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Aioli vegansk, Coop, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/aioli-vegansk-7300156599520",
+      "ean": "7300156599520",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "BBQ Korean, Coop, 250 ml, Lågt pris varje dag, 2 för 44 kronor, Jämförpris 88 kronor per liter, Ordinarie pris 23 kronor och 61 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bbq-korean-7300156601414",
+      "ean": "7300156601414",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 88
+        }
+      ]
+    },
+    {
+      "name": "Bearnaise vegansk, Coop, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bearnaise-vegansk-7300156599513",
+      "ean": "7300156599513",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Aioli Lime, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/aioli-lime-7350042720057",
+      "ean": "7350042720057",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Butter Chicken, Patak's, 450g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/butter-chicken-5011308303279",
+      "ean": "5011308303279",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Tryffelbearnaise, Eriks Såser, 170 ml, Erbjudande 2 för 49 kronor, Jämförpris 144 kronor och 11 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 144.11,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/tryffelbearnaise-7350042722174",
+      "ean": "7350042722174",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 144.11
+        }
+      ]
+    },
+    {
+      "name": "Café de Paris, Eriks Såser, 230ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/cafe-de-paris-7350042721320",
+      "ean": "7350042721320",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Bearnaisesås Provencale, Eriks Såser, 230 ml, Erbjudande 2 för 49 kronor, Jämförpris 106 kronor och 52 öre per liter, Ordinarie pris 29 kronor och 29 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bearnaisesas-provencale-7350042720293",
+      "ean": "7350042720293",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 106.52
+        }
+      ]
+    },
+    {
+      "name": "Balsamico Glassa, Monini, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/balsamico-glassa-8005510004373",
+      "ean": "8005510004373",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 56.5
+        }
+      ]
+    },
+    {
+      "name": "Glaze Aceto Balsamico Di Modena, Coop, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/glaze-aceto-balsamico-di-modena-7340011471455",
+      "ean": "7340011471455",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Kalvfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kalvfond-7322550052715",
+      "ean": "7322550052715",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Matolja, Coop, 1 ltr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/ovrig-olja/matolja-7340191142848",
+      "ean": "7340191142848",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Rapsolja Smörsmak, KLOKA, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/smaksatt-olja/rapsolja-smorsmak-7350033556047",
+      "ean": "7350033556047",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Rub Classic American, Santa Maria, 22g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/rub/rub-classic-american-7311310033217",
+      "ean": "7311310033217",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Viltfond Kantarell, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/viltfond-kantarell-7322550052692",
+      "ean": "7322550052692",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kycklingfond-7322550052722",
+      "ean": "7322550052722",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Kantarellfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kantarellfond-7322550052791",
+      "ean": "7322550052791",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Soja japansk, Coop, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/soja/japansk-soja/soja-japansk-7340191158580",
+      "ean": "7340191158580",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Schalottenlökfond , Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/schalottenlokfond-7322550052814",
+      "ean": "7322550052814",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Hummerfond, Coop, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/hummerfond-7300156593788",
+      "ean": "7300156593788",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Sojasås , Kikkoman, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/sojasas-8715035110502",
+      "ean": "8715035110502",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Sojasås Japansk, Blue Dragon, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/sojasas-japansk-5010338404406",
+      "ean": "5010338404406",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 38.5
+        }
+      ]
+    },
+    {
+      "name": "Soja Japansk , Mrs Cheng´s, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-japansk-7311520010534",
+      "ean": "7311520010534",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Soja Mushroom, Mrs Cheng´s, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-mushroom-7311520010053",
+      "ean": "7311520010053",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Mango Chutney , Santa Maria, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/mango-chutney-7311310034061",
+      "ean": "7311310034061",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 31.95
+        }
+      ]
+    },
+    {
+      "name": "Avokadoolja, Coop, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/ovrig-olja/avokadoolja-7340191160989",
+      "ean": "7340191160989",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 58.63
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Virgin Classico, Coop, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 74.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-virgin-classico-7340191156883",
+      "ean": "7340191156883",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 74.95
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Chili, Coop, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.15,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-chili-7340191167841",
+      "ean": "7340191167841",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 59.15
+        }
+      ]
+    },
+    {
+      "name": "Soja, Kikkoman, 150 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-8715035110106",
+      "ean": "8715035110106",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Soja Japansk, Kikkoman, 150 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-japansk-8715035130104",
+      "ean": "8715035130104",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Soja Mushroom , Mrs Cheng´s, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-mushroom-7311520010015",
+      "ean": "7311520010015",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Sojasås, Kikkoman, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/sojasas-8715035110809",
+      "ean": "8715035110809",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 73.5
+        }
+      ]
+    },
+    {
+      "name": "Soja Japansk, Pearl River Bridge, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-japansk-6947593012420",
+      "ean": "6947593012420",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Soja Japansk Ljus, Sakura, 150 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/glutenfri-soja-japansk-ljus-7896007810123",
+      "ean": "7896007810123",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Sås BBQ original, Coop, 340 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/grillsaser/sas-bbq-original-7340191162648",
+      "ean": "7340191162648",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Sojasås Mörk, Lee Kum Kee, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/soja/kinesisk-soja/sojasas-mork-78895147070",
+      "ean": "78895147070",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Sojasås Ljus, Lee Kum Kee, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/soja/kinesisk-soja/sojasas-ljus-78895147087",
+      "ean": "78895147087",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra Virgin Topping, MINO, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 126.82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-topping-7350166370282",
+      "ean": "7350166370282",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 126.82
+        }
+      ]
+    },
+    {
+      "name": "Skaldjursfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/skaldjursfond-7322550052807",
+      "ean": "7322550052807",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Oxfond Rödvin, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/oxfond-rodvin-7322550052784",
+      "ean": "7322550052784",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfond , Bong Touch of Taste, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kycklingfond-7322550052678",
+      "ean": "7322550052678",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 84.18
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Classico, Zeta, 0,75 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 88.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-classico-7350002400340",
+      "ean": "7350002400340",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 88.95
+        }
+      ]
+    },
+    {
+      "name": "Soja Japansk , Mrs Cheng´s, 150ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-japansk-7311520010503",
+      "ean": "7311520010503",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Grillolja Vitlök, Santa Maria, 270 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/grillolja/grillolja-vitlok-7311310281212",
+      "ean": "7311310281212",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Rapsolja, Xtra, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/rapsolja-7340011340188",
+      "ean": "7340011340188",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Marinad Sriracha, Santa Maria, 75 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/marinad/marinad-sriracha-7311311024429",
+      "ean": "7311311024429",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Marinad Chicken, Santa Maria, 75 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/marinad/marinad-chicken-7311310029579",
+      "ean": "7311310029579",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Rapsstekolja Naturell, KLOKA, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/rapsstekolja-naturell-7350033556085",
+      "ean": "7350033556085",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 41.6
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Fruktig, Zeta, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 84.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-fruktig-7350002400364",
+      "ean": "7350002400364",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 84.95
+        }
+      ]
+    },
+    {
+      "name": "Rapsolja, Coop, 2 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/rapsolja-7340191136045",
+      "ean": "7340191136045",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 55.5
+        }
+      ]
+    },
+    {
+      "name": "Soja Sushi & Sashimi, Kikkoman, 250ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 57.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/soja-sushi-sashimi-8715035240308",
+      "ean": "8715035240308",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 57.95
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Sojasås Tamari , Kikkoman, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/smaksattning/glutenfri-sojasas-tamari-8715035150300",
+      "ean": "8715035150300",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 50.95
+        }
+      ]
+    },
+    {
+      "name": "Dressing Original, Max, 220 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/dressing/dressing-original-7350042721689",
+      "ean": "7350042721689",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Dressing Mexican Tomato & Pepper, Blå Band, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/dressing/dressing-mexican-tomato-pepper-7322550097624",
+      "ean": "7322550097624",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup, Felix, 1.25 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-7310240060157",
+      "ean": "7310240060157",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Ketchup Martha Original, Hela, 300 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/ketchup-martha-original-4027400149807",
+      "ean": "4027400149807",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup Hot Chili, Felix, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-hot-chili-7310240060478",
+      "ean": "7310240060478",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup, Xtra, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-7340191135888",
+      "ean": "7340191135888",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Rapsolja, Coop, 1 ltr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/rapsolja-7340011350811",
+      "ean": "7340011350811",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra Virgin Unfiltered, Farchioni, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 125.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-unfiltered-8007153007445",
+      "ean": "8007153007445",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 125.87
+        }
+      ]
+    },
+    {
+      "name": "Olivolja Extra virgin, Farchioni, 750ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 103.16,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/olivolja/olivolja-extra-virgin-8007153007469",
+      "ean": "8007153007469",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 103.16
+        }
+      ]
+    },
+    {
+      "name": "Dressing French Hot Dog, Kavli, 230g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/dressing/dressing-french-hot-dog-7311442162601",
+      "ean": "7311442162601",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Hjorthornssalt, Dr.Oetker, 25g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/kryddor/salt/hjorthornssalt-5701073064467",
+      "ean": "5701073064467",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 5.48
+        }
+      ]
+    },
+    {
+      "name": "Cumberlandsås, Druvan, 230 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/cumberlandsas-7310155800169",
+      "ean": "7310155800169",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.5
+        }
+      ]
+    },
+    {
+      "name": "Aioli Roasted Garlic Vegan, Farmers & Chefs, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/aioli-roasted-garlic-vegan-7350129160141",
+      "ean": "7350129160141",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23.89
+        }
+      ]
+    },
+    {
+      "name": "Kryddsmör Café De Paris, Biggans, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/kryddsmor/kryddsmor-cafe-de-paris-73501688",
+      "ean": "",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Redning Ljus, Maizena, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/mjol/redning-ljus-8718114751900",
+      "ean": "8718114751900",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Bearnaise Vegan, Farmers & Chefs, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bearnaise-vegan-7350129160134",
+      "ean": "7350129160134",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23.89
+        }
+      ]
+    },
+    {
+      "name": "Aioli, Korshags, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/aioli-7393750011253",
+      "ean": "7393750011253",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Mild, Schysst Käk, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/kebabsas-mild-7350090451422",
+      "ean": "7350090451422",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Romsås, Korshags, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/romsas-7393750011239",
+      "ean": "7393750011239",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 29.95
+        }
+      ]
+    },
+    {
+      "name": "Persiljesmör, Biggans, 65 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/kryddsmor/persiljesmor-73501657",
+      "ean": "",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Ostsås Parmesan, BOLLO, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/ostsas-parmesan-7350153381031",
+      "ean": "7350153381031",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Vitlökssmör, Biggans, 65g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/kryddsmor/vitlokssmor-73501640",
+      "ean": "",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Sås Herb & garlic, Farmers & Chefs, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.89,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/sas-herb-garlic-7350129160226",
+      "ean": "7350129160226",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23.89
+        }
+      ]
+    },
+    {
+      "name": "Bearnaise, Xtra, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/bearnaise-7300156587916",
+      "ean": "7300156587916",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Redning Brun, Maizena, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/mjol/redning-brun-8718114751962",
+      "ean": "8718114751962",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Sriracha Mayo Sauce, Flying Goose, 455ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/sriracha-mayo-sauce-8853662056661",
+      "ean": "8853662056661",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Mayo Hot apple chutney, Farmers & Chefs, 200ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/mayo-hot-apple-chutney-7350129161254",
+      "ean": "7350129161254",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Hoisinsås, Coop, 200 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/sas/hoisinsas-7340191142282",
+      "ean": "7340191142282",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23
+        }
+      ]
+    },
+    {
+      "name": "Kebabsås Het, Schysst Käk, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/kebabsas-het-7350090451446",
+      "ean": "7350090451446",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Hovmästarsås, Korshags, 180 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/fardig-sas/hovmastarsas-7393750011246",
+      "ean": "7393750011246",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Rapsolja, Zeta, 0.5l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/rapsolja-7350002400227",
+      "ean": "7350002400227",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Jordnötsolja, Zeta, 500 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/ovrig-olja/jordnotsolja-7350002401187",
+      "ean": "7350002401187",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 49.5
+        }
+      ]
+    },
+    {
+      "name": "Raps & Olivolja, Zeta, 500ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/rapsolja/raps-olivolja-7350002404478",
+      "ean": "7350002404478",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 43.5
+        }
+      ]
+    },
+    {
+      "name": "Sås BBQ Sweet & spicy, Coop, 340 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/grillning/grillsaser/sas-bbq-sweet-spicy-7340191162655",
+      "ean": "7340191162655",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Sushi vinäger, Coop, 150 mlt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/olja-vinager/vinager/sushi-vinager-7340191106192",
+      "ean": "7340191106192",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Kalvfond, Coop, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kalvfond-7340011311942",
+      "ean": "7340011311942",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Kycklingfond, Coop, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/kycklingfond-7340011311966",
+      "ean": "7340011311966",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Vitlök Pressad, Sevan, 100 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/kryddsmor/vitlok-pressad-7331217011354",
+      "ean": "7331217011354",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Imat 13%, Oatly, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/vaxtbaserad-creme-fraiche-graddfil/imat-13-7394376044335",
+      "ean": "7394376044335",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Lättmjölk Eko, Arla Ko® Ekologisk, 1 liter,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/mjolk/laktosfri-mjolk/laktosfri-lattmjolk-eko-7310865095732",
+      "ean": "7310865095732",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 20.61
+        }
+      ]
+    },
+    {
+      "name": "Yoghurtkvarg Vanilj 2%, Arla®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/yoghurtkvarg-vanilj-2-5711953024061",
+      "ean": "5711953024061",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 32.6
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde 36%, COOP, 2.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-36-7300156599360",
+      "ean": "7300156599360",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Mild Lättyoghurt Vanilj 0,5%, Arla Ko®, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/smaksatt-yoghurt/mild-lattyoghurt-vanilj-05-7310865866448",
+      "ean": "7310865866448",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 19.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matlagningsgrädde 13%, Coop, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-matlagningsgradde-13-7300156500953",
+      "ean": "7300156500953",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Grekisk Yoghurt 10%, Fontana, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/matlagningsyoghurt/grekisk-yoghurt-10-7316150977141",
+      "ean": "7316150977141",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Äggnudlar Eko, Kung Markatta, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/aggnudlar-eko-7391835918565",
+      "ean": "7391835918565",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Proteinmilkshake Caffé caramello 1,5%, Barebells, 330ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/dryck-smamal/laktosfri-proteinmilkshake-caffe-caramello-15-7340001806809",
+      "ean": "7340001806809",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 22.67
+        }
+      ]
+    },
+    {
+      "name": "Imat Fraiche 15%, Oatly, 200 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/vaxtbaserad-creme-fraiche-graddfil/imat-fraiche-15-7394376615290",
+      "ean": "7394376615290",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13%, Coop, 2.5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/matlagningsgradde/matlagningsgradde-13-7300156581051",
+      "ean": "7300156581051",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13%, Coop, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/matlagningsgradde/matlagningsgradde-13-7300156581068",
+      "ean": "7300156581068",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 20.95
+        }
+      ]
+    },
+    {
+      "name": "Potatismjöl Eko, KOCKENS, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/mjol/potatismjol-eko-7350046465640",
+      "ean": "7350046465640",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Propud Cookie Dough 22%, PROPUD, 55g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/proteinmal/propud-cookie-dough-22-7350068294082",
+      "ean": "7350068294082",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glutenfri Matlagningsgrädde Soya 14%, Alpro, 250ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vaxtbaserad-gradde/laktosfri-glutenfri-matlagningsgradde-soya-14-5411188121374",
+      "ean": "5411188121374",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Bakmix Pannkakor Original 3,9%, Tyngre, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 134,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/proteinmal/bakmix-pannkakor-original-39-7340001803433",
+      "ean": "7340001803433",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 134
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde Soya 24%, Alpro, 250 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vaxtbaserad-gradde/vispgradde-soya-24-5411188121435",
+      "ean": "5411188121435",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Gräddfil 10%, Arla Ko®, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/matlagningsmejerier/laktosfri-matlagningsmejeri/laktosfri-graddfil-10-7310865889805",
+      "ean": "7310865889805",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Potatismjöl, KOCKENS, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bakning/mjol/potatismjol-7350046465633",
+      "ean": "7350046465633",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb & kiwi, Activia, 300g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-jordgubb-kiwi-7350000553499",
+      "ean": "7350000553499",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Proteinmilkshake Äppelpaj, PROPUD, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/dryck-smamal/proteinmilkshake-appelpaj-7350068293344",
+      "ean": "7350068293344",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Drickfil Cultura Profibi Blåbär, Arla®, 330 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/laktosfri-drickfil-cultura-profibi-blabar-5711953204814",
+      "ean": "5711953204814",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 15.39
+        }
+      ]
+    },
+    {
+      "name": "Kvarg Lemon cheesecake, Lindahls, 158 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/kvarg-lemon-cheesecake-7310867000437",
+      "ean": "7310867000437",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Energise, Innocent, 750ml, Erbjudande 29 kronor och 90 öre styck, Plus 1 krona pant, Jämförpris 39 kronor och 87 öre per liter, Ordinarie pris 44 kronor och 96 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-energise-5038862230209",
+      "ean": "5038862230209",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 39.87
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Antioxidant, Innocent, 750ml, Erbjudande 29 kronor och 90 öre styck, Plus 1 krona pant, Jämförpris 39 kronor och 87 öre per liter, Ordinarie pris 44 kronor och 96 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-antioxidant-5038862230643",
+      "ean": "5038862230643",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 39.87
+        }
+      ]
+    },
+    {
+      "name": "Proteinkvarg Jordgubb, Lindahls, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kvarg-cottage-cheese/smaksatt-kvarg/proteinkvarg-jordgubb-7310867000284",
+      "ean": "7310867000284",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "ProPud Proteinmilkshake Strawberry n' Cream 1,5%, PROPUD, 1000 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/dryck-smamal/propud-proteinmilkshake-strawberry-n-cream-15-7350068290107",
+      "ean": "7350068290107",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Drickyoghurt Jordgubb 1,5%, Actimel, 8x100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/yoghurt-fil/drickyoghurt/drickyoghurt-jordgubb-15-5410146964954",
+      "ean": "5410146964954",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Dressing Peppar , Kavli, 230g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/dressing/dressing-peppar-7311442162502",
+      "ean": "7311442162502",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 16.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Ciabatta, Schär, 200 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/glutenfritt-brod/glutenfritt-ljust-brod/glutenfri-ciabatta-8008698010259",
+      "ean": "8008698010259",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Vispgrädde 36%, Arla®, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-vispgradde-36-7310865890733",
+      "ean": "7310865890733",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 23.83
+        }
+      ]
+    },
+    {
+      "name": "Matlagningsgrädde 13%, Arla Köket®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.19,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/matlagningsgradde/matlagningsgradde-13-7310865066435",
+      "ean": "7310865066435",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 25.19
+        }
+      ]
+    },
+    {
+      "name": "Vispgrädde Färsk 40%, Arla Ko®, 3 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/vispgradde/vispgradde-farsk-40-7310865684752",
+      "ean": "7310865684752",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 21.5
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Matlagningsgrädde 13%, Arla®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/gradde/laktosfri-gradde/laktosfri-matlagningsgradde-13-7310865890726",
+      "ean": "7310865890726",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 30.2
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Mango, banan & passionsfrukt, Coop, 250 ml, Lågt pris varje dag, 2 för 30 kronor, Plus 2 kronor pant, Jämförpris 60 kronor per liter, Ordinarie pris 16 kronor och 56 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-mango-banan-passionsfrukt-7340191178847",
+      "ean": "7340191178847",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "name": "Rismellis Blåbär, Coop, 175 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-smamal/rismellis-blabar-7340191178076",
+      "ean": "7340191178076",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Jordgubb & banan, Coop, 250 mlt, Lågt pris varje dag, 2 för 30 kronor, Plus 2 kronor pant, Jämförpris 60 kronor per liter, Ordinarie pris 16 kronor och 56 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/juice-fruktdryck/smoothie/smoothie-jordgubb-banan-7340191178854",
+      "ean": "7340191178854",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "name": "Mannamellis Jordgubb, Coop, 165 g, Lågt pris varje dag, 3 för 29 kronor, Jämförpris 58 kronor och 60 öre per kilo, Ordinarie pris 10 kronor och 42 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.6,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-smamal/mannamellis-jordgubb-7340191178052",
+      "ean": "7340191178052",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 58.6
+        }
+      ]
+    },
+    {
+      "name": "Keso Cottage Cheese Hasselnötter, blåbär & tranbär 6,5%, KESO®, 145 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/mejeri-agg/kylda-mellanmal-efterratter/kylda-smamal/keso-cottage-cheese-hasselnotter-blabar-tranbar-65-7310865074362",
+      "ean": "7310865074362",
+      "first_seen": "2026-12-27T01:20:18.983128+00:00",
+      "last_seen": "2026-12-27T01:20:18.983128+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:20:18.983128+00:00",
+          "price": 21.29
+        }
+      ]
     }
   ]
 }
