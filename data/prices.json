@@ -113664,6 +113664,310 @@
           "price": 62.42
         }
       ]
+    },
+    {
+      "name": "Mörk Choklad Cloetta 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 23.5
+        }
+      ]
+    },
+    {
+      "name": "Jordnötter Rostade & saltade Xtra 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 16.61
+        }
+      ]
+    },
+    {
+      "name": "Glasstrutar Godisregn 5-pack SIA Glass 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Apelsinchoklad SIA Glass 1500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Strössel Saltlakrits Dr. Oetker 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Sockerfri Cloetta 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 25.08
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glutenfri Glasstrut Juni 6-pack SIA Glass 6st Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Sorbet Fläder & jordgubb SIA Glass 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Gräddglass Smultron & jordgubb SIA Glass 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Sorbet Hallon SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Laktosfri Glass SaltKaramell SIA Glass 750ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 35.95
+        }
+      ]
+    },
+    {
+      "name": "Mandel Xtra 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 58.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 58.95
+        }
+      ]
+    },
+    {
+      "name": "Hundgodis Sticks Nötkött Coop 88gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Gräddglass Krossad Choklad GB Glace 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Dukat Marabou 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Sorbet Mango SIA Glass 500ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:18:57.467515+00:00",
+      "last_seen": "2026-12-27T00:18:57.467515+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:18:57.467515+00:00",
+          "price": 20.77
+        }
+      ]
     }
   ]
 }
