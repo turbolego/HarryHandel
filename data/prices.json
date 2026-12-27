@@ -112011,6 +112011,329 @@
           "price": 15.0
         }
       ]
+    },
+    {
+      "name": "Ölkorv Cabanossi Ridderheims 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Snacksalami Tysk PAUL och THOM 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Snacksalami Hot chili PAUL och THOM 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Jalapeño PAUL och THOM 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Lucifers Love PAUL och THOM 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Chili PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Vitlök PAUL och THOM 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Texas Bull Classic PAUL och THOM 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Chorizo PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Vitlök PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Classic PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Taco PAUL och THOM 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Taco PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Pizza PAUL och THOM 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Say Cheese PAUL och THOM 160gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 53.9
+        }
+      ]
+    },
+    {
+      "name": "Snackskorv Fetaost Fontana 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Cookie Coconut M*lk & Chocolate Eko Dig 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:15:29.452583+00:00",
+      "last_seen": "2026-12-27T00:15:29.452583+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:15:29.452583+00:00",
+          "price": 23.61
+        }
+      ]
     }
   ]
 }
