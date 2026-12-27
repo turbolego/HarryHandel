@@ -121245,6 +121245,348 @@
           "price": 40.78
         }
       ]
+    },
+    {
+      "name": "Tuggummi Sweet mint EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Spearmint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Sweet Mint EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Glass Snickers Mars 72.5ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Raspberry Pomegranate EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Spearmint EXTRA 60st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Dadlar Kanelbulle DAVE & JON'S 125gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Glass Twix 6-pack TWIX 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 47.27
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Eucalyptus EXTRA 21st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Mörk Chokladkaka 80% Renée Voltaire 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 69.04
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Chocolonely Tony's Chocolonely 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 48.22
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Karamell & havssalt Tony's Chocolonely 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 48.22
+        }
+      ]
+    },
+    {
+      "name": "Russin 6-pack Sun Maid 6x42.5g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Russin Sun Maid 500gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 46.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 46.33
+        }
+      ]
+    },
+    {
+      "name": "Marsipantårtor Baileys 7-pack Anthon Berg 7pcs",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 85.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 85.0
+        }
+      ]
+    },
+    {
+      "name": "Guldask chokladpraliner Anthon Berg 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 160.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 160.0
+        }
+      ]
+    },
+    {
+      "name": "Glass Vanilla Häagen-Dazs 460ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 54.85
+        }
+      ]
+    },
+    {
+      "name": "Glass Salted Caramel Häagen-Dazs 460ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.85,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:35:32.124184+00:00",
+      "last_seen": "2026-12-27T00:35:32.124184+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:35:32.124184+00:00",
+          "price": 54.85
+        }
+      ]
     }
   ]
 }
