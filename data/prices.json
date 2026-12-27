@@ -105798,6 +105798,348 @@
           "price": 16.95
         }
       ]
+    },
+    {
+      "name": "Lion Choco NESTLÉ 42g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Chokladask Klassiker Fazer 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 75.5
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Salty Fruits Fazer 180g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Bounty BOUNTY 57g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Tutti Frutti Remix Boo Sour Fazer 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Marshmallows Sockerfri De Bron 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Maxi Break Milk Chocolate Schär 38g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Fini roller Fizz CANDINAVIA 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 5.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 5.63
+        }
+      ]
+    },
+    {
+      "name": "Snickers 2-pack SNICKERS 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Hockeypulver Salt Grahns 12g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 6.58
+        }
+      ]
+    },
+    {
+      "name": "Juleskum Vanilla Fudge Cloetta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Kinderägg Ferrero 20g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 11.95
+        }
+      ]
+    },
+    {
+      "name": "Juleskum Granar Cloetta 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Juleskum Chokladdoppat Cloetta 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 27.95
+        }
+      ]
+    },
+    {
+      "name": "Geisha Original Fazer 37g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Polly Juleskum Cloetta 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 45.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Fini Roller Fizz Strawberry CANDINAVIA AB 20gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 6.58
+        }
+      ]
+    },
+    {
+      "name": "Mörk Choklad Hasselnötter Ritter Sport 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:04:12.004316+00:00",
+      "last_seen": "2026-12-27T00:04:12.004316+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:04:12.004316+00:00",
+          "price": 23.95
+        }
+      ]
     }
   ]
 }
