@@ -208397,6 +208397,2946 @@
           "price": 41.95
         }
       ]
+    },
+    {
+      "name": "Kvisttomat Eko, Änglamark. Klass 1. Spanien, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/tomat/kvisttomat-eko-7340011309833",
+      "ean": "7340011309833",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 44.9
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater, Coop, 390 g, Lågt pris varje dag, 3 för 26 kronor, Jämförpris 22 kronor och 23 öre per kilo, Ordinarie pris 9 kronor och 50 öre styck, Ordinarie jämförpris 24 kronor och 36 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-7340191170414",
+      "ean": "7340191170414",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 22.23
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade 3-pack , Mutti, 3x400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-3-pack-8005110170300",
+      "ean": "8005110170300",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Finkrossade, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-finkrossade-80042556",
+      "ean": "",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.83
+        }
+      ]
+    },
+    {
+      "name": "Körsbärstomater hela, Coop, 400 g, Lågt pris varje dag, 2 för 26 kronor, Jämförpris 32 kronor och 50 öre per kilo, Ordinarie pris 14 kronor och 15 öre styck, Ordinarie jämförpris 35 kronor och 38 öre per kilo, Märkt med Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/korsbarstomater-hela-7340191171473",
+      "ean": "7340191171473",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade Eko, Änglamark, 500 g, Erbjudande 2 för 34 kronor, Erbjudande jämförpris 34 kronor per kilo, Ordinarie pris 17 kronor och 95 öre styck, Ordinarie jämförpris 35 kronor och 90 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-eko-7340191135611",
+      "ean": "7340191135611",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34
+        }
+      ]
+    },
+    {
+      "name": "Passerade tomater, Coop, 500 g, Lågt pris varje dag, 2 för 23 kronor, Jämförpris 23 kronor per kilo, Ordinarie pris 12 kronor och 95 öre styck, Ordinarie jämförpris 25 kronor och 90 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/passerade-tomater-7340191170896",
+      "ean": "7340191170896",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 23
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Vitlök, Coop, 390 g, Lågt pris varje dag, 2 för 25 kronor, Jämförpris 32 kronor och 05 öre per kilo, Ordinarie pris 13 kronor och 72 öre styck, Ordinarie jämförpris 35 kronor och 18 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-vitlok-7340191170445",
+      "ean": "7340191170445",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.05
+        }
+      ]
+    },
+    {
+      "name": "Tomater Hela Eko, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-hela-eko-8005110413544",
+      "ean": "8005110413544",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Skalade, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-skalade-8005110060007",
+      "ean": "8005110060007",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Pizzasås Tomat, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/pizzasas-tomat-8005110002052",
+      "ean": "8005110002052",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Körsbärstomater , Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/korsbarstomater-8005110550508",
+      "ean": "8005110550508",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Örter, Coop, 390 g, Lågt pris varje dag, 2 för 25 kronor, Jämförpris 32 kronor och 05 öre per kilo, Ordinarie pris 13 kronor och 72 öre styck, Ordinarie jämförpris 35 kronor och 18 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-orter-7340191170452",
+      "ean": "7340191170452",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.05
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Eko, Änglamark, 390 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-eko-7340191135680",
+      "ean": "7340191135680",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-8005110630408",
+      "ean": "8005110630408",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Tomater Tärnade Eko, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-tarnade-eko-8005110413520",
+      "ean": "8005110413520",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 24.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade Vitlök, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-vitlok-8005110170461",
+      "ean": "8005110170461",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade, Coop, 285 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-7340011424673",
+      "ean": "7340011424673",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Strimlade, Zeta, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-strimlade-7350002400555",
+      "ean": "7350002400555",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 42.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade, Xtra, 390 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.84,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-7340191170407",
+      "ean": "7340191170407",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 7.84
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Chili, Coop, 390 g, Lågt pris varje dag, 2 för 25 kronor, Jämförpris 32 kronor och 05 öre per kilo, Ordinarie pris 13 kronor och 72 öre styck, Ordinarie jämförpris 35 kronor och 18 öre per kilo, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.05,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-chili-7340191170438",
+      "ean": "7340191170438",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.05
+        }
+      ]
+    },
+    {
+      "name": "Pizzasås, Cirio, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/pizzasas-8001440127953",
+      "ean": "8001440127953",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Dadeltomater, Mutti, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/dadeltomater-8005110550614",
+      "ean": "8005110550614",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Körsbärstomater, Cirio, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/korsbarstomater-8000320387975",
+      "ean": "8000320387975",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Pizzasås, Cirio, 390g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/pizzasas-8001440129445",
+      "ean": "8001440129445",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade, Zeta, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-7350002400036",
+      "ean": "7350002400036",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Original, Fontana, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 97.48,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-original-7316150371017",
+      "ean": "7316150371017",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 97.48
+        }
+      ]
+    },
+    {
+      "name": "Crème Soltorkade tomater, Zeta, 140g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/creme-soltorkade-tomater-7350002401606",
+      "ean": "7350002401606",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 41.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade Eko, Kung Markatta, 390 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-eko-7391835923781",
+      "ean": "7391835923781",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.58
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Örtmarinade, Ridderheims, 160g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-ortmarinade-7392555006914",
+      "ean": "7392555006914",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Eko, Änglamark, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-eko-7340191116894",
+      "ean": "7340191116894",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade , Kung Markatta, 690 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-7391835018173",
+      "ean": "7391835018173",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 42.54
+        }
+      ]
+    },
+    {
+      "name": "Tomater Skalade Eko, Änglamark, 400 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-skalade-eko-7340191155558",
+      "ean": "7340191155558",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Tomater Finkrossade 3-pack, Cirio, 3x400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.92,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-finkrossade-3-pack-8001440118944",
+      "ean": "8001440118944",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 35.92
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade, Mutti, 210g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-8005110172106",
+      "ean": "8005110172106",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Tomater Finkrossade, Cirio, 390g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-finkrossade-8001440136924",
+      "ean": "8001440136924",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade 3-pack, Cirio, 3x200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-3-pack-8001440120152",
+      "ean": "8001440120152",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Finskurna, Fontana, 180 g, Erbjudande 2 för 58 kronor, Erbjudande jämförpris 290 kronor per utan sås/spad, Ordinarie pris 32 kronor och 13 öre styck, Ordinarie jämförpris 321 kronor och 30 öre per utan sås/spad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 290,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-finskurna-7316150376494",
+      "ean": "7316150376494",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 290
+        }
+      ]
+    },
+    {
+      "name": "Tomater Finkrossade, Cirio, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-finkrossade-8000320414855",
+      "ean": "8000320414855",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Tomater Hela Eko, Solania, 400gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.8,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-hela-eko-8032685820248",
+      "ean": "8032685820248",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 37.8
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade Basilika, Cirio, 390 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-basilika-8001440120046",
+      "ean": "8001440120046",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade, Cirio, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-8001440120244",
+      "ean": "8001440120244",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Krossade tomater Vitlök, Cirio, 390g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/krossade-tomater-vitlok-8001440121197",
+      "ean": "8001440121197",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerade, Cirio, 500g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerade-8000320990113",
+      "ean": "8000320990113",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Tomater Krossade, Cirio, 390g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-krossade-8001440120039",
+      "ean": "8001440120039",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Tomater Soltorkade Original, Fontana, 180 g, Erbjudande 2 för 58 kronor, Erbjudande jämförpris 290 kronor per utan sås/spad, Ordinarie pris 32 kronor och 13 öre styck, Ordinarie jämförpris 321 kronor och 30 öre per utan sås/spad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 290,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-soltorkade-original-7316150376487",
+      "ean": "7316150376487",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 290
+        }
+      ]
+    },
+    {
+      "name": "Tomater Passerad , Solania, 680 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/tomater-passerad-8032685820132",
+      "ean": "8032685820132",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 32.13
+        }
+      ]
+    },
+    {
+      "name": "Soltorkade tomater, ITIGO, 80 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.76,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/soltorkade-tomater-7331061004502",
+      "ean": "7331061004502",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 38.76
+        }
+      ]
+    },
+    {
+      "name": "Soltorkade Tomater, Saclá, 280 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/tomat/soltorkade-tomater-8001060003880",
+      "ean": "8001060003880",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 49.17
+        }
+      ]
+    },
+    {
+      "name": "Tomatsoppa, Heinz, 400 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/tomatsoppa-5000157062673",
+      "ean": "5000157062673",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Fiskgryta Bouillabaisse, Grön Ko, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 73.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/fiskgryta-bouillabaisse-7350065513827",
+      "ean": "7350065513827",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 73.55
+        }
+      ]
+    },
+    {
+      "name": "Soppa Tomat & basilika, Blå Band, 61 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-tomat-basilika-7322550036753",
+      "ean": "7322550036753",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup, Heinz, 1,35kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.65,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-8715700015026",
+      "ean": "8715700015026",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 40.65
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup, Heinz, 570g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-87157239",
+      "ean": "",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Chilisås Osötad, Felix, 550 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 36.44,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/chilisas/chilisas-osotad-7310240025279",
+      "ean": "7310240025279",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 36.44
+        }
+      ]
+    },
+    {
+      "name": "Chilisås, Felix, 570 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/chilisas/chilisas-7310240025231",
+      "ean": "7310240025231",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup Hot Chilli, Heinz, 570 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-hot-chilli-8715700421599",
+      "ean": "8715700421599",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup Eko, Heinz, 580 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-eko-87157604",
+      "ean": "",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Ris med tomat & kryddörter, Coop, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.55,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/ris-nudlar/ris-med-tomat-kryddorter-7340191141629",
+      "ean": "7340191141629",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 21.55
+        }
+      ]
+    },
+    {
+      "name": "Brödpinnar Med Pizzasmak, Valledoro, 100 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.39,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/ostkex-majskakor-tilltugg/ostkex-tilltugg/brodpinnar-med-pizzasmak-8009280003529",
+      "ean": "8009280003529",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 27.39
+        }
+      ]
+    },
+    {
+      "name": "Chilisås Eko, Felix, 570 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/chilisas/chilisas-eko-7310240025255",
+      "ean": "7310240025255",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 38.33
+        }
+      ]
+    },
+    {
+      "name": "Sandwich Tomat & basilika, Wasa, 2 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/mellanmal/sandwich/sandwich-tomat-basilika-7300400127363",
+      "ean": "7300400127363",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Vegoskivor Tomat & Basilika, Pärsons, 100g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.61,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/farskt/palagg/vegoskivor-tomat-basilika-7330797077606",
+      "ean": "7330797077606",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 23.61
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Pasta Bolognese 15 Mån Eko, Hipp, 250 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/15-manader/barnmat-pasta-bolognese-15-man-eko-4062300269774",
+      "ean": "4062300269774",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranch & sourcream, Estrella, 275 g, Erbjudande 2 för 45 kronor, Erbjudande jämförpris 81 kronor och 82 öre per kilo, Ordinarie pris 27 kronor och 95 öre styck, Ordinarie jämförpris 101 kronor och 64 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 81.82,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/chips/potatischips/chips-ranch-sourcream-7310532106600",
+      "ean": "7310532106600",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 81.82
+        }
+      ]
+    },
+    {
+      "name": "Frikadeller i krämig tomatsås, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/frikadeller-i-kramig-tomatsas-7393914000116",
+      "ean": "7393914000116",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Pasta al pomodoro med mozzarella, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 47.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/pasta-al-pomodoro-med-mozzarella-7393914000178",
+      "ean": "7393914000178",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 47.95
+        }
+      ]
+    },
+    {
+      "name": "Lasagnette bolognese med mozzarella, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/lasagnette-bolognese-med-mozzarella-7393914000192",
+      "ean": "7393914000192",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Vitost Tärnad Soltorkad tomat, Apetina®, 265 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/ost/matlagningsost/fetaost-salladsost/vitost-tarnad-soltorkad-tomat-5711953043161",
+      "ean": "5711953043161",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.97
+        }
+      ]
+    },
+    {
+      "name": "Dipmix Tomat & lök, Coop, 20 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/chips/dipmix/dipmix-tomat-lok-7340191156890",
+      "ean": "7340191156890",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Pasta med lax & tomat 1 År Eko, Änglamark, 210 g, Erbjudande 3 för 38 kronor, Erbjudande jämförpris 60 kronor och 33 öre per kilo, Ordinarie pris 14 kronor och 15 öre styck, Ordinarie jämförpris 67 kronor och 38 öre per kilo, Märkt med EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/12-manader/barnmat-pasta-med-lax-tomat-1-ar-eko-7340191143098",
+      "ean": "7340191143098",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 60.33
+        }
+      ]
+    },
+    {
+      "name": "Majspinnar Tomat & basilika 7 Mån, Ella's Kitchen, 16 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/mellanmal-snacks/snacks/majspinnar-tomat-basilika-7-man-5060503505087",
+      "ean": "5060503505087",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Pasta Spenat Spaghetteria, Knorr, 2 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/ovriga-ratter/pasta-spenat-spaghetteria-8720182408587",
+      "ean": "8720182408587",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Carbonara, Knorr, 2 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/ovriga-ratter/spaghetti-carbonara-8720182406651",
+      "ean": "8720182406651",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.5
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Spaghetti bolognese, Knorr, 38 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/kryddor/kryddor-r-o/kryddmix-spaghetti-bolognese-8721201984624",
+      "ean": "8721201984624",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Kryddmix Chili Con Carne, Knorr, 47g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/kryddor/kryddor-a-j/kryddmix-chili-con-carne-8721201984617",
+      "ean": "8721201984617",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Mustig tomatsoppa, Kelda®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/mustig-tomatsoppa-5711953196430",
+      "ean": "5711953196430",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Pastasås Tomat, Svart & Rostad vitlök, Heinz, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/pasta-pastasas/pastasas/pastasas-tomat-svart-rostad-vitlok-8715700127606",
+      "ean": "8715700127606",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Pastasås Tomat Bolognese, Heinz, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/pasta-pastasas/pastasas/pastasas-tomat-bolognese-8715700127620",
+      "ean": "8715700127620",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Skivor Tomat & Basilika, Quorn, 100 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/vegetariskt/farskt/palagg/skivor-tomat-basilika-5019503049466",
+      "ean": "5019503049466",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Baguette Tomat & Ost 2-pack, Dr. Oetker, 2 st, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/baguette-tomat-ost-2-pack-4001724056317",
+      "ean": "4001724056317",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Glutenfri Snackpizza Margherita, Moilas Gluten-Free, 100 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/glutenfri-snackpizza-margherita-6431903740672",
+      "ean": "6431903740672",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.5
+        }
+      ]
+    },
+    {
+      "name": "Tomatketchup Mindre socker, Heinz, 960g, Erbjudande 29 kronor styck, Erbjudande jämförpris 30 kronor och 21 öre per kilo, Tidigare lägsta pris 34 kronor och 97 öre styck",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.21,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/saser-dressing/ketchup/tomatketchup-mindre-socker-8715700423944",
+      "ean": "8715700423944",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.21
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Belana,  Klass 1. Sverige, Ca 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-fast-belana-2317472800006",
+      "ean": "2317472800006",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 12.9
+        }
+      ]
+    },
+    {
+      "name": "Sötpotatis,  Klass 1. Egypten, 300 gram ungefärlig vikt,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/sotpotatis-2317409100001",
+      "ean": "2317409100001",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 24.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Små Fina, COOP. Klass 1. Sverige, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-sma-fina-7300156577481",
+      "ean": "7300156577481",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Eko, Änglamark. Klass 1. Sverige, 2 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-fast-eko-7300190083979",
+      "ean": "7300190083979",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 37.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast , Andreas Uppgård. Klass 1. Sverige, 5 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-fast-7315802052038",
+      "ean": "7315802052038",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 56.74
+        }
+      ]
+    },
+    {
+      "name": "Potatis Amandine, COOP. Klass 1. Sverige, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-amandine-7300156577443",
+      "ean": "7300156577443",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mandel, COOP. Klass 1. Sverige, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-mandel-7300156577467",
+      "ean": "7300156577467",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 22.9
+        }
+      ]
+    },
+    {
+      "name": "Bakpotatis,  Klass 1. Nederländerna, 375 gram ungefärlig vikt, Erbjudande 2 för 22 kronor, Erbjudande jämförpris 29 kronor och 33 öre per kilo, Ordinarie pris 11 kronor och 90 öre styck, Ordinarie jämförpris 31 kronor och 73 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.33,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/bakpotatis-7300170029317",
+      "ean": "7300170029317",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 29.33
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig Eko, Änglamark. Klass 1. Sverige, 1000 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-mjolig-eko-7300156590251",
+      "ean": "7300156590251",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast, Coop. Klass 1. Sverige, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-fast-7340007926860",
+      "ean": "7340007926860",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Mjölig, Coop. Klass 1. Sverige, 900 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-mjolig-7340007926877",
+      "ean": "7340007926877",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.9
+        }
+      ]
+    },
+    {
+      "name": "Potatis Fast Eko, Änglamark. Klass 1. Sverige, 1 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frukt-gronsaker/gronsaker/potatis/potatis-fast-eko-7300156597946",
+      "ean": "7300156597946",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 19.9
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Supercrunch, Aviko, 750g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-frites-supercrunch-8710449936106",
+      "ean": "8710449936106",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Pommes Strips , Felix, 900 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-strips-7310240073201",
+      "ean": "7310240073201",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites, Felix, 900 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-frites-7310240073560",
+      "ean": "7310240073560",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Pommes Criss Cut, Felix, 850 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-criss-cut-7310240073225",
+      "ean": "7310240073225",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.18
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Crinkle Fries, Aviko, 750g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-frites-crinkle-fries-8710449948475",
+      "ean": "8710449948475",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Potatis, Xtra, 680g, Lågt pris varje dag, 2 för 28 kronor, Jämförpris 20 kronor och 58 öre per kilo, Ordinarie pris 14 kronor och 50 öre styck, Ordinarie jämförpris 21 kronor och 32 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.58,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/ovriga-gronsakskonserver/potatis-7340011422730",
+      "ean": "7340011422730",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.58
+        }
+      ]
+    },
+    {
+      "name": "Potatis Tärnad, Xtra, 700 g, Lågt pris varje dag, 2 för 28 kronor, Jämförpris 30 kronor och 43 öre per utan sås/spad, Ordinarie pris 14 kronor och 50 öre styck, Ordinarie jämförpris 31 kronor och 52 öre per utan sås/spad",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/ovriga-gronsakskonserver/potatis-tarnad-7340191135871",
+      "ean": "7340191135871",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.43
+        }
+      ]
+    },
+    {
+      "name": "Potatiskroketter, Felix, 800 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/klyftpotatis-kroketter/potatiskroketter-7310240073836",
+      "ean": "7310240073836",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Vitlökskroketter, Felix, 750 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 42.12,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/klyftpotatis-kroketter/vitlokskroketter-7310240073300",
+      "ean": "7310240073300",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 42.12
+        }
+      ]
+    },
+    {
+      "name": "Pannbiff med pepparsås och potatis, Grön Ko, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 72.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/pannbiff-med-pepparsas-och-potatis-7350065514831",
+      "ean": "7350065514831",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 72.83
+        }
+      ]
+    },
+    {
+      "name": "Korvbröd Potato 6-pack, Korvbrödsbagarn, 270g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/korvbrod-hamburgerbrod-ovrigt/korvbrod/korvbrod-potato-6-pack-7311372167004",
+      "ean": "7311372167004",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Hamburgerbröd Potato 4-pack, Korvbrödsbagarn, 280g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/korvbrod-hamburgerbrod-ovrigt/hamburgerbrod/hamburgerbrod-potato-4-pack-7311372147730",
+      "ean": "7311372147730",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Chips Cream Cheese & Rödlök, Redhead, 150 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/godis-glass-snacks/chips/potatischips/chips-cream-cheese-rodlok-7350167516566",
+      "ean": "7350167516566",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Pommes Chateau, Felix, 800 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/potatisprodukter/pommes-chateau-7310240073812",
+      "ean": "7310240073812",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Rotmos, FELIX, 500 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/ovriga-ratter/rotmos-7310240756692",
+      "ean": "7310240756692",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.35
+        }
+      ]
+    },
+    {
+      "name": "Pommes krydda, Santa Maria, 68 g, Erbjudande 4 för 60 kronor, Erbjudande jämförpris 220 kronor och 59 öre per kilo, Ordinarie pris 18 kronor och 50 öre styck, Ordinarie jämförpris 272 kronor och 06 öre per kilo",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 220.59,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/kryddor/kryddor-k-p/pommes-krydda-7311311026515",
+      "ean": "7311311026515",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 220.59
+        }
+      ]
+    },
+    {
+      "name": "Potatismos, Felix, 12 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/potatismos-7310240066128",
+      "ean": "7310240066128",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Rotmos, Felix, 285 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/rotmos-7310240066098",
+      "ean": "7310240066098",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Potatismos, Felix, 33 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 75.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/potatismos-7310240066333",
+      "ean": "7310240066333",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 75.67
+        }
+      ]
+    },
+    {
+      "name": "Potatismos , Felix, 6 port,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/ris-mos-gryner/potatismos-rotmos/potatismos-7310240066166",
+      "ean": "7310240066166",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Köttbullar med potatismos & gräddsås, Gooh, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 64.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/portionsratter/kottbullar-med-potatismos-graddsas-7393914000147",
+      "ean": "7393914000147",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 64.95
+        }
+      ]
+    },
+    {
+      "name": "Potatisgratäng, Peka, 2kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 62.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisgratang/potatisgratang-8711118016020",
+      "ean": "8711118016020",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 62.95
+        }
+      ]
+    },
+    {
+      "name": "Potatisgratäng, Peka, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisgratang/potatisgratang-8711118013593",
+      "ean": "8711118013593",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 24.95
+        }
+      ]
+    },
+    {
+      "name": "Potatisgratäng, Scan, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.54,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisgratang/potatisgratang-7300204130002",
+      "ean": "7300204130002",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.54
+        }
+      ]
+    },
+    {
+      "name": "Potatisbullar, Felix, 810 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.28,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisbullar-rosti/potatisbullar-7310240073393",
+      "ean": "7310240073393",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 39.28
+        }
+      ]
+    },
+    {
+      "name": "Potatisbullar, Felix, 1500 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 48.22,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisbullar-rosti/potatisbullar-7310240073850",
+      "ean": "7310240073850",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 48.22
+        }
+      ]
+    },
+    {
+      "name": "Rösti, Felix, 750 g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/potatisbullar-rosti/rosti-7310240073843",
+      "ean": "7310240073843",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Soppa Veggie Tomato & mozarella, Felix, 470 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 43.49,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-veggie-tomato-mozarella-7310240033601",
+      "ean": "7310240033601",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 43.49
+        }
+      ]
+    },
+    {
+      "name": "Potatissallad Gourmet Paprika & chili, RYDBERGS, 350 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/potatissallad/potatissallad-gourmet-paprika-chili-7313160005208",
+      "ean": "7313160005208",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.5
+        }
+      ]
+    },
+    {
+      "name": "Potatissallad, RYDBERGS, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/potatissallad/potatissallad-7313161310561",
+      "ean": "7313161310561",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 16.95
+        }
+      ]
+    },
+    {
+      "name": "Potatissallad Original, RYDBERGS, 200g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/potatissallad/potatissallad-original-7313161311377",
+      "ean": "7313161311377",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.95
+        }
+      ]
+    },
+    {
+      "name": "Potatissallad Original, RYDBERGS, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.02,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/potatissallad/potatissallad-original-7313161419271",
+      "ean": "7313161419271",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 34.02
+        }
+      ]
+    },
+    {
+      "name": "Potatissallad Originalet, RYDBERGS, 800g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/potatissallad/potatissallad-originalet-7313160020430",
+      "ean": "7313160020430",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 33.95
+        }
+      ]
+    },
+    {
+      "name": "Pommes Frites Krispiga, Felix, 600 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 29.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/potatisprodukter/pommes-frites-strips/pommes-frites-krispiga-7316110003293",
+      "ean": "7316110003293",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 29.29
+        }
+      ]
+    },
+    {
+      "name": "Torrfoder Adult Lax & potatis, Primadog, 3 kg,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 229,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/torrfoder/torrfoder-adult-lax-potatis-6438554001725",
+      "ean": "6438554001725",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 229
+        }
+      ]
+    },
+    {
+      "name": "Soppa Potatis & purjo, Blå Band, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-potatis-purjo-7322550033431",
+      "ean": "7322550033431",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Soppa Potatis & broccoli, Blå Band, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-potatis-broccoli-7322550033448",
+      "ean": "7322550033448",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Potatis- & löksoppa, Heinz, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/asiatiska-livsmedel/soppa/potatis-loksoppa-5000157147226",
+      "ean": "5000157147226",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Örtagårdsgryta 12 Mån, SEMPER, 235 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.1,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/12-manader/barnmat-ortagardsgryta-12-man-7310100960993",
+      "ean": "7310100960993",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 15.1
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Pyttipanna 8 Mån Eko, Hipp, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/8-manader/barnmat-pyttipanna-8-man-eko-4062300023734",
+      "ean": "4062300023734",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Hamburgerbröd Frisco 4-pack, Korvbrödsbagarn, 324g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/brod-bageri/korvbrod-hamburgerbrod-ovrigt/hamburgerbrod/hamburgerbrod-frisco-4-pack-7311379536292",
+      "ean": "7311379536292",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 20.9
+        }
+      ]
+    },
+    {
+      "name": "Sillsallad, RYDBERGS, 350g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/majonnassallader/ovriga-roror-sallader/sillsallad-7313160004515",
+      "ean": "7313160004515",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Soppa Potatis & purjolök, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-potatis-purjolok-7322550036067",
+      "ean": "7322550036067",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Gryta potatis & biff 8 Mån, LoveMade, 185 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/8-manader/barnmat-gryta-potatis-biff-8-man-3444570200823",
+      "ean": "3444570200823",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Ugnsgrönsaker Garden Style, Findus, 500g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaksblandningar/ugnsgronsaker-garden-style-7310500188041",
+      "ean": "7310500188041",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 31.71
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Majs & potatis 4 Mån, Semper, 125 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 8.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/4-manader/barnmat-majs-potatis-4-man-7312170095315",
+      "ean": "7312170095315",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Potatis, majs & kalkon 6 Mån Eko, Hipp, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/5-6-manader/barnmat-potatis-majs-kalkon-6-man-eko-4062300247529",
+      "ean": "4062300247529",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Potatis & köttbullar 8 Mån, NESTLÉ, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/8-manader/barnmat-potatis-kottbullar-8-man-7613287923219",
+      "ean": "7613287923219",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Potatis- & purjolöksoppa, Kelda®, 5 dl,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/potatis-purjoloksoppa-5711953073397",
+      "ean": "5711953073397",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Morot, potatis & lax 6 Mån Eko, Änglamark, 190 g, Erbjudande 3 för 34 kronor, Erbjudande jämförpris 59 kronor och 63 öre per kilo, Ordinarie pris 12 kronor och 78 öre styck, Ordinarie jämförpris 67 kronor och 26 öre per kilo, Märkt med EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 59.63,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/5-6-manader/barnmat-morot-potatis-lax-6-man-eko-7340011450245",
+      "ean": "7340011450245",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 59.63
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Oxkött & potatis, Vov, 665 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-oxkott-potatis-7300330064509",
+      "ean": "7300330064509",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 22.5
+        }
+      ]
+    },
+    {
+      "name": "Hundmat Nötfärs Potatis & lingon, Vov, 550g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/djurmat-tillbehor/hundmat/farskfoder/hundmat-notfars-potatis-lingon-7300330711106",
+      "ean": "7300330711106",
+      "first_seen": "2026-12-27T01:03:24.663467+00:00",
+      "last_seen": "2026-12-27T01:03:24.663467+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:03:24.663467+00:00",
+          "price": 25.5
+        }
+      ]
     }
   ]
 }
