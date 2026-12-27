@@ -116191,6 +116191,329 @@
           "price": 117.36
         }
       ]
+    },
+    {
+      "name": "Alkoholfri cider Päron Somersby 33cl",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Favorit Gårdsnötter 140gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Creamy Salmon DREAMIES 4st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Nötmix Krispig Gårdsnötter 140gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Glass Bonbon Gold caramel billionaire 12-pack Magnum 12st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 54.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 54.95
+        }
+      ]
+    },
+    {
+      "name": "Rackebajsare Heberleins Ca 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.9,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 28.9
+        }
+      ]
+    },
+    {
+      "name": "Jordgubbar Eko Saltå Kvarn 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.87,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 28.87
+        }
+      ]
+    },
+    {
+      "name": "Glass Smarties Pop Up Nestlé 85ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 23.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 23.0
+        }
+      ]
+    },
+    {
+      "name": "Sås Sweet Chili Original Santa Maria 500ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 24.5
+        }
+      ]
+    },
+    {
+      "name": "Pumpakärnor Eko Änglamark 350gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 44.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Peanut Butter Chocolate NICKS 473ml Fryst",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 53.99,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 53.99
+        }
+      ]
+    },
+    {
+      "name": "Mini Sjöfrukter Con Amore 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 69.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 69.0
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Sitting Bull Triumf Glass 94ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 18.0
+        }
+      ]
+    },
+    {
+      "name": "Glasstrut Dolce Triumf Glass 165ml",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 31.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 31.0
+        }
+      ]
+    },
+    {
+      "name": "Äppelchips Med Jordgubbssmak Earth Control 55gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 30.03
+        }
+      ]
+    },
+    {
+      "name": "Gammaldags gräddglass Chokladkross Triumf Glass 1.75l",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "name": "Glass Leos Djungelmix 15-pack Triumf Glass 15st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 106.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:24:30.744730+00:00",
+      "last_seen": "2026-12-27T00:24:30.744730+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:24:30.744730+00:00",
+          "price": 106.95
+        }
+      ]
     }
   ]
 }
