@@ -121587,6 +121587,291 @@
           "price": 54.85
         }
       ]
+    },
+    {
+      "name": "Ölkorv Mild Kabanoss 3-pack Coop 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Bon Bons Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Original Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Äpple, mango & persika 6 Mån Eko Änglamark 90gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 34.0
+        }
+      ]
+    },
+    {
+      "name": "Halstabletter Salvi Läkerol 25gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Cashewnötter rostade & saltade Coop 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 20.5
+        }
+      ]
+    },
+    {
+      "name": "Salamichips Classic Gøl 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Salamisticks Picante GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Salamisticks Classic GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Salamisticks Spicy GØL 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 35.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 35.0
+        }
+      ]
+    },
+    {
+      "name": "Puré Jordgubb, rabarber & äpple 4 Mån Eko Ella's Kitchen 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Majspinnar Majs & morot 7 Mån Ella's Kitchen 16gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Glasspinne Twister mini 8-pack GB Glace 8st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.01,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 44.01
+        }
+      ]
+    },
+    {
+      "name": "Yummies Hallon 1-3 år SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Yummies Blåbär 1-3 år SEMPER 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:36:06.748143+00:00",
+      "last_seen": "2026-12-27T00:36:06.748143+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:36:06.748143+00:00",
+          "price": 15.62
+        }
+      ]
     }
   ]
 }
