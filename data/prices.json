@@ -211337,6 +211337,906 @@
           "price": 25.5
         }
       ]
+    },
+    {
+      "name": "Svarta bönor, Coop, 390 g, Lågt pris varje dag, 3 för 27 kronor, Jämförpris 39 kronor och 13 öre per utan sås/spad, Ordinarie pris 9 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/svarta-bonor-7340191171664",
+      "ean": "7340191171664",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 39.13
+        }
+      ]
+    },
+    {
+      "name": "Haricots Verts, Coop, 400 g, Lågt pris varje dag, 2 för 30 kronor, Jämförpris 68 kronor och 18 öre per utan sås/spad, Ordinarie pris 16 kronor och 50 öre styck, Märkt med Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.18,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/haricots-verts-7340191153967",
+      "ean": "7340191153967",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 68.18
+        }
+      ]
+    },
+    {
+      "name": "Röda Kidneybönor , Coop, 380 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 10.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/roda-kidneybonor-7340191144569",
+      "ean": "7340191144569",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 10.88
+        }
+      ]
+    },
+    {
+      "name": "Limabönor, Änglamark, 380 g, Erbjudande 2 för 23 kronor, Jämförpris 50 kronor per utan sås/spad, Ordinarie pris 12 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/limabonor-7340191144514",
+      "ean": "7340191144514",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "name": "Vita bönor i tomatsås, Xtra, 390 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 6.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/vita-bonor-i-tomatsas-7340191171558",
+      "ean": "7340191171558",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 6.95
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor Stora, Zeta, 480g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/vita-bonor-stora-7350027796831",
+      "ean": "7350027796831",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Bönor Baked Chili , Heinz, 390g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.56,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/bonor-baked-chili-5000157074065",
+      "ean": "5000157074065",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 16.56
+        }
+      ]
+    },
+    {
+      "name": "Bönsalsa Chili, GoGreen, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/bonsalsa-chili-7312787740257",
+      "ean": "7312787740257",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Svarta Bönor, GoGreen, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/svarta-bonor-7310130009785",
+      "ean": "7310130009785",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Bönor Cannellini Eko, Änglamark, 380 g, Erbjudande 2 för 23 kronor, Jämförpris 50 kronor per utan sås/spad, Ordinarie pris 12 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/bonor-cannellini-eko-7340011487920",
+      "ean": "7340011487920",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "name": "Bönmix Eko, Änglamark, 380 g, Erbjudande 2 för 23 kronor, Jämförpris 50 kronor per utan sås/spad, Ordinarie pris 12 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/bonmix-eko-7340011496090",
+      "ean": "7340011496090",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor, Zeta, 480g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/kidneybonor-7350027796824",
+      "ean": "7350027796824",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Röda kidneybönor, Coop, 380 g, Lågt pris varje dag, 3 för 27 kronor, Jämförpris 39 kronor och 13 öre per utan sås/spad, Ordinarie pris 9 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/roda-kidneybonor-7340191181564",
+      "ean": "7340191181564",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 39.13
+        }
+      ]
+    },
+    {
+      "name": "Vita bönor i tomatsås, Coop, 390 g, Lågt pris varje dag, 2 för 15 kronor, Jämförpris 19 kronor och 23 öre per kilo, Ordinarie pris 7 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.23,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/vita-bonor-i-tomatsas-7340191171633",
+      "ean": "7340191171633",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 19.23
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor I Tomatsås , Heinz, 415g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/vita-bonor-i-tomatsas-5000157024671",
+      "ean": "5000157024671",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 9.95
+        }
+      ]
+    },
+    {
+      "name": "Borlottibönor Eko, Änglamark, 380 g, Erbjudande 3 för 35 kronor, Jämförpris 50 kronor och 74 öre per utan sås/spad, Ordinarie pris 12 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50.74,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/borlottibonor-eko-7340011487883",
+      "ean": "7340011487883",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 50.74
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor, GoGreen, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/kidneybonor-7310130009747",
+      "ean": "7310130009747",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Bean Salsa Original, GoGreen, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/bean-salsa-original-7312787712117",
+      "ean": "7312787712117",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor Eko, Änglamark, 380 g, Erbjudande 2 för 23 kronor, Jämförpris 50 kronor per utan sås/spad, Ordinarie pris 12 kronor och 95 öre styck, Märkt med FSC för hållbart skogsbruk Nyckelhålet EU Lövet",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 50,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/kidneybonor-eko-7340191181847",
+      "ean": "7340191181847",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "name": "Foul Favabönor, Sevan, 400g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.2,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/foul-favabonor-7331217016762",
+      "ean": "7331217016762",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 13.2
+        }
+      ]
+    },
+    {
+      "name": "Bondbönor Bruna, Sevan, 780g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.97,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/gronsakskonserver/bonor/bondbonor-bruna-7331217601012",
+      "ean": "7331217601012",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 26.97
+        }
+      ]
+    },
+    {
+      "name": "Vita Bönor Stora Eko, Zeta, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/vita-bonor-stora-eko-7350002402962",
+      "ean": "7350002402962",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Svarta Bönor Eko, Zeta, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/svarta-bonor-eko-7350002402979",
+      "ean": "7350002402979",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Bönor Blandade Eko, Zeta, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/bonor-blandade-eko-7350002403440",
+      "ean": "7350002403440",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.5
+        }
+      ]
+    },
+    {
+      "name": "Kidneybönor Eko, Zeta, 380g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/skafferi/bonor-linser/bonor/kidneybonor-eko-7350002402948",
+      "ean": "7350002402948",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.5
+        }
+      ]
+    },
+    {
+      "name": "Soppa Redd grönsak, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-redd-gronsak-7322550036074",
+      "ean": "7322550036074",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Redd Grönsakssoppa, Blå Band, 1 l,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.46,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/redd-gronsakssoppa-7322550033417",
+      "ean": "7322550033417",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 18.46
+        }
+      ]
+    },
+    {
+      "name": "Veggiebuljong, Renée Voltaire, 120 gr,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.27,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/veggiebuljong-7340130504058",
+      "ean": "7340130504058",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 39.27
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksjuice Eko, Kung Markatta, 750 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 55.79,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/dryck/juice-fruktdryck/ovrig-juice/gronsaksjuice-eko-7391835920636",
+      "ean": "7391835920636",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 55.79
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksfond, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/gronsaksfond-7322550052708",
+      "ean": "7322550052708",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Grönsakssoppa Klar Varma koppen, Blå Band, 39g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/gronsakssoppa-klar-varma-koppen-7322550036050",
+      "ean": "7322550036050",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Svampbuljong, Knorr, 6 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/svampbuljong-7310300000567",
+      "ean": "7310300000567",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksbuljong Eko, Kung Markatta, 130 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.47,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/gronsaksbuljong-eko-7391835924023",
+      "ean": "7391835924023",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 28.47
+        }
+      ]
+    },
+    {
+      "name": "Grönsaksfond Eko, Bong Touch of Taste, 180 ml,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 37.81,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/fond/gronsaksfond-eko-7322550052852",
+      "ean": "7322550052852",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 37.81
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Sötpotatis, kyckling & linser 8 Mån Eko, Semper, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/8-manader/barnmat-sotpotatis-kyckling-linser-8-man-eko-7310100990440",
+      "ean": "7310100990440",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Sparrissoppa Varma Koppen, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/sparrissoppa-varma-koppen-7322550036036",
+      "ean": "7322550036036",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Pasta bolognese 6 Mån Eko, Hipp, 190 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/5-6-manader/barnmat-pasta-bolognese-6-man-eko-4062300212077",
+      "ean": "4062300212077",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 15.95
+        }
+      ]
+    },
+    {
+      "name": "Köttbuljong 12-pack, Knorr, 12 st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/kryddor-smaksattare/buljong-fond/buljong/kottbuljong-12-pack-8712100750588",
+      "ean": "8712100750588",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 18.95
+        }
+      ]
+    },
+    {
+      "name": "Pizza Salami, Grandiosa, 310g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-salami-7316110000766",
+      "ean": "7316110000766",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Soppa Kantarell, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-kantarell-7322550036142",
+      "ean": "7322550036142",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Barnmat Grönsaker, kyckling & bönor 6 Mån Eko, Semper, 190g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/barn/barnmat-dryck/5-6-manader/barnmat-gronsaker-kyckling-bonor-6-man-eko-7310100991010",
+      "ean": "7310100991010",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 12.95
+        }
+      ]
+    },
+    {
+      "name": "Pizza Mexicana, Grandiosa, 165 g,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/fardigt-att-varma/pizza/pizza-mexicana-7316110001503",
+      "ean": "7316110001503",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Ost & broccolisoppa Varma Koppen, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/ost-broccolisoppa-varma-koppen-7322550036012",
+      "ean": "7322550036012",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Ärter, Findus, 600g, Fryst,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/frys/gronsaker/gronsaker/arter-7310500001890",
+      "ean": "7310500001890",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 25.5
+        }
+      ]
+    },
+    {
+      "name": "Soppa Redd Kyckling Varma Koppen, Blå Band, 3st,",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "https://www.coop.se/handla/varor/fardigmat-mellanmal/fardigmat/soppor/soppa-redd-kyckling-varma-koppen-7322550036081",
+      "ean": "7322550036081",
+      "first_seen": "2026-12-27T01:04:03.531570+00:00",
+      "last_seen": "2026-12-27T01:04:03.531570+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T01:04:03.531570+00:00",
+          "price": 14.67
+        }
+      ]
     }
   ]
 }
