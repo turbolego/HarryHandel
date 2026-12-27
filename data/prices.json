@@ -111650,6 +111650,367 @@
           "price": 19.4
         }
       ]
+    },
+    {
+      "name": "Tuggummi Intense Mint Stimorol 70st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 38.95
+        }
+      ]
+    },
+    {
+      "name": "Korvchips Cabanossi Ridderheims 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Korvchips Cheddar Jalapeño Ridderheims 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 28.95
+        }
+      ]
+    },
+    {
+      "name": "Cashew Sourcream & onion Exotic Snacks 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 60.52,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 60.52
+        }
+      ]
+    },
+    {
+      "name": "Torkad Mango Sunshine Delights 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Torkad Ananas Sunshine Delights 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 44.43,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 44.43
+        }
+      ]
+    },
+    {
+      "name": "Nöt & frukt Mix Coop 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 30.24
+        }
+      ]
+    },
+    {
+      "name": "Torkad Frukt Mixed Coop 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Russin Sun Maid 250gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Kruskakli Eko Saltå Kvarn 450gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Solroskärnor Coop 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.77,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 20.77
+        }
+      ]
+    },
+    {
+      "name": "Chiafrön Risenta 300gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 56.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 56.95
+        }
+      ]
+    },
+    {
+      "name": "Hasselnötter Coop 400gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 33.5
+        }
+      ]
+    },
+    {
+      "name": "Pinjenötter Risenta 60gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 41.17,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 41.17
+        }
+      ]
+    },
+    {
+      "name": "Macadiamnötter Eko Chelsie's 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 99.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Coop 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "name": "Valnötter Eko Änglamark 80gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 18.88,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 18.88
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Hot Amigo Ridderheims 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Ölkorv Explosion Ridderheims 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:51.308458+00:00",
+      "last_seen": "2026-12-27T00:14:51.308458+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:51.308458+00:00",
+          "price": 15.0
+        }
+      ]
     }
   ]
 }
