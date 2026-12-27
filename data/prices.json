@@ -103385,6 +103385,348 @@
           "price": 27.0
         }
       ]
+    },
+    {
+      "name": "Godis Raspberry Riot TWEEK 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 26.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Grill Estrella 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Fruktkolastänger Mamba 140g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 21.29,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 21.29
+        }
+      ]
+    },
+    {
+      "name": "Pigall Dubbel Marabou 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Saltade Estrella 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Gott & Blandat Original Malaco 210g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Ranch & Sourcream Estrella 160g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 19.5
+        }
+      ]
+    },
+    {
+      "name": "Snöre Jordgubb Malaco 94g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Linschips Sourcream & Onion Estrella 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Japp Mini Marabou 30g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 20.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 20.0
+        }
+      ]
+    },
+    {
+      "name": "Gräddkola Chewy WERTHER'S ORIGINAL 135g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Klubbor 6-pack Coop 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 16.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 16.04
+        }
+      ]
+    },
+    {
+      "name": "Linschips Ranch & Sourcream Estrella 90g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Fransk Nougat Dubbel Marabou 46g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 27.0
+        }
+      ]
+    },
+    {
+      "name": "Chips Sourcream & Onion OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "PimPim Malaco 95g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 12.5
+        }
+      ]
+    },
+    {
+      "name": "Chips Saltade OLW 275g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 25.95
+        }
+      ]
+    },
+    {
+      "name": "Fizzypop Malaco 85g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:00:00.122731+00:00",
+      "last_seen": "2026-12-27T00:00:00.122731+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:00:00.122731+00:00",
+          "price": 12.5
+        }
+      ]
     }
   ]
 }
