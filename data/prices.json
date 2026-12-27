@@ -109313,6 +109313,310 @@
           "price": 39.95
         }
       ]
+    },
+    {
+      "name": "Kungen Av Danmark Godis Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Fruktblommor Svenska Karamellkompaniet 130gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Karameller Smultron Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Salt Kolakaramell Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Praliner Minttryffel Lyx Konfektyr 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Godis Princessblandning Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Karameller Hallonfilurer Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Praliner Chokladtryffel Lyx Konfektyr 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Skumbananer Svenska Karamellkompaniet 150gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Godis Ice-mint-toppar Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Godis Blå Sillar Svenska Karamellkompaniet 200gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 39.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 39.95
+        }
+      ]
+    },
+    {
+      "name": "Praliner Cappuccino Lyx Konfektyr 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Praliner Espresso Lyx Konfektyr 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 49.95
+        }
+      ]
+    },
+    {
+      "name": "Kattsnacks Lax Coop 60g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 26.0
+        }
+      ]
+    },
+    {
+      "name": "Kattsnacks Kyckling SHEBA 48gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 34.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 34.95
+        }
+      ]
+    },
+    {
+      "name": "Kattsnacks Party Mix Seaside LATZ 200g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 49.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:10:18.076982+00:00",
+      "last_seen": "2026-12-27T00:10:18.076982+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:10:18.076982+00:00",
+          "price": 49.95
+        }
+      ]
     }
   ]
 }
