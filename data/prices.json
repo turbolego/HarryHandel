@@ -111308,6 +111308,348 @@
           "price": 17.5
         }
       ]
+    },
+    {
+      "name": "Snabbnudlar Kyckling Knorr 65gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 17.5
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Original Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Wild Cherry Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Infinity Strawberry Lime Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Peppermint Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Snack strings Classic GØL 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Snack strings Spicy GØL 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Snack Strings Cheddar GÖL 100gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 33.08,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 33.08
+        }
+      ]
+    },
+    {
+      "name": "Müslibar Brownie Corny 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 7.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 7.95
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Intence Mint Stimorol 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Strength Spearmint V6 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 17.51
+        }
+      ]
+    },
+    {
+      "name": "Tuggummi Dental Dual Action Ocean Mint V6 30gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 14.67
+        }
+      ]
+    },
+    {
+      "name": "Müslibars Peanut Sweet & salty 6-pack CORNY 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 26.03,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 26.03
+        }
+      ]
+    },
+    {
+      "name": "Müslibar jordnötter & choklad CORNY 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Müslibar choklad CORNY 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Müslibars Cookies & Cream 6-pack CORNY 6st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 25.51,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 25.51
+        }
+      ]
+    },
+    {
+      "name": "Kex Mini Original TUC 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 19.4
+        }
+      ]
+    },
+    {
+      "name": "Kex Mini Sourcream & Onion TUC 120gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:14:12.880176+00:00",
+      "last_seen": "2026-12-27T00:14:12.880176+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:14:12.880176+00:00",
+          "price": 19.4
+        }
+      ]
     }
   ]
 }
