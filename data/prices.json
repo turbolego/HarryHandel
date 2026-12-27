@@ -107185,6 +107185,386 @@
           "price": 38.95
         }
       ]
+    },
+    {
+      "name": "Kinder Cards Kinder 5st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 27.4,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 27.4
+        }
+      ]
+    },
+    {
+      "name": "Assorted Toffees Walkers 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Chokladtomte Lindt Lindt 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Toffees Lakrits Walkers 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Supermix Jul Brynild 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 30.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 30.95
+        }
+      ]
+    },
+    {
+      "name": "Mjölkchoklad Teddy Lindt 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 32.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 32.5
+        }
+      ]
+    },
+    {
+      "name": "Knatter Melon Brynild 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Vingummi PÄNDY 50gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Twix Hazelnut TWIX 46g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Supermix Smågodt Brynild 220g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.24,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 22.24
+        }
+      ]
+    },
+    {
+      "name": "Maltesers MALTESERS 135g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 38.71,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 38.71
+        }
+      ]
+    },
+    {
+      "name": "Kinder Surprise Maxi Kinder 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 68.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 68.5
+        }
+      ]
+    },
+    {
+      "name": "Mint Toffees Walkers 150g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 24.13,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 24.13
+        }
+      ]
+    },
+    {
+      "name": "Iskalla filurer Grahns 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Chokladfigur Jultomte Ferrero 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 40.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 40.5
+        }
+      ]
+    },
+    {
+      "name": "Hallonfilurer Grahns 70gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 11.83
+        }
+      ]
+    },
+    {
+      "name": "Kinder Bueno White Kinder 2st",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "UFO American 42g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 15.62,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 15.62
+        }
+      ]
+    },
+    {
+      "name": "Mini Mochis FINI 75g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Lindor mjölkchoklad Stick Pistage Lindt 38g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.67,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:06:35.897832+00:00",
+      "last_seen": "2026-12-27T00:06:35.897832+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:06:35.897832+00:00",
+          "price": 14.67
+        }
+      ]
     }
   ]
 }
