@@ -105114,6 +105114,348 @@
           "price": 6.52
         }
       ]
+    },
+    {
+      "name": "Bilar Syrlig Frukt Ahlgrens Bilar 130g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 14.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 14.95
+        }
+      ]
+    },
+    {
+      "name": "Tupla Lakrits Tupla 48g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Knatter Frukt Brynild 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Tupla Vit nougat Tupla 48g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 17.0,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 17.0
+        }
+      ]
+    },
+    {
+      "name": "Karameller Filled Strawberry Cavendish 175g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 28.35,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 28.35
+        }
+      ]
+    },
+    {
+      "name": "Chokladpengar Halloren 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 19.83,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 19.83
+        }
+      ]
+    },
+    {
+      "name": "Nappar Cola Sur HARIBO 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Knatter Cola Brynild 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 13.72,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 13.72
+        }
+      ]
+    },
+    {
+      "name": "Kokosbite Gojibär Renée Voltaire 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 22.04
+        }
+      ]
+    },
+    {
+      "name": "Pixel Zourr HARIBO 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Peaches Sour HARIBO 70g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.94,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 9.94
+        }
+      ]
+    },
+    {
+      "name": "Kokosbite Mint & Choklad Renée Voltaire 40gr",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.04,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 22.04
+        }
+      ]
+    },
+    {
+      "name": "Peacemärke Jordgubb & lakrits Candypeople 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 11.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 11.5
+        }
+      ]
+    },
+    {
+      "name": "Engelsk Lakritskonfekt Klene 250g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.95,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 22.95
+        }
+      ]
+    },
+    {
+      "name": "Marsipanbröd Nougat Anthon Berg 40g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 12.78,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 12.78
+        }
+      ]
+    },
+    {
+      "name": "Sura Båtar Aroma 80g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Filidutter Banan Konfekta 65g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 9.42,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 9.42
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Sticks Coop 100g",
+      "category": "coop",
+      "stores": [
+        "Coop"
+      ],
+      "price": 22.5,
+      "currency": "SEK",
+      "market": "coop-sweden",
+      "url": "",
+      "first_seen": "2026-12-27T00:02:57.170018+00:00",
+      "last_seen": "2026-12-27T00:02:57.170018+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T00:02:57.170018+00:00",
+          "price": 22.5
+        }
+      ]
     }
   ]
 }
